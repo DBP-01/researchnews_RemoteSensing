@@ -1903,6 +1903,465 @@
    "score": 0,
    "tags": [],
    "id": "p76"
+  },
+  {
+   "key": "10.5194/egusphere-2026-7422",
+   "doi": "10.5194/egusphere-2026-7422",
+   "url": "https://doi.org/10.5194/egusphere-2026-7422",
+   "title": "Utilizing ship-based sunphotometer measurements over the Atlantic Ocean for validation of Sentinel-3/SLSTR aerosol products",
+   "title_text": "Utilizing ship-based sunphotometer measurements over the Atlantic Ocean for validation of Sentinel-3/SLSTR aerosol products",
+   "authors": [
+    "Ping Wang",
+    "Olaf  N. E. Tuinder",
+    "Piet Stammes",
+    "Stefan Kinne",
+    "Julien Chimot"
+   ],
+   "source": "EGUsphere",
+   "short": "EGUsphere",
+   "group": "preprint",
+   "broad": true,
+   "date": "2026-12-09",
+   "abstract": "Aerosols are small, mostly sub-micron in size, solid or liquid particles in the atmosphere, which have important effects on air quality, climate, and cloud formation. Continuous validation of aerosol products from satellite instruments, such as the Sea and Land Surface Temperature Radiometer (SLSTR) on Sentinel-3A/B, is needed to monitor the quality of the data products. We collected validation data of aerosols in four ship cruise campaigns, which were conducted in the Atlantic Ocean aboard the German research vessel Maria S. Merian between 2022 and 2025. During the transit cruises we performed measurements of aerosol optical depth (AOD) with handheld sunphotometers Microtops and Calitoo. We evaluated the SLSTR near real-time AOD product (EUMETSAT SLSTR L2 NRT AOD Collection 3.0, SL_2_AOD) using the sunphotometer measurements. The SLSTR and sunphotometer measurements were selected within one hour time interval and within one degree in latitude and longitude. The SLSTR AOD at 550, 670, 865 nm, the fine-mode AOD at 550 nm, and the Angstrom exponents (AE, 550–865 nm) were compared to the sunphotometer measurements interpolated to the corresponding wavelengths. We found that the cloud screening in SLSTR AOD could be improved by removing the AOD retrievals from the pixels close to cloud edges. The SLSTR AOD values at 550 nm agree well with the sunphotometer measurements, with a linear regression slope of 0.920 and an offset of 0.011. The SLSTR AOD values at 670 and 865 nm are mostly smaller than the sunphotometer measurements. Consequently, the SLSTR AE is larger than that of the Microtops, with a linear regression slope of 0.767 and an offset of 0.780. Furthermore, the SLSTR fine-mode AOD values at 550 nm are larger than the Microtops fine-mode AOD values. Although the two datasets show a good linear relationship with a slope of 1.037, there is a positive offset of 0.025. The positive bias in the SLSTR AE and fine-mode AOD both suggest that the S3 SLSTR AOD algorithm has too many fine-mode aerosols in the aerosol models.",
+   "score": 14,
+   "tags": [
+    "ESA / Satellites"
+   ],
+   "id": "p77"
+  },
+  {
+   "key": "10.1029/2026jd047969",
+   "doi": "10.1029/2026jd047969",
+   "url": "https://doi.org/10.1029/2026jd047969",
+   "title": "Precipitation From Atmospheric Rivers Over the Southern Ocean as Observed at Macquarie Island",
+   "title_text": "Precipitation From Atmospheric Rivers Over the Southern Ocean as Observed at Macquarie Island",
+   "authors": [
+    "Abhishek Kumar",
+    "Andrew T. Prata",
+    "Peter T. May",
+    "Steven T. Siems"
+   ],
+   "source": "JGR: Atmospheres",
+   "short": "JGR Atmos.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-09",
+   "abstract": "Atmospheric rivers (ARs) are an important conduit for poleward moisture transport, yet their precipitation characteristics and dynamics over the remote Southern Ocean (SO) remain poorly constrained due to a lack of long‐term observations. Here we construct a 44‐year (1980–2023) climatology of ARs passing over Macquarie Island (MAC) (54.5°S, 158.9°E), a unique site with high‐quality surface and upper‐air observations located along the SO storm track. Using the ERA5 reanalysis data set together with an AR detection algorithm based on meridional integrated vapor transport (vIVT), we identify 408 AR events totaling just 0.9% of the time record yet contributing ∼3.9% of annual precipitation at MAC. AR frequency and duration exhibit statistically significant positive trends over the satellite era, driven primarily by strengthening meridional winds with a secondary contribution from increasing integrated water vapor. Composite analyses show that ARs impacting MAC are associated with enhanced anticyclonic rotation near New Zealand and deep cyclones far south of Australia, producing intense poleward moisture transport. Differences between heavily and weakly precipitating ARs reveal that higher‐precipitating AR events are consistently associated with stronger and deeper vertical ascent. Hourly precipitation observations at MAC reveal that ERA5 overestimates AR precipitation intensity (∼9.6%) but reproduces event‐scale totals and interannual variability with high fidelity. Our results demonstrate that while ARs are not the dominant contributor to long‐term precipitation biases at MAC, they play an increasing role in SO moisture transport and in delivering heat and moisture toward Antarctica, with important implications for future high‐latitude climate change.",
+   "score": 12,
+   "tags": [
+    "Southern Hemisphere"
+   ],
+   "id": "p78"
+  },
+  {
+   "key": "10.1007/s10236-026-01882-9",
+   "doi": "10.1007/s10236-026-01882-9",
+   "url": "https://doi.org/10.1007/s10236-026-01882-9",
+   "title": "Insights into ocean surface wave feedback on the atmosphere in the western tropical Atlantic",
+   "title_text": "Insights into ocean surface wave feedback on the atmosphere in the western tropical Atlantic",
+   "authors": [
+    "Hervé Giordani",
+    "Lotfi Aouf",
+    "Alice Dalphinet"
+   ],
+   "source": "Ocean Dynamics",
+   "short": "Ocean Dyn.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-09",
+   "abstract": "The ECUME parameterization has been extended to incorporate the influence of the sea state spectrum on turbulent surface fluxes. This wave-aware version, termed ECUME-WAVE, is implemented in coupled wave-atmosphere simulations to assess the impact of surface waves on atmospheric water and energy budgets over the Barbados region during the 2-month EUREC \\(^4\\) A field campaign. On monthly timescales, the presence of waves is found to reduce surface wind speeds by approximately \\(3\\%\\) , enhance latent heat fluxes by \\(5\\%\\) , and reduce sensible heat fluxes by a similar magnitude. Within the marine atmospheric boundary layer, waves increase liquid water content and decrease the vertical shear of horizontal wind by up to \\(30\\%\\) . A key and novel result of this study is that the influence of waves extends beyond the boundary layer to affect the entire troposphere. Specifically, wave effects lead to an increase in tropospheric precipitable water of up to \\(8.5\\%\\) , primarily due to enhanced surface evaporation (contributing \\(2.5\\%\\) ) and partially offset by advective drying ( \\(2\\%\\) ). In contrast, the impact of waves on the tropospheric heat budget is relatively small, as the surface-induced cooling from sensible heat fluxes ( \\(2\\%\\) ) is largely compensated by warming due to horizontal advection and diabatic processes (each contributing approximately \\(3.5\\%\\) ). Finally, assimilation of SWIM (Surface Waves Investigation and Monitoring) data is shown to moderate these wave-induced atmospheric adjustments, highlighting the potential of wave observations to constrain coupled model simulations.",
+   "score": 10,
+   "tags": [
+    "illegal discharge"
+   ],
+   "id": "p79"
+  },
+  {
+   "key": "10.5194/egusphere-2026-7096",
+   "doi": "10.5194/egusphere-2026-7096",
+   "url": "https://doi.org/10.5194/egusphere-2026-7096",
+   "title": "Modeling marine- and lake-terminated glaciers on GPUs with physics-informed machine learning (IGM v3.3.0)",
+   "title_text": "Modeling marine- and lake-terminated glaciers on GPUs with physics-informed machine learning (IGM v3.3.0)",
+   "authors": [
+    "Thomas Gregov",
+    "Sebastian H. R. Rosier",
+    "Tancrède P. M. Leger",
+    "Brandon D. Finley",
+    "Andreas Vieli",
+    "Guillaume Jouvet"
+   ],
+   "source": "EGUsphere",
+   "short": "EGUsphere",
+   "group": "preprint",
+   "broad": true,
+   "date": "2026-12-09",
+   "abstract": "Physics-informed machine-learning models running on GPUs have substantially improved glacier ice-flow modeling in recent years, in computational speed, spatial resolution and data assimilation. The Instructed Glacier Model (IGM), an open-source, differentiable and GPU-accelerated model that follows this approach for higher-order ice flow, has so far been limited to land-terminated glaciers. Extending it to water-terminated glaciers is challenging: membrane stresses couple the velocity of ice shelves and ice streams over long distances, which makes the ice-flow problem poorly conditioned and requires a neural network that captures these long-range interactions, while the grounding line and the calving front are free boundaries whose positions evolve with the glacier. Here, we extend IGM to such glaciers, entirely on GPU and within its raster formulation. Two developments make this possible: a Newton–CG solver with a multigrid preconditioner, which provides reference solutions of the ice-flow problem including the calving-front boundary condition, and a hybrid neural network that adds Fourier layers to convolutional ones, fed with physics-based input features and trained online with a second-order optimizer. The extension also includes the flotation condition, sub-shelf melt parametrizations, calving laws and two front-tracking methods, formulated as whole-array operations on a fixed grid so that no remeshing is needed as the fronts move. The implementation is verified against an analytical unconfined ice shelf and the MISMIP+ intercomparison, and applied to Sermeq Kujalleq (Jakobshavn Isbræ), Pine Island Glacier and Mendenhall Glacier. On the Pine Island geometry, the Newton–CG solver on one GPU matches PISM on 32 CPU cores for small problems and is up to ten times faster for large ones. On the three glaciers, the neural-network approach reproduces the trajectories of this reference solver, with surface speeds within 3–5 %, at a further 3 to 19 times lower cost on the two large domains, but with little gain on the small one. From these runs, we draw practical guidance for setting up such simulations.",
+   "score": 10,
+   "tags": [
+    "illegal discharge"
+   ],
+   "id": "p80"
+  },
+  {
+   "key": "10.1175/jcli-d-25-0707.1",
+   "doi": "10.1175/jcli-d-25-0707.1",
+   "url": "https://doi.org/10.1175/jcli-d-25-0707.1",
+   "title": "Drivers and Atmospheric Processes Associated with Drought Events over Morocco",
+   "title_text": "Drivers and Atmospheric Processes Associated with Drought Events over Morocco",
+   "authors": [
+    "Anas Oubaha",
+    "Victor Ongoma",
+    "Bouchra Ait Hssaine",
+    "Kenny Thiam Choy Lim Kam Sian",
+    "Lhoussaine Bouchaou",
+    "Abdelghani Chehbouni"
+   ],
+   "source": "Journal of Climate",
+   "short": "J. Climate",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-09",
+   "abstract": "Understanding the dynamics and drivers of drought is crucial for improving drought monitoring, risk management, and early warning efforts, especially in highly vulnerable regions. In Morocco, drought research has largely focused on long-term variability, with limited attention to atmospheric circulation mechanisms and moisture availability. This study has two objectives: (1) assess long-term drought variability in Morocco and evaluate the influence of large-scale teleconnections and regional processes; and (2) identify and contrast two main drought types, namely, subsidence-dominated and moisture-limited, by integrating circulation diagnostics with thermodynamic indicators. Using precipitation data from PERSIANN-CDR and atmospheric variables from ERA5 for 1991-2024, we analyse precipitation anomalies, Standardized Precipitation Evapotranspiration Index (SPEI-12), geopotential height, Total Column Water Vapour (TCWV), and vertical velocity fields for key dry and wet years in Morocco. Results show a modest, statistically non-significant drying trend, strongest in winter, with drought clusters in the mid-1990s, early 2000s, and early 2020s. Teleconnections strongly influence climate variability, yet their effects are nonlinear and interdependent. Wet composites are typically linked to negative phases of the North Atlantic Oscillation (NAO), Mediterranean Oscillation (MO), and Western Mediterranean Oscillation (WeMO), while ENSO association is weak. In contrast, dry composites are associated with persistent blocking highs, enhanced subsidence, and reduced TCWV reflecting lower moisture supply, despite different sea surface temperature (SST) configurations. Vertical atmospheric circulation diagnostics suggest that droughts emerge either from strong subsidence suppressing ascent, or from weak ascent that cannot generate precipitation because the atmospheric column is insufficiently moist. These findings highlight the need for a multi-index and process-based framework for diagnosing drought mechanisms in Mediterranean climates.",
+   "score": 9,
+   "tags": [
+    "ENSO",
+    "SST / ocean heat"
+   ],
+   "id": "p81"
+  },
+  {
+   "key": "10.1029/2026jc024801",
+   "doi": "10.1029/2026jc024801",
+   "url": "https://doi.org/10.1029/2026jc024801",
+   "title": "Wind‐Driven Antarctic Circumpolar Current‐Subpolar Gyre Interactions and Their Impact on Poleward Heat Transport Pathways",
+   "title_text": "Wind‐Driven Antarctic Circumpolar Current‐Subpolar Gyre Interactions and Their Impact on Poleward Heat Transport Pathways",
+   "authors": [
+    "N. B. Coffey",
+    "E. A. Wilson",
+    "C. J. Prend"
+   ],
+   "source": "JGR: Oceans",
+   "short": "JGR Oceans",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-09",
+   "abstract": "As the circumpolar westerly wind jet strengthens and shifts poleward under carbon dioxide forcing and stratospheric ozone depletion, the Southern Ocean is expected to undergo substantial changes in circulation, tracer transport, and ice melt. While comprehensive models and observations suggest complex zonally‐asymmetric responses, much of our theoretical understanding remains rooted in a zonally‐integrated overturning framework. To address this gap, we investigate how the Antarctic Circumpolar Current (ACC) and subpolar gyres co‐evolve in response to wind perturbations using a set of numerical experiments with idealized bathymetry that captures the zonally asymmetric embayment of subpolar gyres. For our westerly perturbations, anomalous poleward heat transport arises through the excitation of standing meanders at locations determined by bathymetry, with the magnitude of the response modulated by the background temperature gradients. In contrast, perturbing the polar easterlies, which alters the wind stress curl across the subpolar gyre, generates a zonal temperature dipole associated with changes in the eastern extent of the subpolar gyre. Both of these responses depend critically on bathymetric variations north of the continental shelf break. These interactions were further illustrated using a realistic, data‐assimilating ocean model by evaluating the Ross Gyre in 2021, when the relatively strong local westerlies and easterlies coincided with an eastward redirection of warm water inflow from the ACC, which led to cooling along the gyre's eastern limb. In summary, these findings provide insight into how future wind trends may alter both the supply and longitudinal pathways of ocean heat transport from the ACC to the Antarctic margin.",
+   "score": 7,
+   "tags": [
+    "Southern Hemisphere"
+   ],
+   "id": "p82"
+  },
+  {
+   "key": "10.5194/egusphere-2026-7204",
+   "doi": "10.5194/egusphere-2026-7204",
+   "url": "https://doi.org/10.5194/egusphere-2026-7204",
+   "title": "Process-based modelling of methane and nitrous oxide fluxes from paddy fields in India and Viet Nam on calibrated water level and soil redox potential",
+   "title_text": "Process-based modelling of methane and nitrous oxide fluxes from paddy fields in India and Viet Nam on calibrated water level and soil redox potential",
+   "authors": [
+    "Itsuki C. Handoh",
+    "Rie Sakai",
+    "Tadao Aoda",
+    "Takeo Onishi",
+    "Takashi S. T. Tanaka",
+    "Aung Zaw Oo",
+    "Tamon Fumoto",
+    "Nobuko Katayanagi",
+    "Shigeto Sudo",
+    "Soken Matsuda"
+   ],
+   "source": "EGUsphere",
+   "short": "EGUsphere",
+   "group": "preprint",
+   "broad": true,
+   "date": "2026-12-09",
+   "abstract": "Paddy methane models are usually evaluated against the same fluxes to which their water and redox components were tuned. Here the water level and soil redox potential of DRACO (Dynamic and Regulatory AWD Conditions Optimiser) were calibrated against their own records at research plots in Tamil Nadu, India, and an anchored commercial field in the Red River Delta, Viet Nam, and methane was predicted and evaluated against chamber fluxes not used in any fit. Methane is simulated with CH4MOD, driven by dated organic-matter inputs, root exudation and the calibrated redox potential; nitrous oxide adds fertiliser and drainage pulses to a redox background, with five parameters fitted on one Indian year and tested on the next. At the eight Indian field-seasons, the median absolute error of seasonal methane was 10.6 %, against 12.4 % for DNDC-Rice when both were integrated over the sampling days, and 23.4 % against 8.5 % relative to the published seasonal totals. The corresponding errors were 18.8 % for global warming potential (DNDC-Rice 10.1 %) and 55.8 % for nitrous oxide in the year withheld from its fit (DNDC-Rice 61.4 %). At the twelve Vietnamese field-seasons, with irrigation set by the model, the methane error was 27.1 %, and 26.7 % when Sentinel-1/2 observations were assimilated; assimilation improved neither the water level nor the redox potential. The limitation lies in the observation that enters the filter. An inundation fraction, converted to a water level by a two-state mixture, conveys little more than whether a plot is ponded. Adding iron and sulphate acceptor pools counted twice the effect of drainage already represented by the redox factor. Without records of organic inputs, simulated methane was underestimated by more than half. Neither the delayed onset of methane emission after flooding nor native soil organic matter (about a fifth of methane carbon) is represented explicitly.",
+   "score": 6,
+   "tags": [
+    "ESA / Satellites"
+   ],
+   "id": "p83"
+  },
+  {
+   "key": "10.5194/egusphere-2026-7448",
+   "doi": "10.5194/egusphere-2026-7448",
+   "url": "https://doi.org/10.5194/egusphere-2026-7448",
+   "title": "Estimation of daily snow density over the Northern Hemisphere using a spatiotemporal ConvLSTM model",
+   "title_text": "Estimation of daily snow density over the Northern Hemisphere using a spatiotemporal ConvLSTM model",
+   "authors": [
+    "Yanxing Hu",
+    "Tao Che",
+    "Liyun Dai",
+    "Guigang Wang"
+   ],
+   "source": "EGUsphere",
+   "short": "EGUsphere",
+   "group": "preprint",
+   "broad": true,
+   "date": "2026-12-09",
+   "abstract": "Snow density is a key variable for estimating snowmelt water resources and assessing hazards such as avalanches and floods, yet its strong spatiotemporal variability limits the accuracy of existing large-scale products. We developed a spatiotemporal convolutional long short-term memory (ConvLSTM) model that integrates ground-based observations of snow depth, snow pressure, and snow water equivalent (SWE) across the Northern Hemisphere with reanalysis, snow classification, topographic, and in situ data. Using 14 spatial predictors and three temporal features, the model was trained on 1982–2012 data, optimized on 2013–2015, and independently tested on 2016–2020. On the test set it achieved a coefficient of determination (R²) of 0.736, a mean absolute error of 0.034 g cm⁻³, and a root mean square error of 0.049 g cm⁻³. Independent validation against 1859 samples from 10 reference sites of the Earth System Model–Snow Model Intercomparison Project gave an R² of 0.690, outperforming the ERA5-Land snow density product (R² = 0.354). We therefore produced a daily snow density dataset at 0.1° resolution covering the Northern Hemisphere from 1 September 1982 to 30 June 2026; estimates from 2021 onward are temporal extrapolations without observational constraints. To our knowledge, this is the first dataset combining hemispheric coverage, daily resolution, and a multi-decadal record, representing snow density as a spatially continuous, time-evolving field rather than fixed-density assumptions. The dataset supports snow hydrological research, snowmelt water resource estimation, and SWE assessment; future work should extend observational constraints into the extrapolated period and reduce uncertainties during snowmelt.",
+   "score": 6,
+   "tags": [
+    "algal bloom / phytoplankton"
+   ],
+   "id": "p84"
+  },
+  {
+   "key": "10.1038/s41467-026-79884-w",
+   "doi": "10.1038/s41467-026-79884-w",
+   "url": "https://doi.org/10.1038/s41467-026-79884-w",
+   "title": "Scalable manufacturing of piezoelectric-magnetostrictive composites for large-area magnetoelectric antenna arrays",
+   "title_text": "Scalable manufacturing of piezoelectric-magnetostrictive composites for large-area magnetoelectric antenna arrays",
+   "authors": [
+    "Jianle Liu",
+    "Wei Dan",
+    "Shizhan Jiang",
+    "Ziyun Chen",
+    "Zhaoqiang Chu",
+    "Jie Jiao",
+    "Fan Yang",
+    "Tianxiang Nan"
+   ],
+   "source": "Nature Communications",
+   "short": "Nat. Commun.",
+   "group": "journal",
+   "broad": true,
+   "date": "2026-12-09",
+   "abstract": "Piezoelectric-magnetostrictive composites-based magnetoelectric (ME) antenna provides a compact route to ultra-low-frequency wireless communication, especially for cross-medium transmission. However, the scalable emission of ME antenna arrays deployment has been limited by the poor reproducibility of large-area composite fabrication. Here, we report a scalable, large-area, and partially automated fabrication strategy for piezoelectric-magnetostrictive composites with controlled interfacial coupling and highly reproducible antenna performance. This process enables composite volume scaling, giving over twofold increase in emitted magnetic field relative to conventional fabrication. Using the fabricated 25-element arrays, we achieve an emission magnetic flux density of 13 pT at 100 m, more than two orders of magnitude higher than previously reported ME antennas operating at similar frequencies, and demonstrate communication over distances up to 1.5 km. In a marine environment, we further demonstrate cross-medium air-sea communication over 23.6 m, at data rates up to 300 bps. These results identify scalable, large-area composite fabrication as a route from laboratory ME antenna prototypes to reproducible arrays for cross-medium communications.",
+   "score": 5,
+   "tags": [
+    "illegal discharge"
+   ],
+   "id": "p85"
+  },
+  {
+   "key": "10.1029/2025jc023940",
+   "doi": "10.1029/2025jc023940",
+   "url": "https://doi.org/10.1029/2025jc023940",
+   "title": "New Noble Gas‐Derived Parameterizations of Arctic Air‐Sea‐Ice Gas Exchange Processes",
+   "title_text": "New Noble Gas‐Derived Parameterizations of Arctic Air‐Sea‐Ice Gas Exchange Processes",
+   "authors": [
+    "Chiara‐Marlen Hubner",
+    "Stanley Scott",
+    "Yannis Arck",
+    "Lea Michel",
+    "Edith Engelhardt",
+    "Werner Aeschbach"
+   ],
+   "source": "JGR: Oceans",
+   "short": "JGR Oceans",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-09",
+   "abstract": "The Arctic Ocean is an important carbon sink for the climate system, but ventilation and carbon estimates rely on weakly constrained air‐sea‐ice gas exchange parameterizations and the resulting surface saturations of trace gases. Here, we have developed four new parameterizations for Arctic air‐sea‐ice gas exchange and tested them against measurements of noble gases from water samples taken from the entire water column during the Synoptic Arctic Survey expedition SAS‐Oden 2021. In this first study of all five stable noble gases in the Arctic, we identify three dominant air‐sea‐ice gas exchange processes: cooling, excess air from small bubbles, and sea ice formation/melting. These effects are parameterized in two “static” and two “dynamic” mixed reactor‐type models. Fitting said models to our data suggests displacement of noble gas concentrations from equilibrium via a cooling of Arctic surface waters by to and up to 5% of the polar surface water freezing into sea ice. We use our parameterizations to predict that the saturations of in the Arctic are higher than those of CFC‐12: by % in the Atlantic layer and % in the deep water. We mainly attribute the greater over saturations in compared to CFC‐12 to the higher sensitivity of to excess air. Improving previous parameterizations and saturation predictions by accounting for sea ice and excess air, our results have the potential to enhance ventilation and carbon uptake estimates in future studies and may even allow for monitoring sea ice processes and their impact on water mass formation.",
+   "score": 4,
+   "tags": [],
+   "id": "p86"
+  },
+  {
+   "key": "arxiv:2612.13574",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2612.13574",
+   "title": "Atmospheric blocking steers atmospheric rivers poleward and fuels polar warm extremes",
+   "title_text": "Atmospheric blocking steers atmospheric rivers poleward and fuels polar warm extremes",
+   "authors": [
+    "Yuan-Bing Zhao",
+    "Lei Wang",
+    "Michael Battalio"
+   ],
+   "source": "arXiv",
+   "short": "arXiv physics.ao-ph",
+   "group": "preprint",
+   "broad": false,
+   "date": "2026-12-08",
+   "abstract": "Atmospheric blocking reorganizes heat and moisture transport across the extratropics, yet how it redirects atmospheric rivers (ARs) and shapes high-latitude temperature extremes remains poorly understood. Using ERA5 and a global AR catalog for 1979-2019, we investigate blocking-related AR and temperature variability across both hemispheres and seasons. Blocking systematically shifts AR occurrence poleward, increasing its frequency by more than 50% poleward of major blocking regions while decreasing it by more than 50% equatorward. As blocks develop, zonally integrated poleward moist static energy transport strengthens, with winter increases exceeding 0.5 PW. AR occurrence peaks near blocking maturity on the poleward flank, while surface warming peaks later and persists into decay. In both hemispheres during winter, warming exceeds 4 K, and the 99th-percentile warm extremes occur more than four times as frequently as climatology. Across individual blocking events, accumulated AR-blocking overlap is consistently correlated with accumulated poleward-sector warming (r = 0.53-0.63). Events with greater AR overlap exhibit stronger and more persistent warming, with mean peak anomalies reaching approximately 6 K in both hemispheres. Our findings identify blocking-AR interactions as a key link between midlatitude circulation and polar warm extremes.",
+   "score": 3,
+   "tags": [],
+   "id": "p87"
+  },
+  {
+   "key": "10.1038/s41612-026-01610-6",
+   "doi": "10.1038/s41612-026-01610-6",
+   "url": "https://doi.org/10.1038/s41612-026-01610-6",
+   "title": "High-resolution large ensemble for extreme precipitation forecasting with multiple AI weather models",
+   "title_text": "High-resolution large ensemble for extreme precipitation forecasting with multiple AI weather models",
+   "authors": [
+    "Yanbo Nie",
+    "Agniv Sengupta",
+    "Daniel F. Steinhoff",
+    "Jorge Baño-Medina",
+    "Luca Delle Monache"
+   ],
+   "source": "npj Climate and Atmospheric Science",
+   "short": "npj Clim. Atmos. Sci.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-09",
+   "abstract": "Forecasting extreme precipitation remains challenging due to the computational cost of high-resolution ensemble modeling. Although high-resolution artificial intelligence (AI)-based weather models can be comparably accurate and remarkably efficient compared to numerical weather prediction (NWP) systems, their potential for probabilistic precipitation forecasting, critical for decision-making, remains in its early stages. Here, we present a framework that generates high-resolution large ensembles using AI models over the western United States. Our approach integrates initial condition perturbations from NWP with model uncertainty derived from multiple stretched-grid AI checkpoints. This AI ensemble shows advantages in selected metrics over state-of-the-art NWP systems in predicting extreme precipitation, but has a less favorable spread–error relationship. Furthermore, we introduce two strategies, distribution correction and hierarchical modeling, to enhance the AI ensemble’s performance. By generating skillful probabilistic forecasts at a fraction of the traditional computational cost, this framework presents a promising pathway for operational forecasting of extreme weather.",
+   "score": 2,
+   "tags": [],
+   "id": "p88"
+  },
+  {
+   "key": "10.1175/jpo-d-25-0240.1",
+   "doi": "10.1175/jpo-d-25-0240.1",
+   "url": "https://doi.org/10.1175/jpo-d-25-0240.1",
+   "title": "Bottom boundary-interior exchange quantified with a long-term mooring volume budget",
+   "title_text": "Bottom boundary-interior exchange quantified with a long-term mooring volume budget",
+   "authors": [
+    "Bethan L. Wynne-Cattanach",
+    "Gunnar Voet",
+    "Alberto C. Naveira Garabato",
+    "Carl Spingys",
+    "Hans van Haren",
+    "Raffaele Ferrari",
+    "Matthew H. Alford"
+   ],
+   "source": "Journal of Physical Oceanography",
+   "short": "JPO",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-09",
+   "abstract": "Turbulent mixing at steep topographic boundaries is thought to play an important role in maintaining the abyssal overturning circulation by driving diapycnal upwelling and exchange between the boundary region and the ocean interior. Previous studies have inferred boundary-interior exchange indirectly from observations of tracer anomalies and short-term microstructure turbulence measurements that imply along-slope convergence of turbulence-driven volume transport. Here, we provide a direct estimate of volume transport away from the boundary using a near-bottom volume budget constructed from moored time series of temperature and velocity within a continental slope canyon in the Rockall Trough. The resulting exchange between the boundary region and the interior, diagnosed from convergence and divergence of the along-canyon velocity, and, where available, the across-canyon velocity, varies across a broad range of timescales. Significant exchange with the interior occurs at tidal timescales, which may contribute to tidally driven restratification of the near-boundary region. Volume transports low-pass filtered at 20 days suggest that along-isotherm ejection away from the boundary is persistent at the location of the deepest mooring, 5 km downslope from the canyon head, but is significantly weaker further up the canyon. In the region where ejection occurs, 75% of up-canyon flow is ejected into the interior. The along-canyon volume transport is balanced by diathermal transport on long timescales, suggesting that variability in turbulence can drive long-term exchange between the boundary layer and the interior, linking localized mixing processes near topography to the larger-scale circulation.",
+   "score": 2,
+   "tags": [],
+   "id": "p89"
+  },
+  {
+   "key": "10.1175/bams-d-25-0176.1",
+   "doi": "10.1175/bams-d-25-0176.1",
+   "url": "https://doi.org/10.1175/bams-d-25-0176.1",
+   "title": "A Decade of Partnership and Profiling in the Lower Atmosphere: The CLAMPS Experience",
+   "title_text": "A Decade of Partnership and Profiling in the Lower Atmosphere: The CLAMPS Experience",
+   "authors": [
+    "Elizabeth N. Smith",
+    "Tyler M. Bell",
+    "Petra M. Klein",
+    "Joshua G. Gebauer",
+    "David D. Turner"
+   ],
+   "source": "Bulletin of the American Meteorological Society",
+   "short": "BAMS",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-09",
+   "abstract": "Over the last few decades, reports from the National Academies, NASA, and others have identified the lack of profile observations in the lowest layer of Earth’s atmosphere as a critical hindrance to advancing atmospheric prediction. The so-called atmospheric boundary-layer data gap has prompted development of new observing systems by multiple research groups. In 2015, a team at the University of Oklahoma and the National Severe Storms Laboratory established the Collaborative Lower Atmospheric Mobile Profiling System (CLAMPS) concept—an integrated platform designed for flexible, multi-purpose boundary layer profiling rather than a single scientific objective. Over the past decade, two CLAMPS platforms have collected high-temporal resolution observations across diverse locations and conditions, supporting numerous research objectives and serving as a prototype for next-generation observing networks. This article provides a comprehensive review of the CLAMPS concept, its operational history, and lessons learned from a decade of deployments. We present a summary of datasets collected and analyze the science CLAMPS has enabled through direct applications and downstream impacts via bibliometric visualization techniques. We conclude with discussing the platform’s evolution against today’s landscape of emerging observation technologies and evolving atmospheric research needs.",
+   "score": 2,
+   "tags": [],
+   "id": "p90"
+  },
+  {
+   "key": "10.1029/2026jd048310",
+   "doi": "10.1029/2026jd048310",
+   "url": "https://doi.org/10.1029/2026jd048310",
+   "title": "Refined Parameterization of Source Currents in the Direct‐Current Global Electric Circuit",
+   "title_text": "Refined Parameterization of Source Currents in the Direct‐Current Global Electric Circuit",
+   "authors": [
+    "Fedor G. Sarafanov",
+    "Nikolay N. Slyunyaev",
+    "Nikolay V. Ilin",
+    "Evgeny A. Mareev"
+   ],
+   "source": "JGR: Atmospheres",
+   "short": "JGR Atmos.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-09",
+   "abstract": "Since the direct‐current global electric circuit (GEC) is maintained by charge‐separation currents inside electrified clouds, its simulation with large‐scale models of atmospheric dynamics requires parameterizing these source currents in terms of atmospheric variables via associating charge separation with deep convection. However, it is known that parameterizations based on convective parameters alone tend to underestimate the amplitude of the diurnal variation of the GEC and incorrectly reproduce its seasonal variation. Here we propose a refined parameterization that estimates source currents by combining convective parameters with surface air temperature, which also characterizes deep convection, albeit indirectly. The dependence of source currents on temperature makes it possible to enhance the role of nonequatorial contributions to the GEC while correctly reproducing their seasonal behavior, determined by local insolation changes. To accurately reproduce diurnal cycles of continental contributions to the GEC, temperature is taken with a 2‐hr lag, reflecting the delay between surface heating and the development of convection. With the refined parameterization, the simulated diurnal and seasonal variations of the GEC show substantially better agreement with observations: After introducing the temperature factor, the amplitude of the diurnal variation increases from about 17% to 29% of the mean (the observed value being about 32%), and its main maximum shifts to 19–20 UTC (close to the observed one); the seasonal variation retains approximately the same amplitude but changes from a semiannual cycle to a unimodal annual cycle, with a broad boreal‐summer maximum (also consistent with observations).",
+   "score": 1,
+   "tags": [],
+   "id": "p91"
+  },
+  {
+   "key": "10.1175/jcli-d-26-0061.1",
+   "doi": "10.1175/jcli-d-26-0061.1",
+   "url": "https://doi.org/10.1175/jcli-d-26-0061.1",
+   "title": "A Seasonal and Geospatial Comparison of CERES-Derived Downward Shortwave Surface Radiation Fluxes to Ground-Based Observations from 2018–2022",
+   "title_text": "A Seasonal and Geospatial Comparison of CERES-Derived Downward Shortwave Surface Radiation Fluxes to Ground-Based Observations from 2018–2022",
+   "authors": [
+    "Bradley Lamkin",
+    "Jens Redemann",
+    "Connor Flynn",
+    "Ian Chang",
+    "Lan Gao",
+    "Seiji Kato",
+    "Bradley Illston",
+    "Paul Stackhouse",
+    "Feng Xu"
+   ],
+   "source": "Journal of Climate",
+   "short": "J. Climate",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-09",
+   "abstract": "A thorough understanding of how clouds influence satellite-derived radiative fluxes at the surface is needed to improve the assessment of Earth’s radiation budget. We compare two Clouds and the Earth’s Radiant Energy System (CERES) surface shortwave radiation products, the Single Scanner Footprint (SSF) and the Cloud and Radiative Swath (CRS), with observations of the total (i.e., direct plus diffuse) incoming solar radiation made by ground-based observations from the Oklahoma Mesonet. The more recently introduced CERES-CRS algorithm was developed to include a more complex treatment of clouds than CERES-SSF. We examine seasonal cloud properties, including cloud optical depth, cloud fraction, and cloud top height, to elucidate the CERES-Mesonet differences. We find generally less agreement between CERES and Mesonet in the Spring and Summer. Our results show a normalized mean bias error in CERES-SSF surface fluxes that increases with increasing cloud fraction and reaches nearly 10% for cloud fractions above 90%. By comparison, the newly developed CERES-CRS product yields lower normalized mean bias errors of about 2% across all cloud fraction bins. This finding implies a significant improvement in estimating shortwave surface radiative fluxes realized by the CERES-CRS product, which should consequently be used over CERES-SSF, especially in high cloud fraction applications.",
+   "score": 0,
+   "tags": [],
+   "id": "p92"
+  },
+  {
+   "key": "10.1016/j.pocean.2026.103876",
+   "doi": "10.1016/j.pocean.2026.103876",
+   "url": "https://doi.org/10.1016/j.pocean.2026.103876",
+   "title": "Mapping high-mode internal tide generation and dissipation in the Deep South China Sea",
+   "title_text": "Mapping high-mode internal tide generation and dissipation in the Deep South China Sea",
+   "authors": [
+    "Jia You",
+    "Zhenhua Xu",
+    "Peiwen Zhang",
+    "Yuankai Zhou",
+    "Jianping Gan"
+   ],
+   "source": "Progress in Oceanography",
+   "short": "Prog. Oceanogr.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-09",
+   "abstract": "",
+   "score": 0,
+   "tags": [],
+   "id": "p93"
+  },
+  {
+   "key": "10.1016/j.ocemod.2026.102875",
+   "doi": "10.1016/j.ocemod.2026.102875",
+   "url": "https://doi.org/10.1016/j.ocemod.2026.102875",
+   "title": "From the Strait of Gibraltar to the Atlantic: Realistic large-scale laboratory experiments of the Mediterranean Outflow",
+   "title_text": "From the Strait of Gibraltar to the Atlantic: Realistic large-scale laboratory experiments of the Mediterranean Outflow",
+   "authors": [
+    "S.L. Bardoel",
+    "R.F. Sánchez-Leal",
+    "M.E. Negretti"
+   ],
+   "source": "Ocean Modelling",
+   "short": "Ocean Model.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-09",
+   "abstract": "",
+   "score": 0,
+   "tags": [],
+   "id": "p94"
+  },
+  {
+   "key": "10.1175/jas-d-26-0107.1",
+   "doi": "10.1175/jas-d-26-0107.1",
+   "url": "https://doi.org/10.1175/jas-d-26-0107.1",
+   "title": "Backscatter in Radiative-Convective Equilibrium",
+   "title_text": "Backscatter in Radiative-Convective Equilibrium",
+   "authors": [
+    "Kwan Tsaan Lai",
+    "Michael L. Waite"
+   ],
+   "source": "Journal of the Atmospheric Sciences",
+   "short": "JAS",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-09",
+   "abstract": "To better understand subfilter energy transfers in numerical simulations of convection, a subfilter energy transfer analysis of an idealized radiative-convective equilibrium simulation is performed. Energy transfers at a horizontal scale of 4 km are calculated by filtering a 1-km resolution simulation with box, Gaussian, and spectral cutoff filters. The net subfilter energy transfer rate is found to be dissipative in the upper troposphere and backscattering in the lower stratosphere, consistent with the energy transfer direction from the nonlinear energy flux analysis. At both levels, the net subfilter energy transfer rate is a relatively small difference between large local upscale and downscale transfers. The box filter and the Gaussian give almost identical results, while the spectral cutoff filter results in significantly stronger dissipation and backscatter. Regions with deep convection are responsible for the strongest dissipation and backscatter, suggesting that the structure and dynamics of the large-scale flow are found to determine the generation of dissipation and backscatter. The lack of backscatter in common dissipative subgrid turbulence schemes may lead to an inaccurate representation of the local subgrid energy transfers.",
+   "score": 0,
+   "tags": [],
+   "id": "p95"
   }
  ],
  "brief": [],
