@@ -25,10 +25,8 @@ settings:
 
 # A few sentences about your research. With AI on, it is used to explain why a top pick matters to you.
 my_research: >
-  Ocean and climate scientist interested in climate variability from interannual to
-  multidecadal timescales: Atlantic multidecadal variability, the AMOC and tipping points,
-  ENSO and Indian Ocean modes, monsoons, Southern Hemisphere circulation, air-sea
-  interaction, teleconnections and coupled climate models.
+  Ocean and coastal research scientist interested in ocean remote sensing research and optical algorithms from seasonal to interannual to
+  multidecadal timescales in the context of water quality, marine pollution and algal blooms monitoring.
 
 # How papers are scored. Each topic counts once per paper:
 # weight x2 if a term is in the title, weight x1 if only in the abstract.
@@ -37,25 +35,13 @@ my_research: >
 # Spaces and hyphens are interchangeable (air-sea = air sea = air–sea). Accents are ignored (El Nino = El Niño).
 # Topics with weight 3 or more are shown as tags on each paper.
 interests:
-  - {topic: AMV / AMO, weight: 5, terms: [AMV, AMO, Atlantic multidecadal, Atlantic multi-decadal, Atlantic decadal]}
-  - {topic: AMOC / overturning, weight: 5, terms: [AMOC, Atlantic meridional overturning, meridional overturning, overturning circulation, thermohaline circulation]}
-  - {topic: Tipping points, weight: 5, terms: [tipping point*, tipping element*, TIPMIP, bistab*, abrupt climate change, AMOC collapse]}
-  - {topic: Wavenumber-4, weight: 5, terms: [wavenumber 4, wave number 4, wave 4, zonal wave 4, wavenumber four, subtropical dipole*]}
-  - {topic: Tropical Atlantic, weight: 5, terms: [tropical Atlantic, Atlantic Nino*, Atlantic meridional mode, Atlantic zonal mode, Benguela Nino*]}
-  - {topic: Indian Ocean modes, weight: 5, terms: [Indian Ocean Dipole, IOD, Indian Ocean basin mode, Indian Ocean subtropical dipole]}
-  - {topic: Indian monsoon, weight: 5, terms: [Indian summer monsoon, Indian monsoon, ISMR, South Asian monsoon, monsoon onset]}
+  - {topic: algal bloom / phytoplankton , weight: 5, terms: [multidecadal, decadal, algal blooms, phytoplankon, harmful algal blooms, HAB]}
+  - {topic: ESA / Satellites, weight: 5, terms: [Sentinel, Sentinel-1, Sentinel-2, Sentinel-3, OLIC, SAR, MSI, SLSTR]}
+  - {topic: illegal discharge, weight: 5, terms: [oil slick, oil surface, marine]}
   - {topic: ENSO, weight: 3, terms: [ENSO, El Nino*, La Nina*]}
-  - {topic: Pacific decadal, weight: 3, terms: [PDO, IPO, Pacific decadal, Interdecadal Pacific]}
-  - {topic: Decadal variability, weight: 3, terms: [decadal variability, multidecadal, multi-decadal, interdecadal, decadal prediction*, decadal predictability, decadal forecast*]}
   - {topic: Monsoons, weight: 3, terms: [monsoon*]}
-  - {topic: Indian Ocean, weight: 3, terms: [Indian Ocean]}
   - {topic: Southern Hemisphere, weight: 3, terms: [Southern Hemisphere, Southern Annular Mode, SAM, Southern Ocean, South Atlantic, South Pacific]}
-  - {topic: North Atlantic, weight: 3, terms: [North Atlantic, NAO, subpolar gyre, Labrador Sea, Gulf Stream]}
-  - {topic: Teleconnections, weight: 3, terms: [teleconnection*, Rossby wave*, wave train*, stationary wave*, Kelvin wave*]}
-  - {topic: Air-sea interaction, weight: 3, terms: [air-sea, ocean-atmosphere, atmosphere-ocean, coupled ocean, mixed layer, Bjerknes feedback, WES feedback, wind-evaporation-SST]}
   - {topic: SST / ocean heat, weight: 3, terms: [sea surface temperature*, SST, SSTs, ocean heat content, ocean heat uptake, ocean warming, marine heatwave*]}
-  - {topic: Models & experiments, weight: 3, terms: [CMIP*, large ensemble*, pacemaker, hosing, freshwater forcing, freshwater flux*, DAMIP, aerosol forcing, internal variability, forced response]}
-  - {topic: Tropical circulation, weight: 3, terms: [ITCZ, Intertropical Convergence Zone, Walker circulation, Hadley circulation, Hadley cell*]}
   - {topic: Ocean, weight: 1, terms: [ocean*, sea level, upwelling, thermocline, salinity, boundary current*, eddy, eddies]}
   - {topic: Climate, weight: 1, terms: [climat*, global warming, warming, reanalys*, Earth system model*, paleoclimat*]}
   - {topic: Atmosphere, weight: 1, terms: [atmospher*, precipitation, rainfall, drought*, heatwave*, jet stream, storm track*, circulation]}
