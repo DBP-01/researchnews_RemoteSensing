@@ -20,13 +20,9 @@
    "broad": true,
    "date": "2026-12-09",
    "abstract": "The Indian Ocean Dipole (IOD) profoundly affects global climate, yet models overestimate its amplitude, especially in the eastern equatorial Indian Ocean (EEIO). Here using simulations from the CMIP6 High Resolution Model Intercomparison Project, we find that increasing oceanic resolution reduces IOD‐related sea surface temperature (SST) variability in the EEIO, which is attributable to an alleviated Pacific cold tongue bias in eddy‐resolving models that modulates the tropical Indian Ocean (IO) mean state and weakens IOD‐favorable feedbacks. Specifically, a relatively warmer tropical Pacific strengthens the equatorial IO easterlies that cool mean SST in the EEIO by weakening the Walker circulation and induce subsurface warming in the central IO via ocean wave adjustments. The colder EEIO suppresses atmospheric convection inhibiting wind response to SST, while the warmer subsurface reduces ocean stratification weakening thermocline response to wind. Our results suggest that revolving oceanic eddies can improve IOD's amplitude simulation via a remote Pacific control.",
-   "score": 29,
+   "score": 7,
    "tags": [
-    "Indian Ocean modes",
-    "Indian Ocean",
-    "SST / ocean heat",
-    "Models & experiments",
-    "Tropical circulation"
+    "SST / ocean heat"
    ],
    "id": "p1"
   },
@@ -56,14 +52,10 @@
    "broad": true,
    "date": "2026-12-08",
    "abstract": "Decadal variability is a major source of climate predictability, yet its evolution and drivers in the Indo-Pacific Warm Pool remain unclear. Here we combine observations and model experiments to show coherent amplification of Indo-Pacific ocean–atmosphere decadal variability since the early 1990s. Warm-pool convective variability increases by 70% ± 5% from 1960–1989 to 1990–2019. A stronger positive warm-pool precipitation phase accompanies enhanced negative precipitation anomalies over tropical Africa and the central equatorial Indo-Pacific. This amplification is associated with reorganized Indo-Pacific sea surface temperature relationships: negative Interdecadal Pacific Oscillation-like anomalies accompany cold eastern Indian Ocean–western Pacific anomalies before 1990 but warm anomalies thereafter. Model attribution supports an important external-forcing contribution to this cross-basin reorganization. The later configuration is associated with stronger Walker-circulation and moisture-convergence variability, alongside amplified upper-ocean salinity, current and sea-level variability. These results reveal how external forcing and internal variability shape the observed amplification of Indo-Pacific decadal variability, with implications for regional wet and dry conditions and near-term climate prediction.",
-   "score": 27,
+   "score": 19,
    "tags": [
-    "Pacific decadal",
-    "Decadal variability",
-    "Air-sea interaction",
-    "SST / ocean heat",
-    "Models & experiments",
-    "Tropical circulation"
+    "algal bloom / phytoplankton",
+    "SST / ocean heat"
    ],
    "id": "p2"
   },
@@ -83,14 +75,10 @@
    "broad": false,
    "date": "2026-12-07",
    "abstract": "Under global warming, South Asian summer monsoon (SASM) precipitation has undergone pronounced regional redistribution in recent decades, with increased rainfall and flood risk over western India and Pakistan (WIP). This study investigates recent WIP precipitation changes and their associated forcings and physical processes. SASM precipitation exhibits an east–west contrasting pattern, with enhanced rainfall over WIP and suppressed rainfall over the eastern Indian Peninsula. This pattern is significantly correlated with reduced sea ice over the East Siberian Sea in March, especially over the past two decades. The March sea-ice loss induces the polar vortex to shift toward the North Atlantic sector and excites a North Atlantic tripole sea surface temperature (SST) pattern. In turn, this excites a mid-to-high-latitude Rossby wave train that splits into two downstream branches: The first branch induces an anticyclone and surface warming over the central-western Tibetan Plateau (TP), extends the South Asian High (SAH) westward, and enhances Arabian Sea moisture transport toward WIP. The second branch drives an asymmetric tropical western Pacific SST response, forming a zonal SST gradient that shifts the ascending branch of the Walker circulation and strengthens low-level cyclonic circulation and moisture convergence over WIP. Such changes collectively establish favorable circulation and moisture conditions for the westward extension of SASM precipitation and increased WIP rainfall. CMIP6 SSP2-4.5 simulations and PAMIP experiments provide model-based support for these physical processes under future Arctic sea-ice loss and warming. This study provides a new perspective for understanding and predicting the regional redistribution of SASM precipitation.",
-   "score": 26,
+   "score": 14,
    "tags": [
     "Monsoons",
-    "North Atlantic",
-    "Teleconnections",
-    "SST / ocean heat",
-    "Models & experiments",
-    "Tropical circulation"
+    "SST / ocean heat"
    ],
    "id": "p3"
   },
@@ -111,12 +99,11 @@
    "broad": false,
    "date": "2026-12-07",
    "abstract": "Coastal El Niño events in the Eastern Boundary Upwelling system off Peru have garnered significant attention due to their substantial societal impacts. The recent events, 2017 and 2023, rank amongst the strongest on record, raising concerns about their future behavior. This study relies on the CESM2 Large Ensemble (CESM2-LE) to explore how the frequency, intensity and spatial patterns of coastal events may evolve throughout the 21st century under a SSP3-7.0 scenario. Initially, an evaluation of the model revealed a pattern bias associated with a too energetic South Pacific Meridional Mode (SPMM) and a weaker North Pacific Meridional Mode (NPMM), both patterns known to affect coastal warming. Nevertheless, the model realistically simulates precipitation during coastal events in both their cold and warm phases and captures a strong link to Pacific Meridional Modes (PMMs). Across the SSP3-7.0 period (2015–2100), warm coastal events identified using our 0.3 °C classification are simulated to be 40% less frequent than in the historical period but are associated with a precipitation increase of approximately 2 mm/day due to increased sea surface temperatures in the mean state. SSP3-7.0 climatological precipitation levels during February-March-April (FMA) from the third decade of the 21st century onward are projected to match those currently seen during extreme events, such as the 2017 coastal El Niño episode. Coastal La Niña, conversely, exhibits no meaningful change in frequency but shows stronger negative SST anomalies and may serve as intervals of moderate rather than extreme precipitation in the SSP3-7.0 scenario.",
-   "score": 22,
+   "score": 16,
    "tags": [
     "ENSO",
     "Southern Hemisphere",
-    "SST / ocean heat",
-    "Models & experiments"
+    "SST / ocean heat"
    ],
    "id": "p4"
   },
@@ -143,12 +130,11 @@
    "broad": false,
    "date": "2026-12-07",
    "abstract": "Global surface air temperature reached unprecedented levels in 2023 and 2024, exceeding 1.5 °C above pre-industrial levels in 2024. While the tropical Pacific sea surface temperature variability has been known as the primary internal driver of global surface temperature variability, the concurrent El Niño alone cannot fully account for the exceptional persistence and magnitude of global warming over 2023–2024. Here we show that the 2023–2024 global surface warming is tied to the combined effect of the North Atlantic basin-wide marine heatwave and El Niño in the tropical Pacific, superimposed on radiatively forced warming. Our climate model pacemaker experiments show that a simulation incorporating the effect of record-high North Atlantic sea surface temperatures much more closely tracks the observed 2023–2024 global surface temperature anomalies than a simulation driven only by tropical Pacific variability and radiative forcing, which, however, reproduces the preceding 40-year variability quite well. This North Atlantic effect is comparable to the tropical Pacific influence for 2023–2024, with pronounced warming over the Northern Hemisphere midlatitudes. While the North Atlantic surface temperature became almost neutral in 2025, if similar North Atlantic warming recurs in near future, it can amplify the global surface air temperature increases to an even higher level in the late 2020 s, compounding the effects of a strong El Niño event and anthropogenic forcing.",
-   "score": 21,
+   "score": 17,
    "tags": [
+    "illegal discharge",
     "ENSO",
-    "North Atlantic",
-    "SST / ocean heat",
-    "Models & experiments"
+    "SST / ocean heat"
    ],
    "id": "p5"
   },
@@ -171,11 +157,8 @@
    "broad": false,
    "date": "2026-12-08",
    "abstract": "The Red Sea and Arabian Gulf sustain a salinity‐driven overturning circulation that links arid marginal seas to the northwestern Indian Ocean, yet its three‐dimensional pathway connectivity remains incompletely resolved. Using 3D Lagrangian particle tracking within a well‐validated eddy‐resolving ocean model, we reconstruct this overturning framework in full and reveal a fundamental vertical partitioning of the outflow. The framework separates into a rapid, transient surface path and a dominant intermediate‐depth (100–800 m) path with multi‐year travel time. This subsurface branch carries the majority of the salinity anomaly and constitutes the primary reservoir through which marginal‐sea buoyancy forcing is communicated to the broader Arabian Sea. The inflow branches are traced to distinct upstream source regions along the southern Somali margin and central Arabian Sea. These findings establish a pathway‐based salinity‐driven overturning framework for understanding how marginal seas influence intermediate hydrography, ventilation, and the broader Indian Ocean circulation.",
-   "score": 20,
-   "tags": [
-    "AMOC / overturning",
-    "Indian Ocean"
-   ],
+   "score": 4,
+   "tags": [],
    "id": "p6"
   },
   {
@@ -197,10 +180,9 @@
    "broad": false,
    "date": "2026-12-07",
    "abstract": "Extreme high-temperature events (EHEs) in Southern China (SC) have caused devastating socioeconomic and environmental impacts, and the mechanisms driving SC EHEs during early autumn have not been fully discussed. Based on observational datasets and reanalysis products, this study discovers an interdecadal change in the relationship between El Niño and the decaying early autumn SC EHEs during 1961–2024. Generally, the El Niño sea surface temperature (SST) anomalies are barely correlated with the decaying autumn SC EHEs. Nevertheless, since the early 1990s, their linkage is evidently strengthened. Before the early 1990s, El Niño events were usually followed by a neutral central-eastern Pacific SST anomaly state in early autumn. This results in a weaker atmospheric circulation response, and subsequently limited impacts on EHEs over SC. In contrast, during the post-1990s epoch, the El Niño decaying pace has been accelerated, causing an evident cooling and warming over the equatorial central-eastern Pacific and Indian Ocean–western Pacific (IO-WP) region in the following early autumn, respectively. This strong zonal SST gradient anomaly enhances ascending motion over the IO-WP region, which subsequently modulates the subtropical westerly jet, bringing anomalously strengthened descending motion over Southern China. This study highlights the strengthening effect of El Niño on the subsequent early autumn extreme climate over SC since the early 1990s, providing a scientific basis for disaster prevention and mitigation.",
-   "score": 18,
+   "score": 12,
    "tags": [
     "ENSO",
-    "Decadal variability",
     "SST / ocean heat"
    ],
    "id": "p7"
@@ -228,11 +210,9 @@
    "broad": false,
    "date": "2026-12-08",
    "abstract": "The intensity and position of the Atlantic Intertropical Convergence Zone (ITCZ) play a crucial role in regulating regional climate and ecosystems. Although previous studies have examined Atlantic ITCZ migration during the 21st century, its long-term response to sustained global warming beyond 2100 remains poorly understood. Using simulations from 15 CMIP5/6 models, this study investigates the evolution of the Atlantic ITCZ and its interaction with tropical sea surface temperature (SST) from the 21st to 23rd centuries. The results show a persistent southward shift of the ITCZ over the three centuries, accompanied by a marked intensification during the 21st and 22nd centuries and stabilization in the 23rd century. The maximum southward shift is seasonally-dependent, which peaks in boreal winter during the 21st century, but transitions to boreal summer during the 22nd and 23rd centuries. These changes are associated with two distinct SST warming patterns: enhanced equatorial warming (EEW) during the 21st –22nd centuries, and an inter-hemispheric SST gradient during the 23rd century. Sensitivity experiments using an atmospheric model with prescribed SST warming patterns confirm that both SST patterns induce a southward ITCZ shift. In turn, the southward displacement of the ITCZ reduces the amplitude of the equatorial Atlantic SST seasonal cycle, mainly through enhanced warming during June-November by weakening cross-equatorial southerlies. These findings highlight the close interaction between ITCZ and tropical SST, and underscore their role in shaping multi-centennial evolution in the Atlantic seasonal cycle under continued global warming.",
-   "score": 17,
+   "score": 8,
    "tags": [
-    "SST / ocean heat",
-    "Models & experiments",
-    "Tropical circulation"
+    "SST / ocean heat"
    ],
    "id": "p8"
   },
@@ -256,10 +236,9 @@
    "broad": true,
    "date": "2026-12-07",
    "abstract": "In July 2025, Northern Europe was struck by an unprecedented extreme heatwave that persisted for 13 days. Its cumulative intensity exceeded twice the previous record, with a return period approaching 250 years. Here, we show through flow analog analysis that the blocking anticyclone accounted for 52.5% of the event, with the highest recorded maximum strength. Northern European blocking has strengthened rapidly over the past 30 years, with subtropical North Atlantic (SNA) marine heatwaves (MHWs) crucially modulating this trend. By strengthening atmospheric baroclinicity, positive SNA sea surface temperature anomalies sustain and intensify a northward-propagating Rossby wave train. With the subpolar North Atlantic cold anomaly as a dynamical bridge, this wave activity maintains and amplifies Northern European blocking via enhanced anticyclonic wave breaking. Atmospheric model simulations and historical composites consistently support this mechanism. Sensitivity experiments indicate that global warming and local land-atmosphere feedbacks increased daily maximum temperature anomalies by 0.97 °C and 0.18 °C, respectively. Subtropical MHWs thus provide critical fuel for intensifying high-latitude blocking and escalating Northern European heatwaves. Incorporating low-latitude MHWs into prediction frameworks is essential for predicting high-latitude terrestrial heatwaves.",
-   "score": 15,
+   "score": 19,
    "tags": [
-    "North Atlantic",
-    "Teleconnections",
+    "illegal discharge",
     "SST / ocean heat"
    ],
    "id": "p9"
@@ -281,10 +260,8 @@
    "broad": false,
    "date": "2026-12-08",
    "abstract": "Tropical cyclones (TCs) cool the sea surface and warm the subsurface via vertical mixing. While the subsurface warm anomaly can potentially contribute to net ocean heat uptake or wintertime surface warming, its long‐term temporal evolution remains poorly understood, particularly from an observational perspective. This study provides observational evidence of the destination of TC‐induced subsurface anomaly. Using multi‐platform observational data, we investigated the long‐term imprints of summertime TCs through composite analyses covering a period from 30 days before to 180 days after TC passage in the open ocean of the Western North Pacific (WNP). The results reveal that the TC‐induced subsurface warm anomaly persists for at least 180 days, propagating westward as a Doppler‐shifted Rossby wave. Mixed‐layer heat budget analysis suggests that this subsurface anomaly leads to the surface warming about 100 days after passage, due to entrainment into the wintertime mixed layer. These findings demonstrate that TCs, which mainly develop in summer, can affect the regional climate in the subsequent winter through the reemergence process.",
-   "score": 15,
+   "score": 9,
    "tags": [
-    "Teleconnections",
-    "Air-sea interaction",
     "SST / ocean heat"
    ],
    "id": "p10"
@@ -306,11 +283,9 @@
    "broad": false,
    "date": "2026-12-06",
    "abstract": "Coupled climate emulators permit long integrations and large ensembles at low computational cost, but their apparent predictability depends on the variability they reproduce. We assess El Niño-Southern Oscillation (ENSO) predictability in the CM4-trained SamudrACE, an atmosphere-ocean emulator trained on preindustrial GFDL CM4 output. Model-analog forecasts are evaluated against CERA-20C, across models, and within each model's dynamics. Against CERA-20C, SamudrACE- and CM4-based forecasts have similar anomaly correlations through about seven months, lower for SamudrACE at 8-12 months and beyond about 28 months. With CM4 as the target, SamudrACE analog forecasts fall below climatology beyond about nine months. Perfect-model SamudrACE forecasts have higher skill and a weaker spring predictability barrier than perfect-model CM4. This contrast is associated with weaker high-frequency Niño-3.4 variability, a narrower ENSO spectral peak, and more regular ENSO evolution. High perfect-model skill in a coupled emulator can thus accompany altered variability without improving forecasts of a shared target.",
-   "score": 15,
+   "score": 9,
    "tags": [
-    "ENSO",
-    "Air-sea interaction",
-    "Models & experiments"
+    "ENSO"
    ],
    "id": "p11"
   },
@@ -333,11 +308,9 @@
    "broad": true,
    "date": "2026-12-08",
    "abstract": "The El Niño-Southern Oscillation (ENSO) is among the most influential modes of climate variability on Earth, dramatically reshaping global weather patterns. It is therefore a driver of regional extremes and has been recognized as a key risk predictor for a wide range of natural hazards, from drought to wildfire to extreme rainfall. Considerable attention has been paid to the role El Niño plays in suppressing same-season North Atlantic hurricane activity, but relationships at longer lead times have been less studied despite substantial preparedness and planning implications. In June 2026, forecasts indicate a high likelihood of an exceptionally strong El Niño event by boreal autumn, offering a rare opportunity to deliver new insights regarding multiyear hurricane risk with near real-time relevance. Here, we report findings drawn from a tropical cyclone probabilistic event set conditioned by large ensemble climate model simulations (CESM2-LENS). We find that strong El Niño events more than double the baseline likelihood (+120%) of La Niña conditions in the subsequent year and are therefore a year-ahead indicator of increased United States hurricane risk. Based on June 2026 operational ENSO forecasts, we further find that US major hurricane landfall risk in 2027 may be considerably higher than baseline (+23%), following decreased risk in 2026 (−28%) owing to El Niño. These are actionable findings across both public and private sectors, which have expressed growing interest in physically grounded, multiyear risk estimates to inform timely decisions.",
-   "score": 14,
+   "score": 8,
    "tags": [
-    "ENSO",
-    "North Atlantic",
-    "Models & experiments"
+    "ENSO"
    ],
    "id": "p12"
   },
@@ -359,10 +332,8 @@
    "broad": false,
    "date": "2026-12-07",
    "abstract": "We examine the pathways supplying the upper limb of the Atlantic Meridional Overturning Circulation (AMOC) and test the hypothesis that mesoscale variability strengthens the cold water route relative to the warm route. Using Lagrangian particle‐tracking with Parcels and GLORYS12v1 velocity fields (1993–2018), we compare a simulation using the full 26‐year data set (SIMeddy) with one using a climatological year (SIMclim). Particles are tracked backward‐in‐time from 6°S in the Atlantic to three gateways: Drake Passage (DP, 66°W), Agulhas Leakage (AL, 22°E: 32–50°S), and Weddell Gyre (WG, 22°E: 51–70°S). At 6°S, total transport is 15.3 Sv (SIMeddy) and 16.3 Sv (SIMclim), with AL dominating both (11.57 1.32 and 13.90 0.79 Sv, respectively). Cold route contributions are enhanced when mesoscale variability is resolved: DP contributes 3.71 0.55 Sv (SIMeddy) versus 2.39 0.49 Sv (SIMclim), and a WG contribution (0.06 0.02 Sv) emerges only in SIMeddy. Suppressing mesoscale variability systematically weakens the cold pathways and strengthens the warm route, despite an unchanged mean circulation. Along their northward trajectories, waters from all gateways undergo substantial thermohaline transformation and converge toward similar temperature‐salinity properties at 6°S. The colder, fresher DP and WG waters experience larger thermohaline changes than the warmer, saltier AL waters, with the most intense transformations in Agulhas Rings, Malvinas Current, Zapiola Drift, Brazil‐Malvinas Confluence, Subantarctic Front, and Antarctic Circumpolar Current. Our results show that mesoscale eddies and high‐frequency variability can substantially alter AMOC upper‐limb route partitioning. These findings also provide a reference for evaluating the realism of future ocean reanalyzes and models.",
-   "score": 14,
-   "tags": [
-    "AMOC / overturning"
-   ],
+   "score": 4,
+   "tags": [],
    "id": "p13"
   },
   {
@@ -383,11 +354,9 @@
    "broad": true,
    "date": "2026-12-07",
    "abstract": "Atmospheric blocking drives midlatitude weather extremes, yet its influence on Southern Hemisphere precipitation remains poorly understood. We present a longitude-resolved analysis of how low-latitude blocking (LLB) modulates climatological and extreme precipitation over South America, Southern Africa and Oceania. LLB-related precipitation anomalies are significant in all domains, with their sign and pattern shifting systematically with LLB longitude. South America shows the strongest response, with up to 55% of the non-arid landmass exhibiting significant anomalies when LLB is overhead. Southern Africa responds locally and asymmetrically to Atlantic and Indian Ocean LLB, whereas Oceania shows the most heterogeneous response, linked to Rossby wave patterns. LLB-relative composites of geopotential height, outgoing longwave radiation and integrated vapour transport reveal a robust hemisphere-wide circulation pattern whose hydrological fingerprint depends on regional geography. Moisture transport by the ridge-trough couplet emerges as the most consistent mechanism across all three domains. These results provide a framework for understanding how LLB position shapes Southern Hemisphere precipitation.",
-   "score": 13,
+   "score": 7,
    "tags": [
-    "Indian Ocean",
-    "Southern Hemisphere",
-    "Teleconnections"
+    "Southern Hemisphere"
    ],
    "id": "p14"
   },
@@ -408,11 +377,8 @@
    "broad": false,
    "date": "2026-12-08",
    "abstract": "Warm Conveyor Belts (WCBs) are coherent warm and moist air streams embedded within traveling midlatitude storms. They transport large amounts of heat and moisture poleward and upward, producing clouds and heavy precipitation while modifying the upper-level atmospheric circulation. However, how WCBs shape Rossby waves and how their influence changes in a warming climate remain unclear. Here, by linking WCBs to upper-level Rossby wave events globally, we show that their influence is strongly nonlinear across the wave amplitude distribution. WCBs have little effect on weak-to-moderate waves but emerge as a key driver for the most extreme waves (e.g. >99th percentile), contributing approximately 30% of their peak amplitude on average. This preferential amplification helps explain the stronger response of extreme upper-level waves to global warming in CMIP6 model projections. In winter, 99th-percentile wave activity increases by up to 10 m/s/K, compared with up to 2 m/s/K for mean wave activity. Averaged across the extratropics, the extreme response exceeds four times the mean response.",
-   "score": 12,
-   "tags": [
-    "Teleconnections",
-    "Models & experiments"
-   ],
+   "score": 3,
+   "tags": [],
    "id": "p15"
   },
   {
@@ -440,8 +406,9 @@
    "broad": false,
    "date": "2026-12-08",
    "abstract": "Arctic marine heatwaves (MHWs) have posed significant threats to ecosystems and coastal communities. However, how Arctic sea-ice retreat and internal atmospheric variability contribute to the increasing trend in MHWs over the Barents-Kara Seas (BKS) after the 2000s remains unclear. Here, based on the contribution decomposition method, we show that during summer season the sub-seasonal high-latitude Ural blocking (UB) events, which act as a mode of internal atmospheric variability, contribute ∼18% of the increasing trend in the MHW frequency over the BKS during 2003–2023, whereas the summer mean sea-ice decline accounts for ∼61% of the MHW trend. The summer mean sea-ice decline in the BKS during 2003–2023 tends to promote more frequent, more persistent, larger and slower eastward-moving high-latitude UB events by weakening the meridional potential vorticity gradient due to enhanced mean warming in the BKS. These high-latitude UB events lead to more persistent, intense and widespread positive sea surface temperature anomalies by allowing more shortwave radiation to reach the sea surface, which exacerbates the increasing trend in BKS MHWs. Our results offer new insights into the important role of high-latitude UB events in amplifying the recent rapid increase in summer Arctic marine heatwaves.",
-   "score": 11,
+   "score": 21,
    "tags": [
+    "illegal discharge",
     "SST / ocean heat"
    ],
    "id": "p16"
@@ -463,10 +430,9 @@
    "broad": false,
    "date": "2026-12-07",
    "abstract": "Mid-latitude atmospheric waves shape large-scale circulation variability and contribute to regional climate extremes, but recent changes in wave activity remain difficult to interpret because bulk waviness metrics mix waves with different frequencies, propagation directions, and regional structures. Here we use a wavenumber–frequency decomposition of daily ERA5 200 hPa meridional wind to define a spectral wave-activity index (SWAI) for selected mid-latitude wave bands. The selected bands separate eastward high-frequency, eastward low-frequency, and westward low-frequency components, allowing upper-tropospheric wave activity and its trends to be diagnosed by propagation direction and time scale. SWAI behaves primarily as a band-resolved eddy-energy diagnostic. It is strongly correlated with matched 200 hPa eddy kinetic energy while retaining information on the spectral components hidden in bulk measures. Over 1980–2020, Northern Hemisphere wave activity shows a robust positive tendency especially during boreal winter, primarily owing to an increase of synoptic wave activity. In the Southern Hemisphere, compensating tendencies among spectral components mute the total trend. In boreal summer, the Northern Hemisphere 200 hPa geopotential-height trend exhibits alternating mid-latitude centers visually reminiscent of a circumglobal wavenumber-5 pattern, but key regional centers remain after 90-day high-pass filtering and are expressed differently in the selected bands. The Greenland–North Atlantic center is most apparent in the eastward low-frequency reconstruction, whereas the eastern Pacific center is most apparent in the westward low-frequency reconstruction. These results indicate that recent mid-latitude circulation trends cannot be fully understood as changes in a single stationary wave pattern or a single waviness index. Instead, spectral decomposition reveals how regional trend centers emerge from a mixture of synoptic, eastward low-frequency, and westward or near-stationary low-frequency components, providing a useful framework for diagnosing circulation change and its potential links to extremes.",
-   "score": 11,
+   "score": 8,
    "tags": [
-    "Southern Hemisphere",
-    "Teleconnections"
+    "Southern Hemisphere"
    ],
    "id": "p17"
   },
@@ -490,11 +456,8 @@
    "broad": true,
    "date": "2026-12-08",
    "abstract": "The Gabon–Congo Upwelling System (GCUS), in the southeastern tropical Atlantic, is a highly productive coastal system where the discharge of the Congo River, the world’s second-largest river flow, interacts with equatorially forced coastal trapped waves (CTWs). The respective contributions of local wind forcing, oceanic geostrophic adjustment, river-induced geostrophic circulation and ageostrophic plume dynamics to coastal upwelling are quantified for the first time in this study. Using twin high-resolution (1/36°) NEMO simulations with and without river discharge, we first show that, in the Gabon–Congo coastal band, the river controls the spatial variability of the haline surface layer (70–95 % of mixed-layer salinity variance and up to 100 % of halosteric sea level), but explains less than 10 % of the variability of sea surface height (SSH), thermosteric height and thermocline depth, which remain governed by CTWs. The river adds a halosteric seasonal cycle of ~6 cm that is in phase with the CTW-driven thermosteric cycle, raising the halosteric contribution to coastal SSH variance from 10 % to 35 %. We then develop an extended Coastal Upwelling Index (CUI) that includes the contributions of Ekman transport, oceanic geostrophic forcing, river-induced geostrophic forcing and a novel ageostrophic component linked to recirculation in the river plume. River-related processes account for ~73 % of the reconstructed vertical velocity seasonal variance (36 % geostrophic and 37 % ageostrophic), against 17 % for oceanic geostrophy and 10 % for Ekman transport. The Congo River, which outflows at 6° S, generates a persistent dipole with upwelling north of the mouth, downwelling to the south and vertical velocities locally exceeding 5 m d−1. The extended CUI reproduces the modelled vertical velocity at the seasonal scale (r = 0.93). The GCUS therefore operates under a dual control: equatorial dynamics set the timing of upwelling, whereas the Congo River sets its amplitude and its alongshore distribution.",
-   "score": 11,
-   "tags": [
-    "Tropical Atlantic",
-    "Air-sea interaction"
-   ],
+   "score": 3,
+   "tags": [],
    "id": "p18"
   },
   {
@@ -514,10 +477,9 @@
    "broad": true,
    "date": "2026-12-09",
    "abstract": "The equatorial eastern Pacific (EEP) has warmed more slowly than the rest of the tropics in recent decades, a pattern that most climate models fail to reproduce. Southern Ocean forcing has been proposed as a key driver of EEP cooling, yet it remains unclear why models capturing the Southern Ocean–EEP teleconnection fail to reproduce the observed EEP trend. Using the Community Earth System Model v.2 (CESM2) with flux adjustments that reduce tropical mean‐state biases, we show that the Antarctic ozone hole contributes to EEP cooling by intensifying the South Pacific subtropical high and associated southeasterly trade winds. This response is much weaker in CESM2 without bias correction, as the double‐ITCZ bias is associated with a background circulation less conducive to extratropical‐tropical teleconnections and coupled feedbacks that amplify EEP cooling. Our results underscore that accurately representing the tropical mean state is essential for capturing the tropical Pacific response to extratropical forcing.",
-   "score": 10,
+   "score": 7,
    "tags": [
-    "Southern Hemisphere",
-    "Teleconnections"
+    "Southern Hemisphere"
    ],
    "id": "p19"
   },
@@ -542,11 +504,10 @@
    "broad": false,
    "date": "2026-12-08",
    "abstract": "Northeast Asia (NEA) faces escalating exposure to tropical cyclone (TC) hazards. During 1970–2024, the annual frequency of landfalling TCs in the western North Pacific (WNP) north of 30°N exhibited no linear trend, yet its interannual variability increased significantly, with extremes exceeding two standard deviations (2σ) in 2004 and 2018. Fuzzy c-means clustering and empirical orthogonal function analyses identify northwestward-moving TCs that captures both extremes and the increased composite difference. Reynolds decomposition links this increased variability primarily to northwestward-moving TC genesis frequency, which contributes substantially more than changes in landfall probability. Enhanced northwestward-moving TC activity is associated with mid- and lower-tropospheric cyclonic anomalies and a locally weakened WNP subtropical high, favoring TC genesis and northwestward movement. The increased northwestward-moving TC variability is linked to the more frequent occurrence since the 1990s of El Niño events with onset in Niño4 preceding that in Niño3, an onset evolution that favors northwestward-moving TCs. Meridional-mode sea surface temperature structures have been shown to contribute to the onset and subsequent evolution of central Pacific (CP) El Niño. Further partial correlation analyses show that the spring Pacific Meridional Mode (PMM) remains associated with northwestward-moving TC activity after accounting for an index of CP El Niño. These findings suggest that the positive phase of the spring PMM, coinciding with this onset evolution, may have contributed to the two extreme landfall years. Community Earth System Model version 2 Large Ensemble historical outputs support the relationships of both onset evolution and spring PMM variability with northwestward-moving TC variability.",
-   "score": 10,
+   "score": 7,
    "tags": [
     "ENSO",
-    "SST / ocean heat",
-    "Models & experiments"
+    "SST / ocean heat"
    ],
    "id": "p20"
   },
@@ -571,10 +532,8 @@
    "broad": false,
    "date": "2026-12-07",
    "abstract": "Atmospheric circulation teleconnections play a critical role in modulating low-frequency climate variability and driving regional extreme weather events, such as summer heatwaves. However, traditional teleconnection indices are predominantly defined using 2-D horizontal variables, which inadequately represent the dynamically crucial coupled vertical circulations. Here, we establish a 3-D analytical framework by applying the teleconnection method to the stream functions of meridional and zonal vertical circulations derived from the three-pattern decomposition of global atmospheric circulation (3P-DGAC). We identify 14 structurally distinct vertical circulation teleconnection patterns in the Northern Hemisphere mid-high latitudes, which demonstrate robust validity in reconstructing summer surface air temperature (SAT) and hemispheric circulation fields (yielding mean spatial correlations of 0.64 and 0.60, respectively, over 1979–2022). The proposed 3-D teleconnections effectively capture the low-frequency atmospheric variability that modulates Northern Hemisphere summer climate. Ultimately, this framework provides a unified dynamical perspective for understanding seasonal climate variability and offers a robust approach for diagnosing the atmospheric circulation mechanisms underlying regional temperature extremes.",
-   "score": 9,
-   "tags": [
-    "Teleconnections"
-   ],
+   "score": 3,
+   "tags": [],
    "id": "p21"
   },
   {
@@ -593,10 +552,8 @@
    "broad": true,
    "date": "2026-12-08",
    "abstract": "Large climate-model ensembles with slightly different starting conditions show that internal climate variability is an irreducible uncertainty that no single simulation can capture. Climate-impact science has not yet absorbed that lesson. Here, we argue that this blind spot matters most where impacts are defined, at thresholds, in multi-month sequences and in compound coincidences, because impact systems are non-linear filters that amplify internal variability rather than average it out. Internal variability in an impact therefore cannot be inferred from that in its climate driver alone. Hence, we argue that large ensembles must be run through impact models, not only at the climate-model level.",
-   "score": 8,
-   "tags": [
-    "Models & experiments"
-   ],
+   "score": 2,
+   "tags": [],
    "id": "p22"
   },
   {
@@ -615,9 +572,8 @@
    "broad": false,
    "date": "2026-12-07",
    "abstract": "Winter compound temperature–precipitation events (CTPEs) over Eurasia typically exhibit pronounced same-phase variability, characterized by warm–wet or cold–dry anomalies. While substantial previous research has focused on out-of-phase CTPEs, same-phase CTPEs and their intensity variability remain understudied. In this study, the two leading Empirical Orthogonal Function (EOF) modes of winter same-phase compound temperature–precipitation event intensity over mid-to-high-latitude Eurasia were identified using the recently proposed Same-Phase Compound Index (SPCI). These two modes explain 41.80% of the total variance, with their temporal variations dominated by interannual variability. The positive phase of the first EOF mode is characterized by spatially coherent cold–dry compound anomalies. This mode is intimately associated with the concurrent negative phases of the Arctic Oscillation (AO) and North Atlantic Oscillation (NAO), indicating a dominant influence of internal atmospheric variability. The second EOF mode, defined as the compound-event dipole mode, exhibits a pronounced meridional dipole structure. This mode is significantly related to antecedent autumn Arctic sea ice concentration (SIC) and sea surface temperature (SST) anomalies across four key regions. Specifically, reduced SIC in the Barents–Kara and Laptev Seas, increased SIC in the southern Chukchi Sea, and warmer SST in the northern Chukchi Sea during August–October are associated with positive temperature anomalies over high-latitude Eurasia and the adjacent Arctic. A positive feedback between temperature and moisture, mediated by enhanced downward longwave radiation, may help sustain these warm anomalies from autumn into winter. In winter, these thermal anomalies increase the 1000–500 hPa atmospheric thickness over high-latitude Eurasia and the adjacent Arctic, thereby weakening both the meridional thickness gradient and the polar-front jet, which favors the development of anomalous trough–ridge patterns over Eurasia. The resulting circulation anomalies are characterized by a meridional dipole in mid-tropospheric geopotential height and a southwestward expansion and strengthening of the Siberian High, which together modulate winter temperature and moisture conditions in a manner conducive to the compound-event dipole mode. Linear Baroclinic Model experiments support the interpretation that thermal forcing over high-latitude Eurasia and the adjacent Arctic can excite a large-scale circulation response similar to that diagnosed from observations. Moreover, the combined antecedent autumn SIC and SST signals in the four key Arctic regions provide a useful basis for predicting the variability of this compound-event dipole mode, highlighting an important source of seasonal predictability.",
-   "score": 8,
+   "score": 5,
    "tags": [
-    "North Atlantic",
     "SST / ocean heat"
    ],
    "id": "p23"
@@ -640,9 +596,8 @@
    "broad": false,
    "date": "2026-12-07",
    "abstract": "The North China Plain (NCP) is a major agricultural region in China, where crop production is highly vulnerable to meteorological disasters, particularly spring droughts. Identifying reliable predictors for spring droughts in the NCP remains a critical issue. This study investigates the impact of the February East Asian Trough (EAT) on spring droughts in the NCP from 1961 to 2019. Results show that a deep February EAT persisting into spring induces anomalous northerlies over the NCP. The resulting dry air advection and subsidence suppress local precipitation. Meanwhile, subsidence reduces cloud cover, increasing solar radiation and surface temperature, thereby enhancing potential evapotranspiration (PET). The combined effects of reduced precipitation and enhanced PET exacerbate spring droughts in the NCP. Furthermore, this EAT–drought relationship strengthened significantly during 1980–2000, likely driven by enhanced sea surface temperature (SST) variability in the Arabian Sea. During this period, cold Arabian Sea SST anomalies strengthen the East Asian subtropical westerly jet and induce a large‐scale anticyclonic anomaly over southern China, deepening the February EAT. Enhanced air–sea interactions maintain this EAT signal into spring, thereby influencing drought conditions in the NCP. These mechanisms are further supported by Linear Baroclinic Model simulations.",
-   "score": 8,
+   "score": 5,
    "tags": [
-    "Air-sea interaction",
     "SST / ocean heat"
    ],
    "id": "p24"
@@ -712,9 +667,9 @@
    "broad": true,
    "date": "2026-12-08",
    "abstract": "Mangroves rank among Earth’s most carbon‑dense ecosystems, but decades of deforestation and degradation have eroded that promise. Until now, their contemporary stock and recent flux dynamics lacked a comprehensive, high‑resolution assessment. We mapped and quantified mangrove biomass in 2020 and traced biomass carbon gains and losses over 30 years (1990–2020). Global mangrove biomass carbon totaled 1.11 ± 0.42 Pg C (95%CI) in 2020 (mean 73.98 ± 27.74 Mg C ha‑1), with Indonesia, Brazil, and Malaysia, together holding 48.44% of that stock. During this period, mangroves sustained a net biomass carbon sink of 257.56 ± 76.16 Tg C of which, the Asia‑Pacific region contributed 56.12% of this balance. Annual biomass carbon losses declined markedly after 2010, yet since 2000 degradation dominated as the main driver of annual biomass carbon loss. Intact, undisturbed mangroves consistently drove biomass carbon gains, but their total annual sequestration declined from 8.83 ± 2.01 Tg C yr-1 in 1991 to 7.86 ± 1.78 Tg C yr-1 in 2020 (-11%, with the trend robust across sensitivity analyses despite overlapping uncertainty bounds on individual years). These findings show the mangrove sink has persisted but is increasingly dependent on remaining intact stands whose aggregate contribution is diminishing. As countries embed mangroves in climate and blue‑carbon strategies, our fine‑scale, multi‑decadal flux estimates provide a robust baseline for tracking real outcomes and improving national MRV and carbon accounting.",
-   "score": 7,
+   "score": 11,
    "tags": [
-    "Decadal variability"
+    "algal bloom / phytoplankton"
    ],
    "id": "p26"
   },
@@ -739,10 +694,8 @@
    "broad": false,
    "date": "2026-12-08",
    "abstract": "Rainfall associated with tropical cyclones (TCs) can freshen the near-surface ocean and alter vertical mixing, but how its thermal influence relates to prestorm ocean structure remains unclear. Using 6368 matched pre- and post-TC Argo profile pairs from the western North Pacific, we show that stronger rainfall is associated with weaker positive subsurface heat storage. This negative association is strongest at low cooling inhibition index (CI), consistent with greater susceptibility to TC-driven mixing and cooling, and weakens toward higher CI, where resistance to mixing is greater. The CI-dependent pattern remained directionally consistent across sensitivity tests, although statistical support weakened under some specifications. Paired Price–Weller–Pinkel experiments initialized with observed prestorm Argo profiles reproduce this qualitative state dependence under controlled freshwater forcing. The observations and experiments are consistent with a state-dependent thermal influence of rainfall-induced freshwater stratification, with the largest absolute reduction in positive subsurface heat storage under low-CI conditions.",
-   "score": 7,
-   "tags": [
-    "Models & experiments"
-   ],
+   "score": 4,
+   "tags": [],
    "id": "p27"
   },
   {
@@ -760,10 +713,8 @@
    "broad": true,
    "date": "2026-12-08",
    "abstract": "Although the climatological distributions of storm tracks and atmospheric rivers (ARs) closely 12 overlap during the boreal cold season, how storm-track variability translates into regional AR 13 variability remains unclear. We examine the relationship between the Northern Hemisphere 14 baroclinic annular mode (NBAM), the leading mode of hemispheric-scale storm-track 15 variability, and regional AR occurrence. The NBAM is derived from eddy kinetic energy (EKE) 16 computed using high-pass-filtered eddies to isolate transient storms. While the positive NBAM 17 is associated with increased AR activity, this response weakens considerably downstream over 18 both the North Pacific and North Atlantic storm tracks despite a basinwide enhancement of 19 tropospheric EKE. This downstream weakening contrasts with the AR response to the 20 conventional NBAM based on spatially filtered eddies, which yields a secondary maximum 21 over western North America. Two factors contribute to this behavior. First, lower-tropospheric 22 baroclinic energy conversion is enhanced primarily upstream, whereas upper-level EKE 23 exhibits broader enhancement associated with downstream development. Consequently, the 24 low-level EKE response, which is more directly linked to anomalous moisture transport, 25 weakens downstream. Second, downstream ARs are increasingly shaped by low-frequency 26 moisture transport, and such ARs exhibit a weakly negative response to the positive NBAM.",
-   "score": 7,
-   "tags": [
-    "North Atlantic"
-   ],
+   "score": 4,
+   "tags": [],
    "id": "p28"
   },
   {
@@ -840,10 +791,8 @@
    "broad": false,
    "date": "2026-12-08",
    "abstract": "Changes in high-latitude glaciers are an important indicator of global climate change and play a crucial role in local water supply. Linking glacier change with climate change over high-latitude areas such as Scandinavia requires continuous records of mass balance that can be cross-compared. However, observed glacier mass balance records from Scandinavia vary in their continuity since the 1950s. This study combines these discontinuous mass balance records with gridded climate-driven modelling to generate a synthetic continuous glacier mass balance series from the 1950s. The results show that ablation-season temperature in glacier regions of the Scandinavian Peninsula has shown a marked increase since the 1970s, increasing by >+2.1 °C by 2024 compared to the 1991–2020 baseline. Accumulation-season total precipitation has shown a slight decreasing trend since the 1990s, though the precipitation levels from 1991 to 2020 have remained relatively stable compared to 1971–2000. Coastal glaciers are significantly influenced by both ablation-season temperature and accumulation-season precipitation while inland glaciers are mainly related to ablation-season temperature. Furthermore, the North Atlantic Oscillation (NAO) significantly modulates coastal temperature and precipitation variability, especially around the southwestern glaciers. The northern Scandinavian glaciers experienced a faster rate of mass balance decline than southern glaciers in 2023–2024, reaching −3.28 m ± 0.63 w.e. yr−1 . Additionally, northern glaciers have been more considerably affected by climate change compared to southern glaciers over the last decade (2015–2024). In the future, all the Scandinavian glaciers are expected to face greater survival challenges.",
-   "score": 6,
-   "tags": [
-    "North Atlantic"
-   ],
+   "score": 3,
+   "tags": [],
    "id": "p31"
   },
   {
@@ -889,10 +838,8 @@
    "broad": false,
    "date": "2026-12-08",
    "abstract": "Sudden Stratospheric Warmings (SSWs) significantly affect surface climate in boreal winter. However, their impacts vary considerably from one event to another. To isolate the surface responses forced by SSWs, this study analyzes model experiments from the Stratospheric Nudging And Predictable Surface Impacts (SNAPSI) project, where the stratospheric zonal-mean state is nudged toward either observations or climatology. The differences between the two experiments are examined within a multi-model ensemble framework, effectively removing internal variability and isolating the SSW-forced response. SSW nudging experiments conducted for the 2018 SSW, which featured significant tropospheric responses in observations, and the 2019 SSW, which showed none, reveal that both SSWs consistently drive a negative Northern Annular Mode in the troposphere over time. This forced response is primarily driven by an increase in Arctic surface pressure resulting from poleward mass fluxes in the stratosphere and upper troposphere. These mass fluxes are initially induced by the zonal wind nudging in the middle stratosphere and subsequently by the eddy heat and momentum fluxes in the stratosphere and upper troposphere. This result suggests that while SSWs intrinsically drive tropospheric anomalies by modifying eddy fluxes, tropospheric internal variability either strengthens or suppresses the SSW-induced anomalies, determining whether the expected surface impacts emerge following individual SSWs.",
-   "score": 6,
-   "tags": [
-    "Models & experiments"
-   ],
+   "score": 3,
+   "tags": [],
    "id": "p33"
   },
   {
@@ -913,10 +860,8 @@
    "broad": false,
    "date": "2026-12-08",
    "abstract": "Internal gravity waves (GWs) contribute to energy and momentum budgets across atmospheric layers. Hence, incorporating their dynamics through parameterization schemes is essential for Earth system models (ESMs). However, constraining the parameterized GW effects, especially on global spatial and climatological temporal scales, is extremely challenging. Here we compare recently published resolved GW drag estimates and effects from the current-generation high-resolution reanalysis ERA5 with the climatology and dynamics of the parameterized GW drag from two different ESMs and simulation types. The results show that except for differences in the mean value of the GW drag between the datasets, the parameterized drag in the models and the resolved drag in the reanalysis show very similar characteristics in terms of distribution and extremity. Despite this, we report pronounced differences in dynamical impacts of GWs between the reanalysis and the models in the lower stratosphere, where the parameterized GW drag is significantly anticorrelated with the Rossby wave forcing in the models. However, in ERA5 we could not find any link between lower stratospheric resolved GW and Rossby wave dynamics. This result indicates that the dynamical effects of GWs that we know from ESMs can be different if GWs are represented more realistically, which can have far-reaching implications for the GW parameterization development and climate modeling and prompts further validation using alternative datasets in future work.",
-   "score": 6,
-   "tags": [
-    "Teleconnections"
-   ],
+   "score": 3,
+   "tags": [],
    "id": "p34"
   },
   {
@@ -945,10 +890,8 @@
    "broad": true,
    "date": "2026-12-07",
    "abstract": "Climatic variability along the West Antarctic Peninsula (WAP) has led to major shifts in phytoplankton community structure and physiology over the last several decades of observation. In this study, we utilized two years of lipid-based data collected from the Palmer Long Term Ecological Research (PAL LTER) program’s annual cruise along the WAP to create and test a random forest model to predict lipid concentrations. We then utilized historical data collected by the PAL LTER to predict nearly 30 years of lipid-based energy storage molecule concentrations throughout the WAP during the cruise and compare these findings to large scale environmental variability within the region. We found that triacylglyceride (TAG) concentrations are most closely related to photoprotective pigment concentrations along the WAP, suggesting a tight coupling between light availability and energy storage. We found significant relationships between grid-wide austral spring and late winter sea ice area and predicted TAG, with years with less than 30,000 km2 sea ice having significantly lower mean predicted TAG concentrations. We found further variability in predicted TAG concentrations along the grid was related to mixed-layer depth at the time of sampling, further highlighting the relationships between sea ice, mixed layer depth, and energy within the ecosystem. This has implications for higher trophic levels which rely closely on energy production during the short polar summer at the base of the food web.",
-   "score": 6,
-   "tags": [
-    "Air-sea interaction"
-   ],
+   "score": 3,
+   "tags": [],
    "id": "p35"
   },
   {
@@ -967,9 +910,9 @@
    "broad": true,
    "date": "2026-12-08",
    "abstract": "Maximum Covariance Analysis (MCA) is a well-established multivariate statistical technique for identifying coupled patterns in climate data and has been widely applied to the study of teleconnections and seasonal predictability. Despite its scientific relevance, reproducible and accessible implementations that integrate the full predictability assessment workflow –from preprocessing to cross-validated hindcast skill evaluation– remain scarce in the climate science community. Here we present Spy4Cast, an open-source Python library that implements a complete MCA-based statistical framework for seasonal potential predictability assessment. The software is easily accessible through a python package and well documented for beginners and experienced programmers. Only a small number of third-party libraries are needed, and are those widely used in data-science and physics. Beyond providing a simple interface to MCA itself, Spy4Cast integrates region slicing, preprocessing, cross-validation (leave-one-year-out), hindcast skill evaluation via anomaly correlation coefficients, and publication-ready visualization into a single, reproducible pipeline. Since its initial release, Spy4Cast has been adopted by climate research groups and applied in peer-reviewed studies across multiple climate contexts, from tropical cyclone predictability to European atmospheric variability and tropical marine ecosystems, demonstrating its utility as a community tool for seasonal forecasting research. The value of Spy4Cast lies not only in automation and accessibility, but in the scientific guarantees that come with a versioned, documented, and community-tested implementation: reproducibility of results, traceability of methodological choices, and a common reference point for studies using MCA-based prediction. As AI-generated code becomes increasingly available, the role of curated, peer-reviewed scientific software in ensuring reproducibility becomes more, not less, important.",
-   "score": 6,
+   "score": 8,
    "tags": [
-    "Teleconnections"
+    "illegal discharge"
    ],
    "id": "p36"
   },
@@ -992,8 +935,10 @@
    "broad": true,
    "date": "2026-12-07",
    "abstract": "Climate change may alter the mobilization and secondary recycling of chemical species across environmental reservoirs. Iodine is particularly relevant because of its high mobility and climate-sensitive redistribution processes. However, the controls and evolution of atmospheric iodine fluxes remain poorly understood. Here we show a nearly seven-decade history of atmospheric iodine-129 (129I) from a Greenland ice core. Atmospheric129I closely tracked nuclear weapons testing before the 1970s but subsequently became decoupled from documented nuclear fuel reprocessing plants releases. Combining the ice core record with surface deposition data, we reconstructed the annual global atmospheric129I budget, revealing a transition from a negative to a positive net balance in the mid-1970s. Later variations were mainly associated with biologically mediated marine iodine emissions influenced by sea-ice changes. These findings suggest that the dominant controls governing atmospheric129I fluxes have shifted from direct anthropogenic releases toward climate-modulated secondary recycling, highlighting the growing role of marine reservoirs and climate variability in long-term iodine cycling.",
-   "score": 5,
-   "tags": [],
+   "score": 10,
+   "tags": [
+    "illegal discharge"
+   ],
    "id": "p37"
   },
   {
@@ -1050,8 +995,9 @@
    "broad": false,
    "date": "2026-12-07",
    "abstract": "The size of phytoplankton is a key metric that influences organic carbon production in the ocean and its transfer efficiency through marine foodwebs. There is evidence that the size structure of phytoplankton in Antarctic waters differs markedly from that in tropical oceans. However, logistical challenges have left many Antarctic regions poorly sampled. Here, we explore a dataset collected during an austral summer research cruise to the rarely sampled northwestern Weddell Sea continental shelf and open waters, near the eastern Antarctic Peninsula. The dataset includes discrete measurements of size-fractionated chlorophyll a concentration (pico- <2 µm, nano- 2–20 µm, and micro-phytoplankton >20 µm) obtained using in-vitro fluorescence and sequential size-fractionated filtration (SFF), phytoplankton pigments measured by high performance liquid chromatography (HPLC), and in-situ radiometric (ocean-colour) observations. We find broad agreement between HPLC-based (using diagnostic pigment analysis) and SFF-based estimates of total and size-fractionated chlorophyll a , but with systematic differences for some size classes depending on the technique used. Ocean-colour chlorophyll a algorithms developed in other regions of the Southern Ocean perform well in the northwestern Weddell Sea and outperform standard global algorithms, which systematically underestimate chlorophyll a . SFF measurements indicate that medium sized phytoplankton (nanophytoplankton) dominate both shelf and open waters of the northwestern Weddell Sea. We fitted a simple three-component model to the SFF data describing the partitioning of chlorophyll a among the three size classes as a function of total chlorophyll a . Model parameters were similar to those derived from an independent dataset from the western Antarctic Peninsula, supporting the broader dominance of nanophytoplankton around the entire Antarctic Peninsula, but differed markedly from parameters derived from lower latitude tropical and subtropical (50° N to 50° S) Atlantic waters, where picophytoplankton dominate. Finally, we combined satellite-derived estimates of total chlorophyll a during the cruise period with the tuned model parameters to map the spatial distribution of phytoplankton size classes across the broader northwestern Weddell Sea region, which confirmed the widespread dominance of nanophytoplankton. These datasets provide a valuable baseline for quantifying the rate and fate of organic carbon production in this rapidly changing region.",
-   "score": 5,
+   "score": 10,
    "tags": [
+    "illegal discharge",
     "Southern Hemisphere"
    ],
    "id": "p39"
@@ -1120,10 +1066,8 @@
    "broad": true,
    "date": "2026-12-08",
    "abstract": "Data-center siting follows power, fiber, land and promised innovation; water and climate projections enter late, if at all. This is tested in two steps: a climatology of 82 siting conflicts in 28 countries, read through four layers (latitudinal and Köppen–Geiger zonality, Aqueduct 4.0 water stress, IPCC Atlas CMIP6 projections at 1.5–4 °C, and hourly ERA5 at each site), and a deep dive into three cases in Poland, Finland and Arizona. Across the 28 countries with identified conflicts, no national EIA law names data centers; a project is assessed, if at all, as backup generators or as a large site, and only a Chilean court has tested its water against future climate scenarios. Electricity is contested at all latitudes; water sorts by climate: all 12 tropical and arid sites contest it, 27 of 65 temperate and continental sites, and 15 of 21 in high baseline water stress basins. Climate moves under the sites: 20 of 77 change Köppen zone by 2041–2070 under SSP2-4.5, stresed basins go from 21 to 27 by 2050, and summer rain falls 6% at 2°C and 16% at 4°C over West-Central Europe. With hourly records shifted by regional warming, free-cooling hours fall by a median 1,340 h yr⁻¹ at 4 °C and cooling electricity rises by a median 14% at 2°C and 43% at 4°C, but only 5% and 21% with closed-loop dry cooling. The cases show how the gap opens. Piaseczno's full assessment never examined local water, though its utility already asks residents to curb peak use; at Muhos, ~330 ha were felled or prepared mid-assessment until a regulatory halt; Project Blue needed no impact assessment and, after Tucson declined annexation, moved its water demand into electricity. Cooling electricity rises 12/50% (Piaseczno) and 25/61% (Tucson) at 2/4 °C. Closed-loop cooling, waste-heat reuse, and hourly carbon-free power are in operation or pilot. A screening ledger per MW of IT puts the operator's savings at €18–96K/yr an order of magnitude below the water, noise, and unpriced CO2 it externalizes (€1.2–5.1M/yr on Poland's grid), all rising with warming. I propose scenario-based approval: water budget first, neighbors' quality of life second, tested at 1.5–4 °C climate predictions; permits on measured performance, not promised innovation; and a contribution duty in stressed basins. Will this energy and water feed Hagens' Mordor economy or a closed-loop one?",
-   "score": 5,
-   "tags": [
-    "Models & experiments"
-   ],
+   "score": 2,
+   "tags": [],
    "id": "p42"
   },
   {
@@ -1166,9 +1110,9 @@
    "broad": true,
    "date": "2026-12-09",
    "abstract": "The Millennium drought in the Colorado River Basin has brought the well known challenge posed by the over-allocation of the average annual flow of the river to the forefront. The lack of consideration of the epochal multi-decadal fluctuations of river flow in the historical allocation, brings us to the question of how the river water and the storage in its man-made reservoirs should be operated. While the view in some quarters is that the existing water allocation and its legal precedent are unassailable, this monograph opens up the question of how a proportional allocation system that is climate sensitive may work. A set of ideas as to how this could work is introduced, in a mathematical framework, and explored using the past 2000 years of reconstructed river flows, augmented with some consideration of future warming. These include proportional storage, flow and evaporation ledger accounts for each state and the tribes that provide a measure of self determination for them as to how they want to distribute cuts internally in dry periods, or trade with others in wet or dry periods, or hedge their risks via insurance like mechanisms. Initial proportional allocation scenarios are created following various logics, including an optimization strategy that solves for an allocation that provides a solution over the 2000 year synthetic record such that no one is worse off relative to the current allocation procedures. A dashboard that allows users to change all the parameters in the models and explore the options on their own to visualize how the performance for each stakeholder changes is provided. The goal is not on advocate any of these ideas (or their combination), but to allow readers to think about what each instrument or option means for managing drought or surplus and who it may benefit, as a stepping stone to formulating an approach that may provide a sustainable regional transition",
-   "score": 5,
+   "score": 7,
    "tags": [
-    "Decadal variability"
+    "algal bloom / phytoplankton"
    ],
    "id": "p44"
   },
@@ -1193,9 +1137,9 @@
    "broad": true,
    "date": "2026-12-07",
    "abstract": "Partial pressure of CO2 (pCO2) regulates air-sea CO2 fluxes and seawater pH. Its spatial and temporal variability is important for global carbon budgets, marine organisms and ecosystem health. Although estuarine and coastal waters occupy only a small portion of the global ocean area, their contribution to atmospheric CO2 is disproportionately large relative to that of the open ocean but remains highly uncertain. In this study, we used a high-resolution, unstructured, coupled physical-biogeochemical model to investigate the mechanisms controlling seasonal variability in surface pCO2 in the Pearl River Estuary and the adjacent Northern South China Sea. The results suggested that the surface pCO2 increased from spring, peaked in summer and fall, and then decreased toward winter. The relative importance of individual drivers, however, differed substantially among subregions. In areas strongly influenced by river plumes, seasonal variability in surface pCO2 was controlled primarily by changes in total alkalinity (TA), whereas temperature was the main driver in others. Dissolved inorganic carbon (DIC) played a crucial role in offsetting the effects of TA and temperature. Scenario experiments suggested that biological processes were important in modulating TA and DIC concentrations within Lingding Bay. The increase in pCO2 was driven mainly by regenerated production and nitrification through their effects on TA, rather than by zooplankton excretion and detritus remineralization through their effects on DIC. Our findings have implications for ocean alkalinity enhancement (OAE) as a negative-emission approach and highlight the importance of managing ammonium concentrations when alkalinity is added through wastewater-treatment-plant effluent.",
-   "score": 5,
+   "score": 7,
    "tags": [
-    "Air-sea interaction"
+    "illegal discharge"
    ],
    "id": "p45"
   },
@@ -1221,10 +1165,8 @@
    "broad": true,
    "date": "2026-12-08",
    "abstract": "Severe windstorms are one of the costliest natural hazards affecting Europe. Therefore, improving our understanding of their frequency, intensity, and spatial distribution is of considerable importance for scientific research and also in terms of their societal implications and for insurance applications. While there is a reasonable amount of observational data covering the last decades to quantify risk in regions frequently affected by windstorms, such as the British Isles, most regions in Europe lack sufficient data samples to derive robust statistics. One possibility to address this knowledge gap is the use of large ensembles of regional climate model simulations, such as the LAERTES-EU ensemble. LAERTES-EU provides thousands of simulated years for the recent past at a resolution of 25 km for the EURO-CORDEX domain. This data set can therefore potentially provide a very large sample of windstorms to derive loss statistics even in regions where windstorms occur infrequently. A prerequisite for this is a realistic representation of the spatio-temporal variability of wind speed and wind gusts by the LAERTES-EU ensemble. In this study, we demonstrate the suitability of LAERTES-EU for use in a wide range of applications, particularly for deriving windstorm risk statistics for the insurance sector. LAERTES-EU reveals a general good agreement with different reference observational and reanalysis data sets in terms of the statistical distributions across multiple investigation areas in Europe. Furthermore, the model data reasonably represent the frequencies of the driving weather regimes, which determine the spatial distribution and frequency of windstorms in Europe. The most intense windstorms in LAERTES-EU are linked to the same weather regimes as in the ERA5 reanalysis. Windstorm events are extracted by using a combination of peak intensity and affected area, for which LAERTES-EU also provides a reasonable statistical and spatial representation. Eventually, LAERTES-EU includes events that are physically plausible under current climate conditions, but of magnitudes that have not yet been observed. The presence of such rare storms in the dataset is important for understanding the heavy tail of the distribution.",
-   "score": 5,
-   "tags": [
-    "Models & experiments"
-   ],
+   "score": 2,
+   "tags": [],
    "id": "p46"
   },
   {
@@ -1256,8 +1198,10 @@
    "broad": true,
    "date": "2026-12-08",
    "abstract": "High-resolution temperature reconstructions from Antarctic ice cores reveal a continent-wide cooling over the past two millennia. While ice cores provide robust regional evidence of this Neoglaciation, the oceanic response to this atmospheric cooling remains poorly constrained. Here, we investigate the oceanographic expression of the Neoglacial cooling using diatom assemblages and lipid biomarkers (Highly Branched Isoprenoids (HBIs) and Glycerol Dialkyl Glycerol Tetraether (GDGTs)). We focus on the Western Ross Sea (WRS), where coastal ice cores indicate a pronounced temperature decline along the Victoria Land Coast (VLC) beginning around 0.7 ka BP. The WRS, characterized by extensive coastal polynyas, strong katabatic winds, and active sea-ice formation, is a key region for examining the coupling between atmospheric, cryospheric, and oceanic processes during the Late Holocene. Data were collected along the VLC, spanning Granite Harbour, Wood Bay, Cape Hallett, and Robertson Bay, and were compared with a distal sediment core from the JOIDES Basin. Diatom and HBI records reveal contrasting coastal and offshore sea-ice responses during the Neoglacial, with the strongest spatial reorganization occurring after ~0.7 ka BP. Collectively, coastal sites indicate increased seasonal and fast-ice influence over the last 0.7 ka BP, whereas the offshore JOIDES Basin records reduced sea-ice persistence possibly driven by wind dynamics. However, GDGT-derived sea-surface and subsurface temperatures remained comparatively stable across coastal and offshore settings showing sub-regional differences. This decoupling between highly variable sea-ice proxies and relatively stable temperature reconstructions suggests that Neoglacial cooling was not primarily expressed as a reduction in mean ocean temperature. Instead, the marine response was dominated by enhanced sea-ice persistence and seasonality along the coastal region, implying that atmospheric cooling was transmitted mainly through changes in sea-ice dynamics, upper-ocean structure, and shelf-water formation, rather than through substantial ocean cooling affecting the deeper ocean. These findings offer new insight into the mechanisms linking continental and marine climate variability in Antarctica's Ross Sea sector during the Late Holocene.",
-   "score": 5,
-   "tags": [],
+   "score": 10,
+   "tags": [
+    "illegal discharge"
+   ],
    "id": "p47"
   },
   {
@@ -1442,8 +1386,10 @@
    "broad": false,
    "date": "2026-12-08",
    "abstract": "Surface mass balance estimates of the East Antarctic ice sheet have a high degree of uncertainty, yet are of such significance that they can partially or even entirely offset the ice loss at the margins of the West Antarctic Ice Sheet that contributes to global sea level rise. Therefore, it is imperative to improve our understanding of snow accumulation variability across time and space in East Antarctica. Here we present a new millennial-scale, annual snow accumulation history from the Mount Brown South (MBS) ice core, a semi-coastal record from 2084 m elevation on the boundary of Wilhelm II and Princess Elizabeth Land in East Antarctica. We used a range of methods to test the best derivation of annual accumulation rates, and to ensure best practice in determining both density correction and layer thinning with depth. The MBS annual accumulation record spans 873–2017 CE, and displays a high degree of variability across time scales. The long-term mean snow accumulation rate at MBS is 0.276 ± 0.08 (1 standard deviation) m yr−1 ice equivalent (IE), which is almost 10 % lower than the mean accumulation rate in the satellite era (1979–2017 CE) of 0.302 ± 0.08 m yr−1 IE. While mean annual accumulation during the satellite era is within the range of natural variability, the full record exhibits substantial decadal to centennial-scale variability, including two notable low accumulation periods between 1127–1321 CE (195 years) and 1754–1879 CE (126 years), where accumulation was 12 % lower than the long-term mean, and 20 % lower than satellite era mean. While an ice core record is a point-based rather than spatially resolved estimate of annual accumulation, these results raise implications for future mass balance assessments in this region that assume the satellite era represents the natural range of variability.",
-   "score": 3,
-   "tags": [],
+   "score": 8,
+   "tags": [
+    "algal bloom / phytoplankton"
+   ],
    "id": "p54"
   },
   {
