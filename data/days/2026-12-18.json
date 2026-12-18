@@ -1,0 +1,1057 @@
+{
+ "date": "2026-12-18",
+ "papers": [
+  {
+   "key": "10.22541/essoar.15014284",
+   "doi": "10.22541/essoar.15014284/v1",
+   "url": "https://doi.org/10.22541/essoar.15014284/v1",
+   "title": "Characterizing Surface and Subsurface Marine Heatwaves and their Variability in the Caribbean Sea",
+   "title_text": "Characterizing Surface and Subsurface Marine Heatwaves and their Variability in the Caribbean Sea",
+   "authors": [
+    "Giovanni Seijo-Ellis",
+    "Kristina Black",
+    "Rodolfo Vazquez",
+    "Kristen Krumhardt"
+   ],
+   "source": "ESSOAr",
+   "short": "ESSOAr",
+   "group": "preprint",
+   "broad": true,
+   "date": "2026-12-17",
+   "abstract": "Marine heatwaves (MHWs) have increased in frequency, duration and intensity globally over recent decades, posing significant threats to marine ecosystems and coastal communities. Despite the ecological and socioeconomic vulnerability of the Caribbean Sea, a comprehensive characterization of Caribbean MHWs that includes their subsurface manifestations remains lacking. Here we present a systematic analysis of Caribbean MHW variability using a high-resolution ocean reanalysis (1993–2025) for both surface detection and three-dimensional subsurface characterization of the upper ~300 m. The analysis is complemented by ERA5 atmospheric reanalysis to explore atmospheric contributions. We classify events as surface-intensified, deep-penetrating or subsurface-intensified, and examine how MHW vertical structure relates to the Caribbean Low-Level Jet (CLLJ), Ekman dynamics and sea level anomalies. MHW frequency has increased significantly at all depths, and most events (56%) peak below the mixed layer, where SST-based monitoring would miss or underestimate them. An EOF analysis of MHW frequency identifies the dominant modes of interannual variability, with the leading mode following El Niño in the preceding winter. The summer CLLJ sets how deep events extend. A weak jet favors surface-intensified events, while a strong jet favors subsurface-intensified events through Ekman downwelling that deepens the thermocline. Remote Rossby waves provide an additional pathway. To the best of our knowledge, this is the first comprehensive surface-to-subsurface characterization of Caribbean MHWs, and it establishes a baseline for current and future model-based predictions and process studies.",
+   "score": 23,
+   "tags": [
+    "illegal discharge",
+    "ENSO",
+    "SST / ocean heat"
+   ],
+   "id": "p1"
+  },
+  {
+   "key": "10.1038/s41467-026-81180-6",
+   "doi": "10.1038/s41467-026-81180-6",
+   "url": "https://doi.org/10.1038/s41467-026-81180-6",
+   "title": "Repeated marine heatwaves reorganize coral reefs for thermal resilience at the cost of diversity",
+   "title_text": "Repeated marine heatwaves reorganize coral reefs for thermal resilience at the cost of diversity",
+   "authors": [
+    "Andrew S. Walker",
+    "Robert van Woesik"
+   ],
+   "source": "Nature Communications",
+   "short": "Nat. Commun.",
+   "group": "journal",
+   "broad": true,
+   "date": "2026-12-17",
+   "abstract": "Marine heatwaves are increasing in frequency, severity, and spatial extent, negatively impacting coral reefs in the short term. Yet we hypothesize that long-term exposure to repeated marine heatwaves may select for increasingly thermally resilient coral reefs. To test this hypothesis, we examined five related resilience metrics across 1,864 sites from 1995 to 2023 and differences in 51 coral genera across 402 sites from 1995 to 2019. Our global analysis revealed a fundamental distinction between the effects of individual and repeated heatwave exposure: intense individual heatwaves increased the probability and magnitude of impacts while suppressing recovery, whereas repeated exposure was associated with reduced impacts and earlier, faster recovery, but at the cost of diversity and declining upper limits of coral cover. These findings suggest that some coral reefs are reorganizing to become increasingly resilient to marine heatwaves, but reduced diversity may increase vulnerability to other disturbances.",
+   "score": 18,
+   "tags": [
+    "illegal discharge",
+    "SST / ocean heat"
+   ],
+   "id": "p2"
+  },
+  {
+   "key": "10.1038/s41467-026-79930-7",
+   "doi": "10.1038/s41467-026-79930-7",
+   "url": "https://doi.org/10.1038/s41467-026-79930-7",
+   "title": "Marine silica cycle perturbations reflecting vigorous and variable ocean overturning during the early Paleogene Hothouse",
+   "title_text": "Marine silica cycle perturbations reflecting vigorous and variable ocean overturning during the early Paleogene Hothouse",
+   "authors": [
+    "Kazutaka Yasukawa",
+    "Erika Tanaka",
+    "Yusuke Kuwahara",
+    "Kentaro Nakamura",
+    "Ann G. Dunlea",
+    "Ingrid Hendy",
+    "Bryan Niederbockstruck",
+    "Ursula Röhl",
+    "Minoru Ikehara",
+    "Yasuhiro Kato"
+   ],
+   "source": "Nature Communications",
+   "short": "Nat. Commun.",
+   "group": "journal",
+   "broad": true,
+   "date": "2026-12-18",
+   "abstract": "Ocean overturning circulation plays a critical role in the Earth’s climate system. However, changes in ocean circulation during transient global warming events (hyperthermals) in the early Paleogene, the warmest interval of the Cenozoic era, remain poorly understood. As the marine silica cycle is closely related to ocean circulation, the spatial heterogeneity of enhanced silica accumulation in deep-sea sediments provides a useful constraint on ocean circulation changes. Here, we present new evidence for transient increases in non-detrital silica deposition during multiple early Paleogene hyperthermals, including the Paleocene–Eocene Thermal Maximum (PETM), in the South Pacific and Indian Oceans. In contrast, no contemporaneous sedimentary silica enrichment happened in the central North Pacific. Numerical experiments revealed that transient deep-water outflows from the North Pacific to other ocean basins, likely accompanied by intensification of the global meridional overturning circulation, could reproduce the observed distribution of sedimentary silica enrichment. Changes in oceanic heat transport resulting from this reorganization may have amplified global warming during hyperthermals. Our findings provide new geological evidence for testing the generality and reproducibility of ocean circulation changes under the early Paleogene Hothouse climate.",
+   "score": 17,
+   "tags": [
+    "illegal discharge",
+    "Southern Hemisphere"
+   ],
+   "id": "p3"
+  },
+  {
+   "key": "arxiv:2612.28296",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2612.28296",
+   "title": "Marine cloud brightening can reorganize the global teleconnection network",
+   "title_text": "Marine cloud brightening can reorganize the global teleconnection network",
+   "authors": [
+    "Eran Vos",
+    "Tom Goren"
+   ],
+   "source": "arXiv",
+   "short": "arXiv physics.ao-ph",
+   "group": "preprint",
+   "broad": false,
+   "date": "2026-12-17",
+   "abstract": "Marine Cloud Brightening (MCB) has been proposed as a solar radiation modification strategy to offset global warming by increasing the reflectivity of low-level marine clouds. Previous studies have focused mainly on effects on mean temperature and precipitation, with less attention to impacts on climate variability modes and their teleconnections. Here, we examine how MCB influences major modes of variability, such as El Nino, and their teleconnection patterns using simulations from the Community Earth System Model v2. We show that MCB alters the amplitude, timescales, and spatial connectivity of these modes depending on perturbation level and deployment region. Subtle perturbations can shift anthropogenically altered teleconnections toward their pre-industrial configuration, whereas stronger perturbations can produce configurations that differ from both the pre-industrial and baseline states. These changes represent unintended dynamical consequences of MCB that are not captured by global mean temperature alone.",
+   "score": 15,
+   "tags": [
+    "illegal discharge",
+    "ENSO"
+   ],
+   "id": "p4"
+  },
+  {
+   "key": "10.22541/essoar.15014260",
+   "doi": "10.22541/essoar.15014260/v1",
+   "url": "https://doi.org/10.22541/essoar.15014260/v1",
+   "title": "SRAS2: Multispectral Sentinel-2 Super-Resolution Using AVIRIS-3 Reflectance Imagery",
+   "title_text": "SRAS2: Multispectral Sentinel-2 Super-Resolution Using AVIRIS-3 Reflectance Imagery",
+   "authors": [
+    "Anastasia Kritharoula",
+    "Nikolaos Tziolas",
+    "Thomas Tezna Triana"
+   ],
+   "source": "ESSOAr",
+   "short": "ESSOAr",
+   "group": "preprint",
+   "broad": true,
+   "date": "2026-12-17",
+   "abstract": "Remote sensing supports sustainable agriculture through soil mapping, vegetation monitoring, and pre/post-event analysis following extreme weather. Open-access satellites provide frequent revisit coverage but coarser resolution, while airborne sensors provide finer spatial and spectral detail with less frequent coverage. Many super-resolution approaches prioritize visual detail, especially RGB bands, and may not preserve VNIR and SWIR reflectance values needed for plant traits, soil properties, and agroecosystem conditions. SRAS2 pairs low-resolution Sentinel-2 imagery with high-resolution AVIRIS-3 imagery to generate upscaled reflectance products across ten Sentinel-2-like spectral bands. A paired dataset was produced from spatially aligned observations acquired within a 30-day window. Imagery was preprocessed into 64 × 64 Sentinel-2 patches and corresponding 256 × 256 AVIRIS-derived targets. Cloud masks and coastal water filters reduced contaminated or unstable observations and improved exposure of bare soil and vegetation. Patch augmentation increased training diversity. A CNN baseline was developed for 4× reflectance super-resolution from Sentinel-2 10 m and 20 m inputs to AVIRIS-derived 2.5 m targets, and a transformer model is being developed for comparison. SAM assessed whether predicted spectra preserved the shape and band-to-band relationships of AVIRIS-derived reflectance. L1 loss and down sampling consistency evaluated pixel-wise error and agreement with original Sentinel-2 observations. CNN outputs recovered spatial structure across multiple bands, with band-wise R² values ranging from 0.65 to 0.82 in validation and 0.77 to 0.83 in testing, while also revealing challenges in maintaining spectral detail across VNIR/SWIR bands. This work provides a framework for generating higher-resolution multispectral reflectance products from Sentinel-2 imagery. Applications include soil property mapping, vegetation monitoring, crop condition assessment, and disturbance analysis following hurricanes, drought, or other environmental events.",
+   "score": 14,
+   "tags": [
+    "ESA / Satellites",
+    "Southern Hemisphere"
+   ],
+   "id": "p5"
+  },
+  {
+   "key": "10.22541/essoar.15014265",
+   "doi": "10.22541/essoar.15014265/v1",
+   "url": "https://doi.org/10.22541/essoar.15014265/v1",
+   "title": "Source and Fate of Sedimentary Organic Matter in sub-Antarctic Marine Environments",
+   "title_text": "Source and Fate of Sedimentary Organic Matter in sub-Antarctic Marine Environments",
+   "authors": [
+    "Lucia Bergagna",
+    "Marleen De Troch",
+    "Gustavo Lovrich",
+    "Sofía Risso",
+    "Mariano Diez",
+    "Ricardo Sahade"
+   ],
+   "source": "ESSOAr",
+   "short": "ESSOAr",
+   "group": "preprint",
+   "broad": true,
+   "date": "2026-12-17",
+   "abstract": "Carbon storage contributes to atmospheric CO2 uptake, thereby affecting the climate system. In dynamic coastal environments, identifying the sources, distribution, and fate of organic matter (OM) is essential for guiding conservation efforts and preventing the release of stored CO₂ back into the atmosphere. Here, we disentangle OM sources and environmental factors that influence OM reactivity in sub-Antarctic sediments to further assess regional carbon dynamics. To analyse spatial variation in OM sources, we determined organic carbon and fatty acid contents in surface sediments collected across the interoceanic Beagle Channel, comprising two sections with contrasting hydrodynamic conditions (inner and outer sections), and the adjacent Sloggett Canyon. OM fate was assessed based on OM content across sediment profiles and seabed data recorded by multibeam echosounders. The same OM sources, including terrestrial vascular plants, bacteria, macroalgae, and microalgae, were identified across all areas, with similar relative contributions. However, OM content and preservation varied spatially, with the highest values in the inner channel, followed by the canyon, and the outer channel. Preservation was influenced by small-scale seafloor topography and possibly by hydrodynamic conditions. Overall, our findings suggest a large-scale connectivity between these environments: while the inner channel stores high OM content, the outer channel may act as an OM supplier to the recipient canyon, where major OM degradation may occur before settlement. These findings highlight the importance of local depositional zones in shaping carbon preservation and assessing carbon storage capacity in sub-Antarctic coastal systems.",
+   "score": 14,
+   "tags": [
+    "illegal discharge"
+   ],
+   "id": "p6"
+  },
+  {
+   "key": "10.1029/2026gl126835",
+   "doi": "10.1029/2026gl126835",
+   "url": "https://doi.org/10.1029/2026gl126835",
+   "title": "A Winter Recurving Cyclone Pathway in the Southern Ocean Linked to East Antarctic Blocking‐Like Ridge",
+   "title_text": "A Winter Recurving Cyclone Pathway in the Southern Ocean Linked to East Antarctic Blocking‐Like Ridge",
+   "authors": [
+    "Wenjuan Gao",
+    "Runzhuo Fang",
+    "Juncheng Wang",
+    "Qizhen Sun",
+    "Haijin Dai",
+    "Xiaoqiao Wang",
+    "Lei Liu",
+    "Jinfeng Ding"
+   ],
+   "source": "Geophysical Research Letters",
+   "short": "GRL",
+   "group": "journal",
+   "broad": true,
+   "date": "2026-12-17",
+   "abstract": "Southern Ocean extratropical cyclones mainly move eastward, yet about 25% of Pan‐Prydz Bay cyclones recurve southwest toward Antarctica in austral winter (April–October), through a pathway not fully understood. We find that a persistent East Antarctic blocking‐like ridge, established before recurvature, steers cyclones southward, while cyclone‐induced warm advection may help maintain it. ERA5 reanalysis and in situ observations show positive geopotential‐height and temperature anomalies over East Antarctica 1 week before recurvature, enhancing meridional flow and deflecting cyclones southwestward. Under this regime, recurving cyclones are more intense, spatially extensive, and persistent near the coast, linked to enhanced zonal wave 4 activity and near‐neutral Antarctic Oscillation conditions. These recurving cyclones trigger rapid sea‐ice redistribution, reducing ice concentration by up to about 7 percentage points near the ice edge. Our findings show how these large‐scale anomalies bridge regional dynamics with cyclone pathway shifts and drive atmosphere‐sea‐ice interactions along the Antarctic margin.",
+   "score": 12,
+   "tags": [
+    "Southern Hemisphere"
+   ],
+   "id": "p7"
+  },
+  {
+   "key": "10.1038/s41612-026-01623-1",
+   "doi": "10.1038/s41612-026-01623-1",
+   "url": "https://doi.org/10.1038/s41612-026-01623-1",
+   "title": "Skillful 20-year predictions of the European summer climate",
+   "title_text": "Skillful 20-year predictions of the European summer climate",
+   "authors": [
+    "Daniel Krieger",
+    "Joaquim G. Pinto",
+    "Wolfgang A. Müller"
+   ],
+   "source": "npj Climate and Atmospheric Science",
+   "short": "npj Clim. Atmos. Sci.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-17",
+   "abstract": "We use a 16-member 20-year initialized prediction ensemble based on the coupled Max-Planck-Institute Earth System Model (MPI-ESM1.2-LR) to demonstrate that initialization and skillful prediction of the North Atlantic Subpolar Gyre (SPG) enhances and extends the predictive skill for the European summer climate well beyond lead year 10. Initialized predictions preserve the observed phase of low-frequency sea-surface temperature variability in the SPG for 10–20 years, whereas uninitialized simulations are incoherent and out of phase. The sustained oceanic memory drives a realistic shallow baroclinic response in the lower atmosphere which is in line with the observed dominant mode of decadal mean sea-level pressure variability. This realistic coupling enables enhanced localized predictive skill over Western Europe up to two decades beyond initialization for both summer-mean temperatures, annual growing degree days, and the annual number of hot days. The study highlights the SPG as a key source of low-frequency ocean memory that can be exploited for extended atmospheric predictability beyond the canonical 10-year limit of conventional decadal prediction systems.",
+   "score": 12,
+   "tags": [
+    "algal bloom / phytoplankton",
+    "SST / ocean heat"
+   ],
+   "id": "p8"
+  },
+  {
+   "key": "10.1002/asl2.70084",
+   "doi": "10.1002/asl2.70084",
+   "url": "https://doi.org/10.1002/asl2.70084",
+   "title": "Multi‐Scale SPEI ‐Based Drought Variability and Its Lead–Lag Teleconnections With Large‐Scale Climate Indices Over the Democratic People's Republic of Korea (1961–2020)",
+   "title_text": "Multi‐Scale SPEI ‐Based Drought Variability and Its Lead–Lag Teleconnections With Large‐Scale Climate Indices Over the Democratic People's Republic of Korea (1961–2020)",
+   "authors": [
+    "Yong‐Sik Ham",
+    "Wei He",
+    "Kum‐Chol Sin"
+   ],
+   "source": "Atmospheric Science Letters",
+   "short": "ASL",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-17",
+   "abstract": "Understanding drought variability and its large‐scale climatic drivers is essential for water‐resource management and early warning in the Democratic People's Republic of Korea (DPRK), where drought frequently threatens agricultural production. Using the multi‐scale SPEI at 45 stations during 1961–2020, this study quantified drought variability and its teleconnections with large‐scale and regional climate indices through trend, change‐point, wavelet, and lag‐correlation analyses. Drought intensified over the full record, with the median Sen's slope steepening from −0.067 (SPEI‐1) to −0.194 (SPEI‐12) and 75.6% of stations showing significant trends at SPEI‐1; most of this decline precedes the 1980s change points, after which slopes flatten. Change points appeared earlier in the southwest than in the northeast. Drought characteristics were strongly scale‐dependent, with frequency decreasing from 55–72 (SPEI‐1) to 6–16 (SPEI‐12) events while duration and severity variability widened. Wavelet analysis revealed weak but significant 2–3 year periodicity at SPEI‐12, whereas SPEI‐6 clusters showed no significant periodicity. ENSO, NAO, and AO were coherent with SPEI predominantly in anti‐phase at interannual bands, whereas PDO acted at the decadal band with variable phase. Among regional indices, EASMI showed the strongest positive association with cluster‐mean SPEI (r up to 0.56), WPSHI showed significant negative correlations, and EAWMI showed weak, largely non‐significant associations, with EASMI–WPSHI relationships persisting through the +2‐month lag. These findings highlight region‐ and scale‐specific drought intensification in the DPRK and indicate the bands at which large‐scale indices are usable for drought monitoring.",
+   "score": 12,
+   "tags": [
+    "algal bloom / phytoplankton",
+    "ENSO"
+   ],
+   "id": "p9"
+  },
+  {
+   "key": "10.22541/essoar.15014233",
+   "doi": "10.22541/essoar.15014233/v1",
+   "url": "https://doi.org/10.22541/essoar.15014233/v1",
+   "title": "Climate Efficacy of Ocean Alkalinity Enhancement From an Earth System Perspective",
+   "title_text": "Climate Efficacy of Ocean Alkalinity Enhancement From an Earth System Perspective",
+   "authors": [
+    "Kyung-Min Noh",
+    "Mengyang Zhou",
+    "Jasmin John",
+    "John Dunne"
+   ],
+   "source": "ESSOAr",
+   "short": "ESSOAr",
+   "group": "preprint",
+   "broad": true,
+   "date": "2026-12-17",
+   "abstract": "Ocean alkalinity enhancement (OAE) is a promising marine carbon dioxide removal strategy, yet assessing its climate mitigation potential requires an integrated Earth system perspective. Using an emission-driven Earth system model, we investigate the efficacy and detectability of OAE across a range of alkalinity deployment rates under sustained carbon emissions of 10 PgC yr-1. Our simulations demonstrate that stabilizing global mean surface temperature requires an alkalinity deployment rate of 1 Pmol yr-1 when accounting for carbon–climate feedbacks. However, ocean carbon uptake efficiency declines with increasing OAE forcing due to nonlinear changes in ocean carbonate chemistry. This efficiency is further modulated by terrestrial carbon feedbacks. While previous estimates of terrestrial carbon compensation vary widely (4–33%), our five-member ensemble simulations reveal an even broader range (3–42%) at the lowest OAE forcing, underscoring the influence of internal climate variability. Under stronger and sustained forcing, a more robust terrestrial carbon compensation emerges, offsetting up to 26% of OAE-induced ocean carbon uptake. To integrate these Earth system responses, we introduce two complementary metrics: the CO2 removal rate per unit alkalinity (CO2RR) and the transient climate response to cumulative CO2 removal (TCRR). While CO2RR decreases with increasing OAE forcing, TCRR remains nearly constant at −1.45 K EgC-1. Together, these metrics quantify the successive translation of alkalinity deployment into atmospheric CO2 removal and climate mitigation, providing an integrated Earth system framework for assessing OAE efficacy.",
+   "score": 10,
+   "tags": [
+    "illegal discharge"
+   ],
+   "id": "p10"
+  },
+  {
+   "key": "10.1126/science.aep1007",
+   "doi": "10.1126/science.aep1007",
+   "url": "https://doi.org/10.1126/science.aep1007",
+   "title": "Southern Ocean nears shell-dissolving threshold",
+   "title_text": "Southern Ocean nears shell-dissolving threshold",
+   "authors": [
+    "Paul Voosen"
+   ],
+   "source": "Science",
+   "short": "Science",
+   "group": "journal",
+   "broad": true,
+   "date": "2026-12-17",
+   "abstract": "Robotic floats show Antarctic waters are a few years away from an acidification tipping point",
+   "score": 9,
+   "tags": [
+    "Southern Hemisphere"
+   ],
+   "id": "p11"
+  },
+  {
+   "key": "10.22541/essoar.15014309",
+   "doi": "10.22541/essoar.15014309/v1",
+   "url": "https://doi.org/10.22541/essoar.15014309/v1",
+   "title": "Evaluating ENSO Controls on Glacier Change in North America",
+   "title_text": "Evaluating ENSO Controls on Glacier Change in North America",
+   "authors": [
+    "Carolina Corcuera"
+   ],
+   "source": "ESSOAr",
+   "short": "ESSOAr",
+   "group": "preprint",
+   "broad": true,
+   "date": "2026-12-17",
+   "abstract": "Glaciers are critical freshwater reservoirs that sustain regional communities, ecosystems, and economies, while also serving as indicators of the state of the Earth system. Improving our understanding of the atmospheric processes that drive glacier changes is essential for projecting glacier evolution and associated environmental impacts. One important driver is large-scale modes of atmospheric and oceanic variability, which influence glacier mass balance (MB) by modulating regional hydrometeorologic conditions over seasonal to interannual timescales. This study investigates how El Niño-Southern Oscillation (ENSO) influences annual glacier MB through its effects on temperature and snowfall anomalies across North America. We further examine how this relationship has evolved since the mid-twentieth century, providing insight into whether glacier sensitivity to ENSO has changed under warming environmental conditions. Using observation and reanalysis datasets, we find a predominantly inverse relationship between ENSO and MB across Western North America, strongest where ENSO is associated with positive temperature and negative snowfall anomalies. However, these canonical relationships are not uniform across individual ENSO events. Events of similar phase and magnitude can have different glacier impacts, reflecting variability in the associated teleconnection patterns. In recent decades, the ENSO-MB relationship has become increasingly negative and more widely significant, consistent with the influence of long-term warming trends. Under continued warming, this pattern may persist, extending into regions of Alaska where the relationship had been previously weak or absent. Future work will assess these evolving teleconnections using Earth system models to evaluate how ENSO-driven glacier variability may change under different emissions scenarios.",
+   "score": 9,
+   "tags": [
+    "ENSO"
+   ],
+   "id": "p12"
+  },
+  {
+   "key": "10.5194/egusphere-2026-7519",
+   "doi": "10.5194/egusphere-2026-7519",
+   "url": "https://doi.org/10.5194/egusphere-2026-7519",
+   "title": "Effects of ecosystem reorganization on summer abundance trajectories of key copepods across Kongsfjorden and adjacent waters (1996–2024)",
+   "title_text": "Effects of ecosystem reorganization on summer abundance trajectories of key copepods across Kongsfjorden and adjacent waters (1996–2024)",
+   "authors": [
+    "Marlena Szeligowska",
+    "Paweł Twardowski",
+    "Marta Głuchowska",
+    "Mateusz Ormańczyk",
+    "Weronika Patuła",
+    "Anna Olszewska",
+    "Allison Bailey",
+    "Anette Wold",
+    "Sławomir Kwaśniewski"
+   ],
+   "source": "EGUsphere",
+   "short": "EGUsphere",
+   "group": "preprint",
+   "broad": true,
+   "date": "2026-12-18",
+   "abstract": "In the Arctic, copepods of two genera, Calanus and Oithona, are key components of food webs supporting fisheries and environmental services. They are reported to be significantly affected by sea-ice loss, Atlantification, and glacier melting. However, standardized long-term monitoring is essential for distinguishing natural short-term variability from stable states, gradual changes, regime shifts, and tipping-point-like responses. Here, we merged existing mesozooplankton datasets from Kongsfjorden and adjacent oceanic domain into one of the longest timeseries of Arctic marine zooplankton (1996 – 2024) and combined it with data on 26 potential environmental drivers covering oceanic, sea-ice and atmospheric variability to train Artificial Neural Network (ANN) models in predicting abundance of key copepod species, morphologically identified C. glacialis, C. finmarchicus and O. similis. We aimed to standardize and fill the gaps in time series of field observations to investigate long-term changes in Calanus spp. and O. similis summer abundance along a fjord-ocean transect in the warming Arctic. The study period encompassed a major environmental reorganization characterized by progressively longer and more intense melt seasons, declining sea-ice, accelerated glacier retreat from 2011, a marine thermal regime shift between 2006 and 2012, increased variability in surface salinity, and abruptly decreased water column salinity from 2018. Zooplankton response to ecosystem reorganization toward a warmer and increasingly glacier-influenced fjord system differed between species. C. glacialis abundance significantly decreased with tipping point-like dynamic in the oceanic region. C. finmarchicus abundance increased displaying signs of regime shift between 2007 and 2012 inside the fjord, whereas O. similis abundance increased relatively steadily over the last decades. Interpreted within the context of a bell-shaped seasonal abundance cycle, summer trajectory of C. finmarchicus transitioned from a build-up phase to a decline phase over the last decades, whereas C. glacialis and O. similis remained mostly within decline and build-up phase, respectively. This work highlights the importance of maintaining standardized monitoring programs in understanding complex ecosystem reorganizations after regime shifts.",
+   "score": 9,
+   "tags": [
+    "illegal discharge"
+   ],
+   "id": "p13"
+  },
+  {
+   "key": "10.1126/science.aej3898",
+   "doi": "10.1126/science.aej3898",
+   "url": "https://doi.org/10.1126/science.aej3898",
+   "title": "Climate controls bedrock river concavity",
+   "title_text": "Climate controls bedrock river concavity",
+   "authors": [
+    "Adam G. G. Smith",
+    "Todd A. Ehlers",
+    "Martin D. Hurst",
+    "Jingtao Lai"
+   ],
+   "source": "Science",
+   "short": "Science",
+   "group": "journal",
+   "broad": true,
+   "date": "2026-12-17",
+   "abstract": "Earth’s topography, biodiversity, basin resources, and marine chemistry are influenced by the evolution of bedrock rivers. Despite their importance, the controlling factors that determine bedrock river profile morphology (changes in a rivers’ elevation downstream) are debated. To identify the controls on river profile morphology, we created a global dataset of bedrock river concavity. Statistical analyses of concavity, climate, tectonics, vegetation and lithology show that bedrock river concavity correlates most strongly with climate-related variables, alongside an additional lithological control. Surprisingly, tectonic processes have almost no relationship to river concavity. Our results demonstrate the sensitivity of river morphology to climatic and hydrological conditions, with implications for river response to future global warming and other human perturbations.",
+   "score": 7,
+   "tags": [
+    "illegal discharge"
+   ],
+   "id": "p14"
+  },
+  {
+   "key": "10.5194/esd-17-1975-2026",
+   "doi": "10.5194/esd-17-1975-2026",
+   "url": "https://doi.org/10.5194/esd-17-1975-2026",
+   "title": "Future learning and uncertainty reductions in projections of the Amery Ice Shelf catchment, Antarctica",
+   "title_text": "Future learning and uncertainty reductions in projections of the Amery Ice Shelf catchment, Antarctica",
+   "authors": [
+    "Sanket Jantre",
+    "Matthew J. Hoffman",
+    "Zach Zerbe",
+    "Nathan M. Urban",
+    "Trevor Hillebrand"
+   ],
+   "source": "Earth System Dynamics",
+   "short": "ESD",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-18",
+   "abstract": "Antarctica's Lambert–Amery system is often considered resilient to future climate changes owing to strong buttressing by the Amery Ice Shelf, yet emerging projections through 2300 suggest that sustained ocean warming could substantially alter its long-term mass balance. While recent probabilistic studies quantify present-day parametric uncertainty and propagate it to future sea-level contribution projections, they do not assess how rapidly these uncertainties will contract as forthcoming observations are assimilated. Here we quantify future learning rates for the Amery sector by building a sequential Bayesian calibration workflow that uses present-day (year 2015) observations together with synthetic future observations to evaluate how quickly forthcoming data can tighten projections of sea-level contribution through 2300. Using simulations from the MPAS-Albany Land Ice (MALI) model augmented by Gaussian process emulators that serve as fast statistical surrogate models of MALI, we first generate 100 synthetic future observation trajectories of cumulative grounded mass change at 15-year intervals (2030–2300) under a high-greenhouse-gas-emission scenario, drawing from the present-day posterior distributions of six uncertain input parameters related to ice flow, calving, and ice-shelf melting. For each trajectory, we then sequentially recalibrate parameters at each analysis year using the present-day and all synthetic observations available up to that year, and propagate the recalibrated parameter uncertainties to generate updated projections of sea-level contribution. We quantify learning as the reduction in 90 % credible interval widths for both MALI parameters and sea-level contribution projections, characterizing variability across the 100 trajectories to assess uncertainty in the learning rate itself. Results reveal substantial but parameter-dependent learning, with the ice-shelf melt coefficient and basal slip exponent exhibiting the largest uncertainty reduction (approximately 99 % by 2300). Learning about future sea-level contribution is time-horizon dependent: end-of-century (2100) projections show an approximately 48 % reduction in very-likely ranges, whereas year-2200 and year-2300 projections exhibit approximately 98 % and 99 % reductions, respectively. These findings indicate that uncertainty reduction depends strongly on time horizon and on when observations become informative about the processes controlling future ice-sheet response. While our perfect-model and perfect-emulator assumptions and use of cumulative grounded mass change as a single future observable represent simplifications, the results provide guidance for assessing future learning of ice-sheet behavior.",
+   "score": 7,
+   "tags": [
+    "SST / ocean heat"
+   ],
+   "id": "p15"
+  },
+  {
+   "key": "10.1029/2026jc024476",
+   "doi": "10.1029/2026jc024476",
+   "url": "https://doi.org/10.1029/2026jc024476",
+   "title": "Subsurface Intrusion Pathway, Mixing, and Transformation of High‐Salinity Water Into the Bay of Bengal During Winter Monsoon",
+   "title_text": "Subsurface Intrusion Pathway, Mixing, and Transformation of High‐Salinity Water Into the Bay of Bengal During Winter Monsoon",
+   "authors": [
+    "Ruijie Ye",
+    "Feng Zhou",
+    "Xiao Ma",
+    "W. N. C. Priyadarshani",
+    "Dingyong Zeng",
+    "Hongliang Li",
+    "Lu Shou",
+    "Beifeng Zhou",
+    "Feilong Lin",
+    "Ruchira Jayathilake"
+   ],
+   "source": "JGR: Oceans",
+   "short": "JGR Oceans",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-17",
+   "abstract": "High‐salinity waters influence heat and salt budgets in the Bay of Bengal (BoB), yet their wintertime distribution, transport, and transformation remain poorly constrained. Fine‐scale winter‐monsoon hydrographic and velocity observations reveal two distinct subsurface high‐salinity branches with contrasting mixing environments. A shallow Arabian Sea High‐Salinity Water (ASHSW)‐like branch occupies 50–150 m, with its subsurface position and apparent deepening consistent with intrusion beneath a buoyant, low‐salinity surface layer. Portions of the saline core occupy denser water classes, suggesting thermohaline modification potentially involving local diapycnal mixing. A deeper central‐water‐like branch occurs at 250–500 m. Transport varies markedly across the basin. Water is transported northward from the equatorial region, while zonal redistribution occurs in the southern BoB. Farther north, southward transport is observed. This pattern is consistent with a synoptic, partly recirculating circulation rather than a continuous unidirectional pathway. Turbulent mixing is strongest in the equatorial and southern BoB, but weakens northward into the basin interior and with depth. The shallow branch experiences stronger mixing than the deeper branch. Among 4,822 event‐matched Thorpe overturns, only 0.5% occur at a gradient Richardson number (Ri) < 0.25 when evaluated using 10‐m‐binned lowered acoustic Doppler current profiler shear, whereas 62.4% coincide with thermohaline conditions favorable for salt fingering; 57.4% occupy the dominant joint regime of Ri ≥ 1 and salt‐finger‐favorable stratification. These observations show that wintertime high‐salinity waters are redistributed by spatially variable circulation and modified within heterogeneous mixing environments, emphasizing the need to resolve both transport variability and water‐mass‐dependent mixing to understand salt redistribution and water‐mass transformation in the BoB.",
+   "score": 7,
+   "tags": [
+    "Monsoons"
+   ],
+   "id": "p16"
+  },
+  {
+   "key": "arxiv:2612.27511",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2612.27511",
+   "title": "Toward CMIP-ready Global Coupled Climate Model Emulation with SamudrACE2",
+   "title_text": "Toward CMIP-ready Global Coupled Climate Model Emulation with SamudrACE2",
+   "authors": [
+    "James P. C. Duncan",
+    "Troy Arcomano",
+    "Spencer K. Clark",
+    "Elynn Wu",
+    "Brian Henn",
+    "Anna Kwa",
+    "Jeremy McGibbon",
+    "W. Andre Perkins",
+    "Adam Subel",
+    "Surya Dheeshjith",
+    "William J. Hurlin",
+    "Mitchell Bushuk",
+    "Alistair Adcroft",
+    "Christopher Bretherton",
+    "Laure Zanna",
+    "Oliver Watt-Meyer"
+   ],
+   "source": "arXiv",
+   "short": "arXiv physics.ao-ph",
+   "group": "preprint",
+   "broad": false,
+   "date": "2026-12-16",
+   "abstract": "Autoregressive machine learning global climate model emulators can run large ensemble simulations on consumer grade hardware at a small fraction of the time and energy required by traditional models. We present SamudrACE2, a second generation coupled global climate model emulator trained on simulation outputs from NOAA Geophysical Fluid Dynamics Laboratory's CM4.0. SamudrACE2 can produce realistic trajectories under both pre-industrial control and 1%-increasing CO2 forcing scenarios and generalizes to periods of low and high CO2 concentrations that were held-out from its training set. In fully coupled abrupt 4xCO2 simulations we show that SamudrACE2 approximately matches CM4.0's atmosphere and ocean response in 90-day rollouts. This is enabled by three key updates in SamudrACE2: 1) Combined training on pre-industrial control and 1%-increasing CO2 simulation outputs as well as training SamudrACE2's atmosphere component following Clark et al. (2026) to disentangle the effects of sea surface temperature and CO2. 2) Modifying SamudrACE2's ocean component to use residual prediction of the 3D potential temperature, resulting in a more accurate ocean thermodynamic evolution. 3) Enforcing global energy conservation via temperature corrections in both the atmosphere and the ocean, where the correction balances the energy flux at the ocean surface. Together these developments represent a new milestone in coupled global climate model emulation on the path toward CMIP DECK-readiness. However, deviations emerge in a 150-year abrupt 4xCO2 run, particularly in the vertical distribution of ocean heat uptake. During the first 20 years, SamudrACE2 warms the upper 300 m of the ocean too slowly and places excess heat between 300 m and 2000 m, suggesting that additional innovation may be necessary in training data, model architecture, and/or physical constraints for best generalizability.",
+   "score": 7,
+   "tags": [
+    "SST / ocean heat"
+   ],
+   "id": "p17"
+  },
+  {
+   "key": "10.22541/essoar.15014321",
+   "doi": "10.22541/essoar.15014321/v1",
+   "url": "https://doi.org/10.22541/essoar.15014321/v1",
+   "title": "Understanding the unevenness of dust burden at the daily scale",
+   "title_text": "Understanding the unevenness of dust burden at the daily scale",
+   "authors": [
+    "Stuart Evans"
+   ],
+   "source": "ESSOAr",
+   "short": "ESSOAr",
+   "group": "preprint",
+   "broad": true,
+   "date": "2026-12-17",
+   "abstract": "Windblown dust in the atmosphere exhibits strong temporal variability at timescales from the daily to the decadal. At long time scales, dust occurrence is controlled by climate variability, while at short time scales the synoptic variability of weather systems is dominant. As dust emission is proportional to the cube of wind speed, a relatively small number of very windy days contribute a disproportionate amount of the dust burden in a given location. This uneven distribution of dust burden is a challenge to the simulation of dust as it requires the accurate simulation of extremes, and is important to the accounting of health and economic impacts from blowing dust, many of which intensify during high concentrations. In this study we investigate the spatial variability of the unevenness of daily dust concentrations in North America using daily average data from both the IMPROVE network of surface stations and the MERRA-2 reanalysis product. In particular, we focus on the magnitude of unevenness, its spatial variability, explanatory environmental variables, and differences between observed and modeled unevenness. We find that on average, half the dust burden comes from less than 20% of days, and that in some locations it as little as 6% of days. Other metrics of unevenness further demonstrate the skewed distribution, e.g. that the top 1% of dusty days are responsible for 10 – 20% of the total dust burden. Modeled dust burdens in MERRA-2 exhibit a less uneven distribution than measured values from IMPROVE in most regions, but modeled dust unevenness also shows stronger relationships to local environmental variables such as rainfall and the average dustiness of the location. As a result, modeled unevenness shows smoother spatial variability. Understanding the environmental variables that both contribute to more uneven distributions and those that explain the discrepancy between observed and modeled unevenness contributes to a deeper understanding of the processes within the atmospheric dust cycle and suggests paths forward for improved simulation of the daily distribution of dust.",
+   "score": 7,
+   "tags": [
+    "algal bloom / phytoplankton"
+   ],
+   "id": "p18"
+  },
+  {
+   "key": "10.5194/egusphere-2026-7818",
+   "doi": "10.5194/egusphere-2026-7818",
+   "url": "https://doi.org/10.5194/egusphere-2026-7818",
+   "title": "Changing Snowpack’s Water Storage Capacity in the Extratropical Andes Cordillera (32–40° S)",
+   "title_text": "Changing Snowpack’s Water Storage Capacity in the Extratropical Andes Cordillera (32–40° S)",
+   "authors": [
+    "Sebastian A. Krogh",
+    "Lucia Scaff",
+    "Jhon Contreras",
+    "Freddy Saavedra"
+   ],
+   "source": "EGUsphere",
+   "short": "EGUsphere",
+   "group": "preprint",
+   "broad": true,
+   "date": "2026-12-17",
+   "abstract": "In the Extratropical Andes Cordillera (32° S–40° S), the seasonal snowpack serves as a critical natural reservoir, delaying the release of winter precipitation to mitigate summer water scarcity. However, despite its high ecological and socioeconomical relevance, the snowpack water storage capacity and its vulnerability to climate change have not been assessed in the region. This study introduces a modified Snow Storage Index (SSI*) that explicitly accounts for the temporal phase lag and volumetric amplitude ratio between mean daily time series of precipitation and terrestrial water input (snowmelt plus rainfall) to better characterize storage capacity, particularly in relatively shallow and low- to mid-elevation snowpacks. Using high-resolution (4 km) multidecadal simulations from the Weather Research and Forecasting model (WRF-SAAG) coupled with the Noah-MP land surface model, we evaluate the regional snowpack under historical (2000–2021) and pseudo-global warming (PGW) scenarios. Historical results reveal high storage capacities (SSI* > 1.5) with temporal lags of up to six months concentrated at high elevations between 33° S and 37° S. Under the PGW scenario, projections indicate a severe disruption to this hydrological system, resulting in a widespread loss of approximately 6,928 km² of effective snow storage area. Driven by increasing temperatures, snowmelt timing advances by an average of 35 days, causing the snow storage capacity to decrease by 43 % in the Central and Central-South zones and practically disappear south of 37° S. This regional shift toward a predominantly rainfall-dominated regime will fundamentally alter streamflow timing, magnifying regional vulnerabilities to water scarcity and underscoring the need for adaptive water management infrastructure.",
+   "score": 7,
+   "tags": [
+    "algal bloom / phytoplankton"
+   ],
+   "id": "p19"
+  },
+  {
+   "key": "10.1126/science.aep1009",
+   "doi": "10.1126/science.aep1009",
+   "url": "https://doi.org/10.1126/science.aep1009",
+   "title": "Ancient Peruvians employed clever architecture to brace for El Niño—and capture the floodwaters",
+   "title_text": "Ancient Peruvians employed clever architecture to brace for El Niño—and capture the floodwaters",
+   "authors": [
+    "Lizzie Wade"
+   ],
+   "source": "Science",
+   "short": "Science",
+   "group": "journal",
+   "broad": true,
+   "date": "2026-12-17",
+   "abstract": "Check dams, floodwater canals, and more helped ancient people survive and thrive amid the unpredictable weather event",
+   "score": 6,
+   "tags": [
+    "ENSO"
+   ],
+   "id": "p20"
+  },
+  {
+   "key": "10.22541/essoar.15014299",
+   "doi": "10.22541/essoar.15014299/v1",
+   "url": "https://doi.org/10.22541/essoar.15014299/v1",
+   "title": "Hydroclimatic Controls on River Water Quality under Flood and Drought Conditions in the Tungabhadra River Basin, India",
+   "title_text": "Hydroclimatic Controls on River Water Quality under Flood and Drought Conditions in the Tungabhadra River Basin, India",
+   "authors": [
+    "Sagar Raj T",
+    "Varija K",
+    "Chetlapelly Vamshi Krishna"
+   ],
+   "source": "ESSOAr",
+   "short": "ESSOAr",
+   "group": "preprint",
+   "broad": true,
+   "date": "2026-12-17",
+   "abstract": "Water quality in monsoon-dependent river systems is strongly influenced by hydroclimatic variability, yet the underlying relationships remain poorly quantified in Peninsular Indian basins. This study investigates hydroclimatic controls on river water quality across the Tunga-Bhadra-Tungabhadra River Basin, Karnataka, India, using monthly hydroclimatic and water quality records (2018-2025) comprising 18 water quality parameters at 21 monitoring stations, along with streamflow observations from seven gauging stations. Hydroclimatic variability and compound extremes were characterised using the Standardised Precipitation Index (SPI) and Standardised Streamflow Index (SSI) at 1-, 3- and 6-month timescales. Seasonal Mann-Kendall trend analysis, Spearman correlation and Varimax-rotated Principal Component Analysis (PCA) were employed to assess water quality trends, hydroclimatic associations and dominant spatiotemporal patterns. SPI-SSI coupling strengthened at longer timescales, with mean correlations increasing from 0.35 to 0.64. Pronounced wet-high-flow conditions in 2022 were followed by compound drought in 2023. Water quality trends revealed increasing nitrogen enrichment and declining fecal coliform concentrations across several stations. Seasonal correlations indicated potential sediment mobilisation during the monsoon, rainfall-induced dilution of dissolved constituents and post-monsoon ionic enrichment. PCA identified four dominant water quality patterns associated with mineralisation-ionic enrichment, microbial-phosphorus contamination, particulate-nitrogen enrichment and oxygenation-organic/nitrogen load. These findings highlight the season-dependent nature of hydroclimatic-water quality interactions and provide a scientific basis for targeted water quality monitoring and climate-resilient water resources management in monsoon-dominated river basins.",
+   "score": 6,
+   "tags": [
+    "Monsoons"
+   ],
+   "id": "p21"
+  },
+  {
+   "key": "10.22541/essoar.15014317",
+   "doi": "10.22541/essoar.15014317/v1",
+   "url": "https://doi.org/10.22541/essoar.15014317/v1",
+   "title": "Super-Resolving Open-Source Satellite Imagery to Estimate Aquatic Vegetation Carbon for Biogeochemical Model Assimilation",
+   "title_text": "Super-Resolving Open-Source Satellite Imagery to Estimate Aquatic Vegetation Carbon for Biogeochemical Model Assimilation",
+   "authors": [
+    "Eduart Murcia Botache",
+    "Sandra Guzman",
+    "Elise Morrison",
+    "Jasmeet Judge",
+    "Rafael Munoz-Carpena"
+   ],
+   "source": "ESSOAr",
+   "short": "ESSOAr",
+   "group": "preprint",
+   "broad": true,
+   "date": "2026-12-17",
+   "abstract": "Optical multispectral (MS) imagery supports large-scale monitoring of aquatic vegetation dynamics where vegetation drives nutrient removal via biological uptake, particle settling, and co-precipitation. Despite cross-disciplinary efforts, its use remains limited by spatial, temporal, and spectral resolution, cost, atmospheric effects, and ground-truth scarcity. MS imagery provides vegetation states for biogeochemical models, yet scale and geolocation mismatches between open-source pixels and field plots remain limiting. We apply a two-stage framework coupling Super-Resolution (SR) and multi-sensor fusion to estimate emergent (Typha domingensis) biomass, carbon, and structure from Sentinel-2, tackling technical and economic limits of wetland monitoring. First, EMO-TSR (Enhanced Multi-Output Temporal SR) jointly processes three pre-harvest Sentinel-2 10-m and 20-m acquisitions via cross-resolution and temporal cross-attention. Trained on 2022–2024 Sentinel-2–SuperDove pairs, EMO-TSR produces spectrally consistent 3-m (RGB) and 6-m (red-edge, narrow NIR) imagery (+3.83 dB PSNR over bilinear, 48% ERGAS reduction, and +2.41/+5.30 dB gains over domain-specific SR). Second, we benchmark EMO-TSR against native Sentinel-2 and commercial 3-m PlanetScope across 2015–2019 Everglades Stormwater Treatment Area (STA) field campaigns (178 site-date observations across 42 monitoring sites) under leave-one-site-out cross-validation. We model exposed canopy carbon (live plus dead leaves), live biomass fraction, and 6-m² standing-dead shoot density within 10-m and 20-m radius circular buffers by fusing optical indices and within-buffer spatial texture with Sentinel-2 SWIR, Sentinel-1 SAR, 365-day HLS/SAR phenology, and gauge-measured water stage. Fused models reach within-STA R² of 0.69 (216 g C m-²) for canopy carbon, 0.66 for dead shoots, 0.49–0.58 for live fraction, and 0.83 for water depth. SR matches or beats pre-2020 PlanetScope on multi-year dead shoots (-11.7% to -16.6% RMSE) and 10-m-buffer live fraction (-28.8%), underperforming only on single-campaign 20-m-buffer canopy carbon (+14.7%), while clearing binary high-dead-shoot (0.81 balanced accuracy) and thatch-dominance (0.73) screening to support wetland modeling and management at fractional cost.",
+   "score": 6,
+   "tags": [
+    "ESA / Satellites"
+   ],
+   "id": "p22"
+  },
+  {
+   "key": "10.22541/essoar.15014237",
+   "doi": "10.22541/essoar.15014237/v1",
+   "url": "https://doi.org/10.22541/essoar.15014237/v1",
+   "title": "Planet Earth: A Multidisciplinary Synthesis of Planetary Formation, Geodynamics, Fluid Envelopes, Biosphere Evolution, Anthropogenic Perturbations, and Deep-Time Habitability",
+   "title_text": "Planet Earth: A Multidisciplinary Synthesis of Planetary Formation, Geodynamics, Fluid Envelopes, Biosphere Evolution, Anthropogenic Perturbations, and Deep-Time Habitability",
+   "authors": [
+    "SAMUELSON G"
+   ],
+   "source": "ESSOAr",
+   "short": "ESSOAr",
+   "group": "preprint",
+   "broad": true,
+   "date": "2026-12-18",
+   "abstract": "Planet Earth (mass 5.9722 × 1024 kg, volumetric mean radius 6,371.000 km, age 4.54 ± 0.05 Ga) is the only known celestial body sustaining the coupled triad of persistent surface liquid water, active global plate tectonics, and an interconnected biosphere, alongside a strong dipolar geodynamo. Synthesizing peer-reviewed advances and observational benchmarks across cosmochemistry, seismology, geodynamics, atmospheric physics, physical oceanography, biogeochemistry, evolutionary biology, and exoplanet spectroscopy through late 2026, this review evaluates Earth as a coupled, non-equilibrium thermodynamic system operating across fourteen orders of magnitude in spatial and temporal scale. Nucleosynthetic isotope mass-balance analyses indicate that all of the Moon-forming impactor Theia and most of proto-Earth's constituent materials originated in the inner Solar System, yielding an Earth–Moon system whose tidal torque stabilized terrestrial obliquity near 23.44°. Internally, an approximately 47 ± 2 TW geothermal heat engine—roughly 40% radiogenic (~20 TW) in combined geoneutrino analyses, with the remainder arising from primordial secular cooling and core crystallization—sustains mantle convection, plate subduction, and a liquid ironnickel outer-core dynamo surrounding a solid inner core that houses a distinctly anisotropic ~650-km-radius innermost inner core. Externally, Earth intercepts 173,549 TW of solar irradiance (340 W/m2 top-of-atmosphere global average), with a ~33 K natural greenhouse effect elevating surface temperatures above the ~255 K radiative equilibrium. Cross-braced molecular-clock reconstructions place the Last Universal Common Ancestor (LUCA) at ~4.2 Ga—within a few hundred million years of planetary accretion—initiating a ~4-billion-year biosphere that drove the Great Oxidation Event (~2.4 Ga) and today maintains 20.95% atmospheric O2 and ~550 Gt C of living biomass. By 2025–2026, however, a rapidly expanding human technosphere (~30 Tt total physical mass; built dry mass surpassing all living dry biomass around 2020) has elevated atmospheric CO2 to 425.6 ppm (+53% above pre-industrial levels), more than doubled Earth's Energy Imbalance to 1.12 W/m2 (2013–2025 average; ~571 TW), raised underlying human-induced warming to 1.37 °C (with 2024 reaching 1.55 ± 0.13 °C and 2025 at 1.44 ± 0.13 °C), accelerated glacier losses to 408 ± 132 Gt in 2025, and breached seven of nine Planetary Boundaries following the 2025 transgression of Ocean Acidification. Significant scientific uncertainties persist regarding Atlantic Meridional Overturning Circulation (AMOC) collapse probability, deep-ocean heat uptake below 2,000 m, and the exact onset of global plate tectonics, underscoring the necessity of sustaining next-generation Earth-observation constellations (SWOT, PACE, EarthCARE, BIOMASS, and NISAR). Placed in comparative planetary and exoplanetary context (Venus, Mars, TRAPPIST-1 e, Proxima Centauri b, and K2-18 b), Earth's oxygen-rich biosphere occupies a finite evolutionary window with a modeled remaining lifespan of 1.08 ± 0.14 Gyr before secular solar brightening triggers carbonate–silicate CO2 starvation and rapid atmospheric deoxygenation.",
+   "score": 6,
+   "tags": [
+    "SST / ocean heat"
+   ],
+   "id": "p23"
+  },
+  {
+   "key": "10.5194/egusphere-2026-7567",
+   "doi": "10.5194/egusphere-2026-7567",
+   "url": "https://doi.org/10.5194/egusphere-2026-7567",
+   "title": "Right variability, wrong trend: satellite constraints on systematic biases in Antarctic surface mass balance simulated by polar regional climate models",
+   "title_text": "Right variability, wrong trend: satellite constraints on systematic biases in Antarctic surface mass balance simulated by polar regional climate models",
+   "authors": [
+    "Jeppe Peder Grejs Petersen",
+    "Ruth Mottram",
+    "Jose Abraham Torres Alavez",
+    "Clement Cherblanc",
+    "Valentina Barletta",
+    "Willem Jan van der Berg",
+    "Benjamin J. Davison",
+    "Xavier Fettweis",
+    "Anna E. Hogg",
+    "Martin Horwath",
+    "Aslak Grinsted",
+    "Nicolaj Hansen",
+    "Christine S. Hvidberg",
+    "Andrew Orr",
+    "Louise Sandberg Sørensen",
+    "Sebastian B. Simonsen",
+    "Thomas Slater",
+    "Kristiina Verro",
+    "Ulrika Willen",
+    "Shuting Yang"
+   ],
+   "source": "EGUsphere",
+   "short": "EGUsphere",
+   "group": "preprint",
+   "broad": true,
+   "date": "2026-12-18",
+   "abstract": "Earth Observation (EO) data has long been used to assess ice sheet stability and hence impacts on sea level rise in the satellite era. However, for periods outside of the satellite era, climate and ice sheet models are required to make projections. Here, we use a combination of EO datasets to evaluate the performance of five high resolution regional climate models (RCMs) and the ERA5 reanalysis product over the Antarctic ice sheet at the present day. We use datasets of surface elevation change (SEC), and gravimetric mass balance (GMB) and solid ice discharge estimates over the grounding line all produced within the European Space Agency (ESA)’s climate change initiative to assess the surface mass balance (SMB) as calculated in the HCLIM, RACMO2.4, MAR3.14, HIRHAM5 and MetUM models as well as the ERA5 reanalysis on a basin and regional scale, to identify potential biases. Our analysis suggests that, once detrended the RCMs and ERA5 capture the interannual variability in precipitation well, however the satellite derived GMB shows a decrease of ≈ 1500 Gt compared to an ensemble mean of around 2000 Gt of mass loss when accumulated over the satellite period. The intermodel spread is ≈ 5000 Gt. Compensating errors on a regional scale across Antarctica complicate our understanding of the distal atmospheric drivers of ice sheet mass balance. SEC measured by satellites is generally well represented by RCMs over most of the continent, in combination with a correction for ice dynamic changes based on flux divergence and calculated from ice velocity (IV). However, while the Antarctic plateau is well represented generally, all models show a similar dipole pattern of biases between 800 and 1500 m and 1500 and 2500 m elevation, possibly related to representation of snow erosion by katabatic winds in the models as well as biases in prognostic precipitation schemes, pointing at areas for future improvement in models. Furthermore, some of the precipitation bias is determined by the forcing ERA5 reanalysis, which the higher resolution of the RCMs partly compensates for. Our analysis of GMB and RCM derived SMB suggests that the ERA5 reanalysis is successfully capturing and transferring interannual variability to RCMs but the models including ERA-5 show a consistent offset bias in the modelled SMB. We calculate a new ensemble mean SMB for Antarctica for the GRACE period of 2001 ± 97 (1σ) Gt yr−1 over the grounded ice sheet.",
+   "score": 6,
+   "tags": [],
+   "id": "p24"
+  },
+  {
+   "key": "10.1029/2026jc024612",
+   "doi": "10.1029/2026jc024612",
+   "url": "https://doi.org/10.1029/2026jc024612",
+   "title": "Characterization of Topographically Generated Internal Waves in the Arctic Ocean Northward of the Critical Latitude",
+   "title_text": "Characterization of Topographically Generated Internal Waves in the Arctic Ocean Northward of the Critical Latitude",
+   "authors": [
+    "T. Liu",
+    "L. E. Baker",
+    "A. Mashayek"
+   ],
+   "source": "JGR: Oceans",
+   "short": "JGR Oceans",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-18",
+   "abstract": "The Arctic Ocean has a distinct stratification whereby relatively warm, salty Atlantic Water underlies colder, fresher surface waters. This structure regulates vertical heat transport, preventing the warm waters from mixing into the cold surface layer and protecting the sea ice. However, Arctic Ocean currents are expected to strengthen due to sea ice decline and Atlantification, potentially enhancing small‐scale turbulent mixing through increased wave generation at bottom topography and thereby increasing heat transport to the vulnerable sea ice. Topographic wave generation in the Arctic is generally considered weak because much of the region lies north of the critical latitude of 74.5N for the dominant semi‐diurnal lunar (M2) internal tide, where M2 frequency internal waves cannot freely propagate. Nevertheless, tidally generated radiating topographic waves have been observed north of the critical latitude, and these have been interpreted as unsteady lee waves arising from nonlinear processes. However, several internal wave generation mechanisms remain accessible to linear theory. Here, we apply an extended linear theory incorporating both tidal and geostrophic flows, revealing three regimes: (a) Doppler‐shifted primary‐frequency waves; (b) super‐inertial higher harmonics; and (c) lee waves generated by geostrophic flows. These regimes exhibit strong spatial variability and reveal potential wave activity in regions traditionally considered unfavorable for internal wave generation. Our results demonstrate that linear internal wave generation can take place in the Arctic and underscore the need and potential to account for both tidal and geostrophic forcing in parameterizations of internal wave‐driven mixing, with important implications for heat redistribution in the warming Arctic.",
+   "score": 5,
+   "tags": [],
+   "id": "p25"
+  },
+  {
+   "key": "10.22541/essoar.15014241",
+   "doi": "10.22541/essoar.15014241/v1",
+   "url": "https://doi.org/10.22541/essoar.15014241/v1",
+   "title": "Reducing Inland Water Mapping Ambiguities Using NISAR, CYGNSS, and HydroGNSS",
+   "title_text": "Reducing Inland Water Mapping Ambiguities Using NISAR, CYGNSS, and HydroGNSS",
+   "authors": [
+    "Paolo G. Madonia",
+    "Cinzia Zuffada",
+    "Nazzareno Pierdicca",
+    "Marco Lavalle"
+   ],
+   "source": "ESSOAr",
+   "short": "ESSOAr",
+   "group": "preprint",
+   "broad": true,
+   "date": "2026-12-17",
+   "abstract": "Accurate dynamic mapping of inhomogeneous inland surface water is critical for reducing global methane budget uncertainties and guiding flood response. However, operational monitoring remains constrained: optical sensors face frequent cloud cover, while short-wavelength Synthetic Aperture Radar (SAR) suffers from limited canopy penetration and relatively low revisits. Furthermore, reduced SAR contrast in flat, arid, or cold environments hampers effective detection. GNSS-Reflectometry (GNSS-R) complements fine-resolution SAR (6–12-day revisit) by capturing opportunistic L-band specular signals with sub-weekly sampling. In 2026, the simultaneous availability of NISAR, CYGNSS, and HydroGNSS presents an unprecedented opportunity to cross-examine active monostatic backscatter from SAR and bistatic forward scattering from GNSS-R. In this study, we demonstrate how multi-mission L-band integration can improve water mapping accuracy, using Everglades National Park as a primary benchmark (validated via the Everglades Depth Estimation Network). For NISAR, we incorporate dual-polarimetric information to isolate land cover signatures and distinguish stable flooded vegetation from open water. These SAR features are benchmarked against Delay-Doppler Map metrics from CYGNSS and HydroGNSS. We identify points of consensus and physical divergence in water maps associated with backscattering and specular reflection, assessing how GNSS-R's sensitivity to dielectric permittivity resolves ambiguities in SAR. By resolving long-standing detection ambiguities, this work establishes a multi-mission L-band framework to directly inform wetland methane flux models as well as rapid flood response systems.",
+   "score": 5,
+   "tags": [
+    "ESA / Satellites"
+   ],
+   "id": "p26"
+  },
+  {
+   "key": "10.22541/essoar.15014280",
+   "doi": "10.22541/essoar.15014280/v1",
+   "url": "https://doi.org/10.22541/essoar.15014280/v1",
+   "title": "An Open Phenology-Aware Spatiotemporal GeoAI Framework and Web-Based Decision-Support Tool for Branched Broomrape Risk Mapping in Tomato Fields",
+   "title_text": "An Open Phenology-Aware Spatiotemporal GeoAI Framework and Web-Based Decision-Support Tool for Branched Broomrape Risk Mapping in Tomato Fields",
+   "authors": [
+    "Mohammadreza Narimani",
+    "Alireza Pourreza",
+    "Parastoo Farajpoor"
+   ],
+   "source": "ESSOAr",
+   "short": "ESSOAr",
+   "group": "preprint",
+   "broad": true,
+   "date": "2026-12-17",
+   "abstract": "Branched broomrape ( Phelipanche ramosa ) is a root-parasitic weed that threatens processing tomato production while remaining largely undetectable during its subterranean development. We present an open, farmer-oriented, phenology-aware GeoAI framework that transforms satellite and weather observations into within-field branched broomrape risk maps for tomato fields. Through a web interface, users delineate a field polygon, after which the system retrieves Sentinel-2 time-series imagery and local meteorological observations, calculates growing degree days (GDD), and aligns the growing season at uniform 100-GDD intervals. Cloud-affected and missing observations are reconstructed while observation-quality information is retained. The framework employs dual class-conditional long short-term memory (LSTM) autoencoders to characterize healthy and broomrape-infested spectral trajectories, achieving 96.0% development accuracy and 83.3% independent validation accuracy. Thermal-time alignment enables interpretable risk assessment across crop developmental stages, with early class separation observed near 1,000 GDD and stable field-level decisions around 2,500 GDD. The framework was applied to approximately 4,600 processing tomato fields across California, representing approximately 237,000 acres, to demonstrate its potential for scalable risk screening and prioritized field scouting. An extension of this framework incorporates a phenology-aware spatiotemporal vision transformer, integrating Sentinel-2 spectral bands, vegetation indices, and PROSAIL-derived canopy traits, including chlorophyll content, leaf area index, and fraction of absorbed photosynthetically active radiation. This extension aims to jointly represent local spatial patterns and long-range temporal dependencies across the tomato growing season. The web application automates data acquisition, preprocessing, inference, and map delivery, enabling growers and crop advisers to assess branched broomrape risk without specialized remote-sensing software. The framework provides an operational pathway for integrating Earth observation, crop thermal time, physically interpretable canopy traits, and deep learning for scalable monitoring of branched broomrape in tomato production systems.",
+   "score": 5,
+   "tags": [
+    "ESA / Satellites"
+   ],
+   "id": "p27"
+  },
+  {
+   "key": "10.22541/essoar.15014282",
+   "doi": "10.22541/essoar.15014282/v1",
+   "url": "https://doi.org/10.22541/essoar.15014282/v1",
+   "title": "An Open Phenology-Aware Spatiotemporal GeoAI Framework and Web-Based Decision-Support Tool for Branched Broomrape Risk Mapping in Tomato Fields",
+   "title_text": "An Open Phenology-Aware Spatiotemporal GeoAI Framework and Web-Based Decision-Support Tool for Branched Broomrape Risk Mapping in Tomato Fields",
+   "authors": [
+    "Mohammadreza Narimani",
+    "Alireza Pourreza",
+    "Parastoo Farajpoor"
+   ],
+   "source": "ESSOAr",
+   "short": "ESSOAr",
+   "group": "preprint",
+   "broad": true,
+   "date": "2026-12-17",
+   "abstract": "Branched broomrape ( Phelipanche ramosa ) is a root-parasitic weed that threatens processing tomato production while remaining largely undetectable during its subterranean development. We present an open, farmer-oriented, phenology-aware GeoAI framework that transforms satellite and weather observations into within-field branched broomrape risk maps for tomato fields. Through a web interface, users delineate a field polygon, after which the system retrieves Sentinel-2 time-series imagery and local meteorological observations, calculates growing degree days (GDD), and aligns the growing season at uniform 100-GDD intervals. Cloud-affected and missing observations are reconstructed while observation-quality information is retained. The framework employs dual class-conditional long short-term memory (LSTM) autoencoders to characterize healthy and broomrape-infested spectral trajectories, achieving 96.0% development accuracy and 83.3% independent validation accuracy. Thermal-time alignment enables interpretable risk assessment across crop developmental stages, with early class separation observed near 1,000 GDD and stable field-level decisions around 2,500 GDD. The framework was applied to approximately 4,600 processing tomato fields across California, representing approximately 237,000 acres, to demonstrate its potential for scalable risk screening and prioritized field scouting. An extension of this framework incorporates a phenology-aware spatiotemporal vision transformer, integrating Sentinel-2 spectral bands, vegetation indices, and PROSAIL-derived canopy traits, including chlorophyll content, leaf area index, and fraction of absorbed photosynthetically active radiation. This extension aims to jointly represent local spatial patterns and long-range temporal dependencies across the tomato growing season. The web application automates data acquisition, preprocessing, inference, and map delivery, enabling growers and crop advisers to assess branched broomrape risk without specialized remote-sensing software. The framework provides an operational pathway for integrating Earth observation, crop thermal time, physically interpretable canopy traits, and deep learning for scalable monitoring of branched broomrape in tomato production systems.",
+   "score": 5,
+   "tags": [
+    "ESA / Satellites"
+   ],
+   "id": "p28"
+  },
+  {
+   "key": "10.1029/2026jd046362",
+   "doi": "10.1029/2026jd046362",
+   "url": "https://doi.org/10.1029/2026jd046362",
+   "title": "Evaluating the Modulating Effect of Atmospheric Turbulence Anisotropy on Monin–Obukhov Similarity Theory on the Basis of Flux–Variance Scaling Relationships",
+   "title_text": "Evaluating the Modulating Effect of Atmospheric Turbulence Anisotropy on Monin–Obukhov Similarity Theory on the Basis of Flux–Variance Scaling Relationships",
+   "authors": [
+    "Yan Zhang",
+    "Xueling Cheng",
+    "Keyu Zhang",
+    "Kang Zhang",
+    "Lei Li",
+    "Linlin Wang",
+    "Kai Wang",
+    "Yele Sun",
+    "Xiaole Pan",
+    "Lanzhong Liu",
+    "Zifa Wang"
+   ],
+   "source": "JGR: Atmospheres",
+   "short": "JGR Atmos.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-17",
+   "abstract": "Monin‒Obukhov similarity theory (MOST) serves as a cornerstone for turbulent parameterization in the atmospheric surface layer. However, its applicability over complex terrain is often limited. On the basis of observational data from an eddy covariance tower at the Atmospheric Boundary Layer Eco‐Environment Shanghuang Observatory, the influences of the Reynolds stress tensor properties ( yB : the degree of turbulent anisotropy; β : the geometric inclination angle of the Reynolds stress tensor) on the flux‒variance relationships for the wind velocity component, temperature, water vapor and carbon dioxide are systematically investigated. The results indicate that turbulence anisotropy in the study area predominantly exists in a mixed state, though it varies depending on wind direction. Both yB and β exhibit diurnal patterns governed by atmospheric stability. Furthermore, the influence of atmospheric stability on yB and β differs between stable and unstable stratification. With respect to the flux–variance scaling relationships, the scaling relationships for the wind velocity components clearly depend on yB and β . The data corresponding to near‐isotropic turbulence align more closely with the traditional MOST relations, whereas strongly anisotropic data exhibit significant deviations. Within the same yB group, the functional curve describing the flux‒variance relationship is observed to exhibit a monotonic upward shift as β increases. This demonstrates that a generalized scaling framework incorporating the Reynolds stress tensor properties can effectively enhance the applicability of the MOST for wind velocity. However, due to the complexity of scalar turbulence, the flux‒variance relationships for scalars do not exhibit dependencies on yB and β .",
+   "score": 3,
+   "tags": [],
+   "id": "p29"
+  },
+  {
+   "key": "arxiv:2612.29312",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2612.29312",
+   "title": "Coherence of AMOC resilience across a model hierarchy",
+   "title_text": "Coherence of AMOC resilience across a model hierarchy",
+   "authors": [
+    "Andreas Morr",
+    "Reyk Börner",
+    "Sjoerd Terpstra",
+    "Christian Kuehn"
+   ],
+   "source": "arXiv",
+   "short": "arXiv physics.ao-ph",
+   "group": "preprint",
+   "broad": false,
+   "date": "2026-12-17",
+   "abstract": "The Atlantic Meridional Overturning Circulation (AMOC) is a critical component of the global climate system, and its potential collapse one of the most consequential climate tipping events. Quantifying AMOC resilience, that is, its capacity to maintain the active circulation state under external perturbations, is therefore of high scientific and societal importance. Resilience is a multifaceted concept, encompassing many notions of system response. Whether these distinct notions yield consistent signals across models of different complexity has not been systematically examined. Here, we address this question by analysing four models representing the AMOC that span a hierarchy in physical complexity: (i) a 3-box salinity model, (ii) a two-dimensional latitude-depth Boussinesq model, and the Earth system models of intermediate complexity (iii) CLIMBER-X and (iv) PlaSim-LSG. Across the hierarchy, we compute model-specific implementations of four complementary resilience concepts: local resilience, convergence time, basin volume, and minimal critical shock. Under forcing changes that mimic a CO$_2$ increase, no resilience measure changes in the same direction across all four models, and different measures often disagree within the same model. Local resilience declines, consistent with critical slowing down, only in two of the four models. These observations point to potential deficiencies in model compatibility and challenges in applying resilience concepts in real-world systems. Our findings have direct implications for the detectability and anticipation of a possible AMOC collapse from observational or model-based early-warning signals.",
+   "score": 3,
+   "tags": [],
+   "id": "p30"
+  },
+  {
+   "key": "10.1038/s41612-026-01680-6",
+   "doi": "10.1038/s41612-026-01680-6",
+   "url": "https://doi.org/10.1038/s41612-026-01680-6",
+   "title": "BVOC-aerosol-climate feedback in past, present and future",
+   "title_text": "BVOC-aerosol-climate feedback in past, present and future",
+   "authors": [
+    "Simo Hakala",
+    "Sara Blichner",
+    "Radovan Krejci",
+    "Ilona Riipinen",
+    "Annica M. L. Ekman"
+   ],
+   "source": "npj Climate and Atmospheric Science",
+   "short": "npj Clim. Atmos. Sci.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-17",
+   "abstract": "Emissions of biogenic volatile organic compounds (BVOCs) are expected to increase in a warming climate, creating a cooling BVOC-aerosol-climate feedback through enhanced aerosol production. However, the magnitude of this feedback remains highly uncertain, and its sensitivity to changing climate states warrants further investigation. Here, we combine simulations from the Coupled Model Intercomparison Project (CMIP6) and BVOC perturbation simulations using the Norwegian Earth System Model (NorESM2) to study the historical and future evolution of the BVOC-aerosol-climate feedback and its drivers. Furthermore, we define and explore the BVOC effective radiative forcing sensitivity to CO2 ( $${S}_{{{\\rm{C}}}{{{\\rm{O}}}}_{2}\\to {{\\rm{BVOC}}}}^{{{\\rm{ERF}}}}$$ S C O 2 → BVOC ERF ), which considers vegetation adjustments to CO2 (fertilization and inhibition), in addition to temperature, in shaping the BVOC emissions. We find that the present-day $${S}_{{{\\rm{C}}}{{{\\rm{O}}}}_{2}\\to {{\\rm{BVOC}}}}^{{{\\rm{ERF}}}}$$ S C O 2 → BVOC ERF exerts a substantial cooling impact (−0.34 W m−2 K−1 ), which has weakened significantly since pre-industrial conditions primarily due to: (1) stronger CO2 inhibition of BVOC emissions, (2) forest loss from anthropogenic land use change, and (3) reduced cooling impact of BVOC-derived aerosol with increased anthropogenic aerosol. $${S}_{{{\\rm{C}}}{{{\\rm{O}}}}_{2}\\to {{\\rm{BVOC}}}}^{{{\\rm{ERF}}}}$$ S C O 2 → BVOC ERF weakens further in SSP3-7.0 but strengthens in SSP1-2.6 due to diverging trends in land use and anthropogenic aerosols. The present-day BVOC-aerosol-climate feedback is significantly weaker than $${S}_{{{\\rm{C}}}{{{\\rm{O}}}}_{2}\\to {{\\rm{BVOC}}}}^{{{\\rm{ERF}}}}$$ S C O 2 → BVOC ERF (−0.10 W m−2 K−1 ), as it excludes CO2 fertilization effects. Nevertheless, it is predicted to strengthen in a greening world, reaching −0.14 and −0.16 W m−2 K−1 in SSP3-7.0 and SSP1-2.6 in 2050, respectively. Our results highlight the benefits of afforestation in climate mitigation and the role of BVOCs in compensating for the demasking effect of anthropogenic aerosol decline.",
+   "score": 2,
+   "tags": [],
+   "id": "p31"
+  },
+  {
+   "key": "10.1038/s41612-026-01603-5",
+   "doi": "10.1038/s41612-026-01603-5",
+   "url": "https://doi.org/10.1038/s41612-026-01603-5",
+   "title": "Methane transport from the world’s densest fossil source region systematically biases satellite-based emission estimates",
+   "title_text": "Methane transport from the world’s densest fossil source region systematically biases satellite-based emission estimates",
+   "authors": [
+    "Bo Zheng",
+    "Jason Blake Cohen",
+    "Wei Hu",
+    "Lingxiao Lu",
+    "Yanqiu Liu",
+    "Pravash Tiwari",
+    "Shuo Wang",
+    "Kushal Tibrewal",
+    "Robert A. Field",
+    "Hui Su",
+    "Kai Qin"
+   ],
+   "source": "npj Climate and Atmospheric Science",
+   "short": "npj Clim. Atmos. Sci.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-18",
+   "abstract": "Accurately estimating and attributing methane (CH4 ) emissions is critical for climate change analysis and mitigation policy, but complex meteorology and terrain and incomplete knowledge of source geospatial distribution challenge current satellite-based and transport model-based methods. One of the most important coal mining regions in the world considering the amount and density of production is found in the high-elevation and mountainous regions of Shanxi China. We use Empirical Orthogonal Function (EOF) analysis of daily satellite observations to identify dominant spatiotemporal patterns in XCH4 variability and then combine these patterns with meteorological analysis and WRF-STILT simulations to diagnose long-range transport of CH4 from this region. During 2019–2023, we identify 76 days that reveal a slow build-up and rapid release of methane from mining areas into elevated atmospheric layers, followed by significant transport of these emissions over downwind agricultural areas. In a simple XCH4 enhancement-based calculation, neglecting transport produced apparent emission underestimation of 37% for the coal mining region and overestimation of 59% for agricultural areas in Henan. Our light-weight physically constrained emissions framework objectively identifies and differentiates typical local coal mine dominated conditions on 1144 days. Contrasting days with and without downwind transport from Shanxi enables more reliable emission estimates using existing satellite data. This finding highlights the need to account for cross-administrative methane transport in monitoring, reporting, and verification (MRV) frameworks, which can otherwise lead to source misattribution and undermine local mitigation efforts under the Global Methane Pledge.",
+   "score": 2,
+   "tags": [],
+   "id": "p32"
+  },
+  {
+   "key": "10.1038/s41612-026-01683-3",
+   "doi": "10.1038/s41612-026-01683-3",
+   "url": "https://doi.org/10.1038/s41612-026-01683-3",
+   "title": "Molecular-feature-refined machine-learning classification of organosulfates and nitrooxy-organosulfates: revealing chemical fingerprints and sources in industrial atmospheres",
+   "title_text": "Molecular-feature-refined machine-learning classification of organosulfates and nitrooxy-organosulfates: revealing chemical fingerprints and sources in industrial atmospheres",
+   "authors": [
+    "Weiqiang Deng",
+    "Han Meng",
+    "Chao Wang",
+    "Lu Wang",
+    "Weitao Wang",
+    "Yan Shen",
+    "Weiwei Xu",
+    "Ruochen Yang",
+    "Xinshui Lei",
+    "Jukun Xiong",
+    "Meicheng Wen",
+    "Xue Yong"
+   ],
+   "source": "npj Climate and Atmospheric Science",
+   "short": "npj Clim. Atmos. Sci.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-18",
+   "abstract": "Organosulfates (OSs) and nitrooxy-organosulfates (NOSs) are important constituents of organic aerosol, yet their molecular characteristics and sources in industrial regions remain poorly resolved. Moreover, conventional formula-based classification struggles to categorize boundary formulas, complicating source attribution. Non-target screening of 36 summer and autumn PM2.5 samples from a petrochemical-steel-port region in Hebei Province, North China, yielded 341 OS/NOS molecular formulas (220 OSs and 121 NOSs). To improve classification reliability, we developed a molecular-feature-refined machine learning framework that incorporates features reflecting molecular bonding and structure, and further adjusts Random Forest’s class probabilities for boundary formulas using nitrate-corrected descriptors, including double-bond equivalents (DBE-N) and aromaticity equivalent (Xc,NOSs ). The framework quantified classification confidence and revised 34.9% of the initial assignments. Spatiotemporal analysis and source apportionment revealed pronounced regional heterogeneity. The petrochemical-steel-port industrial area was dominated by industrial-related emissions (27.2%), biomass and coal combustion (21.7%), and transport emissions (18.7%), and was selectively enriched in low-unsaturation aliphatic OSs (e.g., C8 H16 O6 S, C15 H30 O5 S) and highly oxygenated NOSs (e.g., C6 H12 N2 O10 S, C6 H11 NO9 S), with C9 H18 O4 S identified as a characteristic marker of petrochemical activities. Conversely, residential area showed strong summer enhancement driven by highly oxygenated photochemical isoprene- and monoterpene-derived products from biogenic emissions (30.5%). This study provides direct molecular evidence that industrial activity reshapes particulate OS/NOS composition, offering a transferable classification and source-tracking framework.",
+   "score": 2,
+   "tags": [],
+   "id": "p33"
+  },
+  {
+   "key": "10.1029/2026jd046742",
+   "doi": "10.1029/2026jd046742",
+   "url": "https://doi.org/10.1029/2026jd046742",
+   "title": "Enhancing Convection Forecast During MJO Initiation Using High‐Resolution All‐Sky Infrared Radiance Assimilation",
+   "title_text": "Enhancing Convection Forecast During MJO Initiation Using High‐Resolution All‐Sky Infrared Radiance Assimilation",
+   "authors": [
+    "Chin‐Hsuan Peng",
+    "Xingchao Chen",
+    "Man‐Yau Chan",
+    "L. Ruby Leung",
+    "Zhe Feng"
+   ],
+   "source": "JGR: Atmospheres",
+   "short": "JGR Atmos.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-17",
+   "abstract": "The Madden‐Julian Oscillation (MJO) is the dominant mode of tropical intraseasonal variability. As moisture plays a central role in MJO development, large uncertainties in tropical moisture fields are thought to limit the skill of numerical models in simulating MJO‐related convective activity. Motivated by this, we examine whether assimilating high‐resolution all‐sky infrared (IR) radiances from a geostationary satellite imager, which are largely not assimilated in global forecast and reanalysis systems, can improve convection forecasts during MJO initiation. We analyze the November 2020 MJO initiation using a regional ensemble‐based data assimilation (DA) system. Two experiments are conducted: YesIR, which assimilates conventional observations from the Global Telecommunications System (GTS) together with Meteosat‐8 upper‐tropospheric water‐vapor‐channel IR radiances, and NoIR, which assimilates only GTS data. YesIR yields substantially improved analyses relative to NoIR. Deterministic forecasts initialized from these analyses show that assimilating all‐sky IR radiances enhances the forecasted timing, location, and organization of convection during MJO initiation, as well as associated precipitation and thermodynamic structures. Sensitivity experiments reveal that these improvements arise primarily from enhanced initial moisture fields. DA adjustments to lower‐free‐tropospheric moisture (∼1–5 km), which can strongly modulate dry‐air entrainment in developing convection, dominate the impact. In contrast, moisture adjustments confined to the boundary layer (<1 km) or upper troposphere (>5 km) produce comparatively modest effects. These results highlight the value of all‐sky geostationary IR radiances in improving the representation and prediction of MJO convection, with implications for improving subseasonal forecast skills.",
+   "score": 2,
+   "tags": [],
+   "id": "p34"
+  },
+  {
+   "key": "arxiv:2612.28638",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2612.28638",
+   "title": "Improved resilience estimates show diverging trends in tropical forest properties",
+   "title_text": "Improved resilience estimates show diverging trends in tropical forest properties",
+   "authors": [
+    "Hoong Chen Teo",
+    "Lana L. Blaschke",
+    "Zhen Qian",
+    "Sebastian Bathiany",
+    "Niklas Boers"
+   ],
+   "source": "arXiv",
+   "short": "arXiv physics.geo-ph",
+   "group": "preprint",
+   "broad": false,
+   "date": "2026-12-17",
+   "abstract": "Tropical forests are major carbon sinks and biodiversity hotspots. Emerging evidence indicates that climate and environmental change reduces their resilience, measured as the post-disturbance recovery rate. Resilience changes are commonly inferred from critical slowing down (CSD) indicators computed from natural vegetation fluctuations, but these indicators correlate only moderately with observed recovery rates and can be biased in multi-instrument satellite products. Here we show that directly predicting resilience from environmental variables with machine learning provides more reliable estimates of tropical forest resilience. Random forest models using climate and environmental variables predict vegetation state (Pearson's r = 0.65-0.87) and empirical recovery rates (r = 0.29-0.61) of three optical and three microwave-derived vegetation products, outperforming the best CSD indicator for every product (r = 0.02-0.33). Over 1989-2023, predicted resilience trends under warming and atmospheric drying diverge between vegetation variables, with increasing resilience across 60-83% of grid cells in canopy greenness and photosynthesis products, but decreasing resilience across 60-85% in vegetation water content and aboveground biomass products. This divergence holds across most Amazon and African forests, with the models linking the decreases more to temperature than precipitation trends. Resilience assessments therefore need to consider different responses of tropical forest properties to environmental change.",
+   "score": 2,
+   "tags": [],
+   "id": "p35"
+  },
+  {
+   "key": "10.1029/2026jc024664",
+   "doi": "10.1029/2026jc024664",
+   "url": "https://doi.org/10.1029/2026jc024664",
+   "title": "Assessing Tidal Conversion Over Abyssal Hills",
+   "title_text": "Assessing Tidal Conversion Over Abyssal Hills",
+   "authors": [
+    "Y. Yu",
+    "S. T. Gille",
+    "D. T. Sandwell",
+    "S. G. Llewellyn Smith",
+    "Y. Li"
+   ],
+   "source": "JGR: Oceans",
+   "short": "JGR Oceans",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-18",
+   "abstract": "Tidal flows interacting with rugged seafloor features convert barotropic tidal energy into baroclinic internal tides, yet the small‐scale fabric of the seafloor remains poorly resolved in global bathymetry. Abyssal hills are thin, elongated hills parallel to the axis of the spreading ridge, and they are underrepresented in ocean models. Using a 450‐m‐resolution synthetic bathymetry model incorporating realistic abyssal hill statistics and a linear wave theory framework, we assess barotropic‐to‐baroclinic tidal energy conversion over global abyssal hills. Sensitivity analyses show that conversion rates scale linearly with hill length and quadratically with height, while hill width controls the dominant conversion mode. A 20° misalignment between abyssal hill orientation and tidal flow can nearly double the local conversion rate. Periodically repeating abyssal hill patterns preferentially amplify energy conversion at resonant internal wave modes that match their dominant topographic wavelengths. Globally, dominant conversion modes vary geographically: modes 5 and higher prevail at fast‐spreading ridges with low‐relief abyssal hills, while mode 3 dominates at slow‐spreading ridges. These sensitivity results provide accuracy requirements for next‐generation bathymetric models, specifying which abyssal hill properties need to be reproduced to make reliable deep‐ocean tidal energy conversion estimates.",
+   "score": 1,
+   "tags": [],
+   "id": "p36"
+  },
+  {
+   "key": "10.1029/2026jd047906",
+   "doi": "10.1029/2026jd047906",
+   "url": "https://doi.org/10.1029/2026jd047906",
+   "title": "Australian New Year Super Outbreak (ANYSO) Smoke With Induced Rotation and Lofting (SWIRL) Simulations Using a Global Numerical Weather Model",
+   "title_text": "Australian New Year Super Outbreak (ANYSO) Smoke With Induced Rotation and Lofting (SWIRL) Simulations Using a Global Numerical Weather Model",
+   "authors": [
+    "D. R. Allen",
+    "M. D. Fromm",
+    "G. P. Kablick",
+    "G. E. Nedoluha",
+    "D. A. Peterson"
+   ],
+   "source": "JGR: Atmospheres",
+   "short": "JGR Atmos.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-17",
+   "abstract": "Pyrocumulonimbus events inject large amounts of solar‐absorbing smoke into the upper troposphere and lower stratosphere. Concentrated smoke plumes can absorb enough radiation to rise diabatically and to generate anticyclonic circulation anomalies. In this study, we demonstrate that the Navy Global Environmental Model (NAVGEM) atmospheric global circulation model can generate and maintain smoke with induced rotation and lofting (SWIRL) events by introducing an aerosol tracer coupled with a shortwave radiation scheme. Through simulations of two SWIRLs from the 2019–2020 Australian New Year Super Outbreak (ANYSO), we show that the modeled SWIRLs can persist for more than 50 days. These simulations exhibit properties similar to observed SWIRLs, although errors in steering winds decrease location accuracy. Furthermore, we demonstrate that a SWIRL can spin‐up in NAVGEM from an initial aerosol perturbation without a colocated anticyclone.",
+   "score": 1,
+   "tags": [],
+   "id": "p37"
+  },
+  {
+   "key": "10.1175/jas-d-26-0139.1",
+   "doi": "10.1175/jas-d-26-0139.1",
+   "url": "https://doi.org/10.1175/jas-d-26-0139.1",
+   "title": "Reply to “Comments on ‘A Surface Flux–Driven, Time-Dependent Theory of Tropical Cyclone Intensification’”",
+   "title_text": "Reply to “Comments on ‘A Surface Flux–Driven, Time-Dependent Theory of Tropical Cyclone Intensification’”",
+   "authors": [
+    "Yuqing Wang",
+    "Zhe-Min Tan"
+   ],
+   "source": "Journal of the Atmospheric Sciences",
+   "short": "JAS",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-17",
+   "abstract": "Montgomery and Smith question the physical mechanism of Wang and Tan’s surface flux–driven theory of tropical cyclone intensification. We show that the coupled entropy budgets and rapid-adjustment closure diagnose radial inflow whose advective momentum tendency reproduces the reduced intensification equation under the adopted approximations. Surface enthalpy forcing therefore acts through angular momentum transport, without an additional tangential stress or material source of angular momentum. We clarify the dependence on prescribed vortex structure, the definition of the radial wind maximum, and the distinction between entropy matching and integrated eyewall mass transport. The same angular momentum assumption links the intensification to contraction, while surface momentum flux influences circulation and entropy transport and directly removes tangential momentum. These results clarify the physical interpretation of the reduced model of intensification and demonstrate its local momentum consistency; quantitative validation of its circulation and structural closures is beyond the scope of the present reply.",
+   "score": 1,
+   "tags": [],
+   "id": "p38"
+  },
+  {
+   "key": "arxiv:2612.27771",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2612.27771",
+   "title": "Error Estimates for Line Integrals of Mimetically Interpolated Vector Fields on Two-Dimensional Quadrilateral Meshes",
+   "title_text": "Error Estimates for Line Integrals of Mimetically Interpolated Vector Fields on Two-Dimensional Quadrilateral Meshes",
+   "authors": [
+    "Alexander Pletzer",
+    "Timothy C. Andrews"
+   ],
+   "source": "arXiv",
+   "short": "arXiv math.NA",
+   "group": "preprint",
+   "broad": false,
+   "date": "2026-12-17",
+   "abstract": "Lowest-order mimetic interpolation reconstructs a vector field on a quadrilateral mesh from the line integrals stored along the cell edges (the Arakawa D grid). The reconstructed field is only first-order accurate pointwise, and its tangential component is constant along each edge, yet we show that its line integrals converge quadratically. We estimate the error of the line integral of the interpolated field along an arbitrary path that crosses many cells. The error is the sum of two end-point terms, which are $O(h^2)$ in the cell size $h$ and vanish for paths between vertices, and of one vorticity term for each visited cell, which is $O(h^3)$. A path crossing $O(1/h)$ cells therefore has an error of second order. For a closed path the interpolated circulation of an irrotational field vanishes exactly, and for a gradient field the error reduces to the difference of the bilinear interpolation errors at the end points. Numerical experiments on a smooth curvilinear mesh, a mesh with a crease, a polar mesh and the cubed sphere confirm second-order convergence for open and closed paths and reproduce the cell-by-cell decomposition of the error.",
+   "score": 1,
+   "tags": [],
+   "id": "p39"
+  },
+  {
+   "key": "10.1175/jas-d-26-0123.1",
+   "doi": "10.1175/jas-d-26-0123.1",
+   "url": "https://doi.org/10.1175/jas-d-26-0123.1",
+   "title": "Comments on “A Surface Flux–Driven, Time-Dependent Theory of Tropical Cyclone Intensification”",
+   "title_text": "Comments on “A Surface Flux–Driven, Time-Dependent Theory of Tropical Cyclone Intensification”",
+   "authors": [
+    "Michael T. Montgomery",
+    "Roger K. Smith"
+   ],
+   "source": "Journal of the Atmospheric Sciences",
+   "short": "JAS",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-17",
+   "abstract": "In this comment we seek clarification on the nature of the surface flux-driven theory of tropical cyclone intensification by Wang and Tan.",
+   "score": 0,
+   "tags": [],
+   "id": "p40"
+  },
+  {
+   "key": "arxiv:2612.27435",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2612.27435",
+   "title": "A normal-vector formulation of the invariant-imbedding T-matrix method",
+   "title_text": "A normal-vector formulation of the invariant-imbedding T-matrix method",
+   "authors": [
+    "Lei Bi",
+    "Shengbin Zhao"
+   ],
+   "source": "arXiv",
+   "short": "arXiv physics.ao-ph",
+   "group": "preprint",
+   "broad": false,
+   "date": "2026-12-16",
+   "abstract": "Strongly refracting, highly elongated or structurally complex particles large compared with the wavelength set the hardest cases for the invariant-imbedding T-matrix method. Its recursion is written for a radial effective field, which jumps across an inclined interface and cannot be resolved by a truncated spherical-harmonic expansion, whose convergence is then only algebraic; raising the truncation order to compensate eventually makes the recursion numerically unstable. We derive a normal-vector version of the recursion in the shell-adapted basis. The reformulated equation is equivalent to the radial one, but its unknown field is continuous across every smooth interface on which the normal vector is single-valued, so it is more accurate at a given truncation order and stays clear of the high-order instability. Complete T-matrix calculations for strongly refracting prolate spheroids with size parameters up to 400 reproduce the separation-of-variables and asymptotic references in the normalized phase-matrix elements Pij/P11 where the radial formulation departs from them, at a lower or comparable truncation order; for a snow aggregate at 35.5 GHz and an ice lollipop at 2.7 GHz the normal-vector results reach the discrete-dipole values.",
+   "score": 0,
+   "tags": [],
+   "id": "p41"
+  }
+ ],
+ "brief": [],
+ "errors": [],
+ "checked": [
+  "Nature",
+  "Science",
+  "Nature Climate Change",
+  "Nature Geoscience",
+  "Nature Communications",
+  "Science Advances",
+  "PNAS",
+  "Communications Earth & Environment",
+  "Nature Reviews Earth & Environment",
+  "AGU Advances",
+  "Geophysical Research Letters",
+  "Environmental Research Letters",
+  "Earth's Future",
+  "Journal of Climate",
+  "Climate Dynamics",
+  "npj Climate and Atmospheric Science",
+  "Journal of Advances in Modeling Earth Systems",
+  "Earth System Dynamics",
+  "Climate of the Past",
+  "International Journal of Climatology",
+  "Reviews of Geophysics",
+  "Geoscientific Model Development",
+  "Journal of Physical Oceanography",
+  "JGR: Oceans",
+  "Ocean Science",
+  "Progress in Oceanography",
+  "Ocean Modelling",
+  "Deep-Sea Research Part I",
+  "Ocean Dynamics",
+  "Annual Review of Marine Science",
+  "JGR: Atmospheres",
+  "Quarterly Journal of the Royal Meteorological Society",
+  "Journal of the Atmospheric Sciences",
+  "Weather and Climate Dynamics",
+  "Bulletin of the American Meteorological Society",
+  "Atmospheric Science Letters",
+  "arXiv",
+  "ESSOAr",
+  "EGUsphere"
+ ],
+ "from": "2026-12-11"
+}
