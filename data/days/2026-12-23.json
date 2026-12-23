@@ -1,0 +1,579 @@
+{
+ "date": "2026-12-23",
+ "papers": [
+  {
+   "key": "10.1002/joc.70725",
+   "doi": "10.1002/joc.70725",
+   "url": "https://doi.org/10.1002/joc.70725",
+   "title": "Multiscale Climate Variability Associated With the Catastrophic Precipitation Event Over Southern Thailand in Late November 2025",
+   "title_text": "Multiscale Climate Variability Associated With the Catastrophic Precipitation Event Over Southern Thailand in Late November 2025",
+   "authors": [
+    "Zizhen Dong",
+    "Atsamon Limsakul",
+    "Ruowen Yang",
+    "Khwanruthai Renuhom",
+    "Aduldech Patpai"
+   ],
+   "source": "International Journal of Climatology",
+   "short": "Int. J. Climatol.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-23",
+   "abstract": "From 19 to 25 November 2025, southern Thailand experienced a catastrophic precipitation event, with 630 mm recorded in Hat Yai within 72 hours. The disaster resulted in over 100 fatalities and estimated economic losses of 580–730 million USD. The 7‐day mean precipitation anomaly far exceeded the historical range, with a median return period of 279 years for the area‐averaged CHIRPS series (5th–95th percentile range, 261–294 years) and station‐specific median return periods ranging from 33 to 741 years. Observational analysis indicated that this event occurred under a combination of potentially favourable conditions across multiple timescales. A moderate La Niña and a strong negative Indian Ocean Dipole coincided with circulation anomalies consistent with an enhanced tropical Walker circulation, while enhanced north‐easterly flow associated with the East Asian winter monsoon favoured low‐level convergence over southern Thailand. Persistent Madden–Julian Oscillation related convection over the Maritime Continent provided a favourable intraseasonal background. A westward‐propagating equatorial Rossby‐like disturbance was associated with additional convective enhancement. Tropical cyclone Senyar developed near the region at the final stage of the event, but its individual contribution remains unresolved. These results characterize the multiscale climate environment associated with the catastrophic precipitation event over southern Thailand, but quantitative attribution to individual drivers should be performed in the near‐term study.",
+   "score": 11,
+   "tags": [
+    "ENSO",
+    "Monsoons"
+   ],
+   "id": "p1"
+  },
+  {
+   "key": "10.1088/1748-9326/aed23f",
+   "doi": "10.1088/1748-9326/aed23f",
+   "url": "https://doi.org/10.1088/1748-9326/aed23f",
+   "title": "Interdecadal Pacific Oscillation conditions the Arctic sea ice-ENSO linkage",
+   "title_text": "Interdecadal Pacific Oscillation conditions the Arctic sea ice-ENSO linkage",
+   "authors": [
+    "Zhehan Hu",
+    "Shangfeng Chen",
+    "Bin Yu",
+    "Wen Chen",
+    "Xiaoming Ju",
+    "Zhibiao Wang",
+    "Xi Cao"
+   ],
+   "source": "Environmental Research Letters",
+   "short": "ERL",
+   "group": "journal",
+   "broad": true,
+   "date": "2026-12-22",
+   "abstract": "Winter Greenland–Barents Sea ice concentration (SIC) has been linked to El Niño–Southern Oscillation (ENSO) development in the following winter, but the relationship is strongly nonstationary. Using observations and a state-conditioned bootstrap analysis, we find that the Interdecadal Pacific Oscillation (IPO) is the most prominent basin-scale state associated with variations in the SIC–ENSO linkage. The correlation reaches 0.76 during positive IPO winters but only 0.16 during negative IPO winters. Positive IPO conditions are accompanied by a southward-displaced North Pacific upper-level jet and SIC-related circulation anomalies that extend farther into the subtropical Pacific, strengthening western-central Pacific westerly anomalies favorable for ENSO development. Together, these results suggest that the IPO-related jet configuration acts as a dynamical gate regulating the Arctic–tropical Pacific linkage. This mechanism offers a physical explanation for the pronounced nonstationarity of the SIC–ENSO relationship and identifies the prevailing Pacific state as a key constraint on the predictive value of Arctic sea ice for ENSO. By clarifying the conditions under which Arctic sea ice may provide useful precursor information for ENSO development, our findings establish a state-dependent framework for evaluating ENSO predictability and anticipating associated hydroclimate risks in a changing climate.",
+   "score": 10,
+   "tags": [
+    "ENSO"
+   ],
+   "id": "p2"
+  },
+  {
+   "key": "10.5194/egusphere-2026-7475",
+   "doi": "10.5194/egusphere-2026-7475",
+   "url": "https://doi.org/10.5194/egusphere-2026-7475",
+   "title": "Measurement report: Observing water cycle processes and airmass transformation of winter-time cold air outbreaks over the Nordic Seas: The ISLAS2022 field experiment",
+   "title_text": "Measurement report: Observing water cycle processes and airmass transformation of winter-time cold air outbreaks over the Nordic Seas: The ISLAS2022 field experiment",
+   "authors": [
+    "Harald Sodemann",
+    "Iris Thurnherr",
+    "Alena Dekhtyareva",
+    "Andrew Seidl",
+    "David Chandler",
+    "Marvin Kähnert",
+    "Marina Dütsch",
+    "Lukas Papritz",
+    "Mari Berntsen Steinslid",
+    "Sander Løklingholm",
+    "Lars Robert Hole",
+    "Aina Johannessen",
+    "Tim Carlsen",
+    "Robert O. David",
+    "Franziska Hellmuth",
+    "Astrid B. Gjelsvik",
+    "Stian Leer-Salvesen Dammann",
+    "Alfons Schwarzenboeck",
+    "Patrick Chazette",
+    "Julien Totems",
+    "Julien Delanoë",
+    "Paul Voss",
+    "Dmitry Divine",
+    "Mats A. Granskog",
+    "Rigel Kivi",
+    "Christoff Andermann",
+    "Uwe Raffalski",
+    "Franziska Aemisegger"
+   ],
+   "source": "EGUsphere",
+   "short": "EGUsphere",
+   "group": "preprint",
+   "broad": true,
+   "date": "2026-12-23",
+   "abstract": "The ISLAS2022 field campaign had the overall objective to probe water turnover within of marine cold-air outbreaks in the European Arctic. To that end, a research aircraft, a research vessel, and controlled meteorological balloons were deployed, and measurements at a network of ground-based observations were conducted in the European Arctic during March and April 2022. Research flights probed the lower troposphere in terms of dynamics, thermodynamic state and vapour isotope composition over the Barents Sea and Northern Scandinavia between Ny-Ålesund on Svalbard, Andenes on the Vesterålen archipelago of mainland Norway, and Sodankylä in Finland during cold air outbreaks conditions. Instrumentation on the research vessel continuously acquired near-surface water vapour isotope composition above the Greenland, Norwegian, and Barents Seas. Ground-based water vapour isotope measurements were conducted along a transect of three sites, from the coast at Andenes, Norway, to Abisko and Kiruna, Northern Sweden. Daily precipitation samples were collected across a station network spanning Northern Scandinavia and the European Arctic. Surface snow was collected along a transect from the Norwegian coast to Kiruna, Sweden and across northern Scandinavia. By synthesizing the multi-platform, multi-phase water isotope measurements, we provide an observational benchmark to investigate key physical processes governing phase changes of water within high-latitude weather systems, and evaluate their representation in isotope-enable weather and climate models. Specifically, the ISLAS2022 measurements will reveal new insights into mixed-phase cloud processes, orographic precipitation formation as well as enable the assessment of water budgets and water vapour lifetimes within these high-impact Arctic weather systems.",
+   "score": 8,
+   "tags": [
+    "illegal discharge"
+   ],
+   "id": "p3"
+  },
+  {
+   "key": "10.1073/pnas.2617570123",
+   "doi": "10.1073/pnas.2617570123",
+   "url": "https://doi.org/10.1073/pnas.2617570123",
+   "title": "Submesoscale eddy trapping supports planktonic activity beyond the coastal upwelling zone",
+   "title_text": "Submesoscale eddy trapping supports planktonic activity beyond the coastal upwelling zone",
+   "authors": [
+    "Élise Beaudin",
+    "Dante A. Capone",
+    "Sarah E. Lang",
+    "Melissa M. Omand",
+    "Emanuele Di Lorenzo",
+    "Moira Décima",
+    "Mara A. Freilich"
+   ],
+   "source": "PNAS",
+   "short": "PNAS",
+   "group": "journal",
+   "broad": true,
+   "date": "2026-12-22",
+   "abstract": "Eastern boundary current systems are among the most productive marine ecosystems, sustained by coastal upwelling that brings cold, nutrient-rich waters to the surface. This process fuels high primary productivity nearshore, yet the offshore region remains nutrient-depleted. While mesoscale eddies ( ∼ 100 km) are well known for their role in offshore nutrient transport, quantifying the role of submesoscale eddies ( ∼ 10 km) has been more challenging due to their size and ephemeral persistence. Recent high-resolution satellite imagery reveals that these eddies can also contain elevated chlorophyll at their cores. Here, using multiplatform observations from in situ and airborne measurements, we show that submesoscale eddies support primary production offshore. We extensively surveyed a submesoscale eddy about 300 km off the US west coast that transported and sustained elevated chlorophyll concentrations over several weeks, demonstrating strong biophysical coupling. Moreover, we find that the export flux of organic material from submesoscale eddies is comparable to that of mesoscale eddies, indicating that submesoscale eddies are integral to eddy-driven lateral advection across gyre margins and into the depleted subtropical gyres. This study provides observational evidence that submesoscale eddies act as localized ecological niches that shape and sustain productivity beyond the coastal upwelling zone, and should therefore be considered in assessments of the ocean’s carbon transport and cycling.",
+   "score": 7,
+   "tags": [
+    "illegal discharge"
+   ],
+   "id": "p4"
+  },
+  {
+   "key": "10.1038/s43247-026-04263-8",
+   "doi": "10.1038/s43247-026-04263-8",
+   "url": "https://doi.org/10.1038/s43247-026-04263-8",
+   "title": "Microbial metabolic responses to ocean alkalinity enhancement as a step toward a safe operating space",
+   "title_text": "Microbial metabolic responses to ocean alkalinity enhancement as a step toward a safe operating space",
+   "authors": [
+    "Laura Marín-Samper",
+    "Leila Richards Kittu",
+    "Giulia Faucher",
+    "Maarten Boersma",
+    "Javier Arístegui",
+    "Ulf Riebesell"
+   ],
+   "source": "Communications Earth & Environment",
+   "short": "Commun. Earth Environ.",
+   "group": "journal",
+   "broad": true,
+   "date": "2026-12-22",
+   "abstract": "Ocean alkalinity enhancement is a marine carbon dioxide removal that could mitigate local ocean acidification. Biological responses may depend on both the magnitude of alkalinity addition and the dilution timescale. Here we show the results from a mesocosm experiment under spring bloom conditions comparing two alkalinity gradients (up to Δ1250 µmol kg⁻¹) with immediate versus delayed (2-day) dilution. Community respiration, gross and net production rates, and chlorophyll a were monitored over 35 days. One day post-manipulation, production and respiration are acutely suppressed at carbon dioxide levels <70 and ≤ 23 µatm, respectively. Independent analyses spanning a bloom-timing breakpoint analysis and non-linear fits to the post-mixing biomass-normalised rates converge on a carbon dioxide threshold range of 28-47 µatm (pH ~9.0) below which longer-term community metabolism is significantly impaired. This threshold range lies below realistic ocean alkalinity enhancement projections, indicating microbial communities can tolerate expected conditions. However, operational guidance should minimise exposure duration, particularly under conditions approaching or exceeding this threshold range.",
+   "score": 7,
+   "tags": [
+    "illegal discharge"
+   ],
+   "id": "p5"
+  },
+  {
+   "key": "10.1002/joc.70707",
+   "doi": "10.1002/joc.70707",
+   "url": "https://doi.org/10.1002/joc.70707",
+   "title": "Changes in the Bias Constrained South Asian Precipitation in CMIP5 and CMIP6 Global Climate Models",
+   "title_text": "Changes in the Bias Constrained South Asian Precipitation in CMIP5 and CMIP6 Global Climate Models",
+   "authors": [
+    "Rizwan Karim",
+    "Debashis Nath",
+    "Guirong Tan",
+    "Irfan Ullah",
+    "Herijaona Hani‐Roge Hundilida Randriatsara"
+   ],
+   "source": "International Journal of Climatology",
+   "short": "Int. J. Climatol.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-23",
+   "abstract": "Accurate projections of South Asian precipitation are currently hindered by persistent model biases and complexity of monsoon dynamics. While historical simulations often struggle with higher inter‐model spreads, this study systematically evaluates the bias‐corrected CMIP5 and CMIP6 multi‐model ensembles under RCP and SSP scenarios to quantify generational improvements in hydro‐climatic forecasting. Our results reveal a significant advancement in CMIP6, which exhibits a reduced ensemble spread (±100 mm/year) and higher skill (Taylor Score > 0.85) compared to CMIP5. By implementing quantile mapping, systematic errors were curtailed from greater than ±200 mm/year to within ±30–50 mm/year, aligning peak monsoon seasonality to within 10% of the observations. Under SSP5‐8.5, CMIP6 projections indicate that annual precipitation will increase by 268.1 mm (25.9%) by late century, while interannual variability will nearly triple (SD: 147.8 vs. 48.4 mm). A strong east–west contrast was projected over the full projection period, with substantial wetting across eastern and southern South Asia (up to +0.4 mm/year in CMIP5 and +1.7 mm/year in CMIP6 under SSP5‐8.5) and modest drying in western areas (up to −0.4 mm/year in CMIP5 and −0.8 mm/year in CMIP6). The novelty of this work lies in the rigorous comparative quantification of bias‐correction efficacy across the model generations. These findings provide a more dependable foundation for climate risk assessment, highlighting an earlier emergence of forced trends critical for water resource management in this vulnerable region.",
+   "score": 7,
+   "tags": [
+    "Monsoons"
+   ],
+   "id": "p6"
+  },
+  {
+   "key": "10.1002/joc.70718",
+   "doi": "10.1002/joc.70718",
+   "url": "https://doi.org/10.1002/joc.70718",
+   "title": "Understanding Extreme Rainfall in Indonesia: A Systematic Review of Drivers, Historical Changes, and Future Projections",
+   "title_text": "Understanding Extreme Rainfall in Indonesia: A Systematic Review of Drivers, Historical Changes, and Future Projections",
+   "authors": [
+    "Imaduddin S. Faalih",
+    "Hayley J. Fowler",
+    "Abdullah Kahraman",
+    "Paul A. Davies",
+    "Shabrina S. Riswati",
+    "Adityawarman"
+   ],
+   "source": "International Journal of Climatology",
+   "short": "Int. J. Climatol.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-23",
+   "abstract": "Extreme rainfall events in Indonesia are formed within a complex island, coastal and mountainous setting, where local convection and larger climate drivers act together over different time scales. This review uses Scopus and ProQuest records for 2001–2025 to examine the atmospheric processes and climate drivers that cause extreme rainfall in Indonesia, reported historical changes and results from future projections. After title‐abstract screening and full‐text assessment, 191 peer‐reviewed studies were analysed: 141 climate‐driver studies, 39 historical‐change studies and 11 future‐projection studies. The climate‐driver studies indicate a nested rainfall process in Indonesia. Local circulation and topography set the timing of system development; equatorial waves, cold surges, cross‐equatorial northerly surges (CENS), Borneo vortices and tropical cyclone‐related systems contribute to convergence and moisture transport; and the Madden‐Julian Oscillation (MJO), boreal summer intraseasonal oscillation (BSISO), El Nino‐Southern Oscillation (ENSO) and Indian Ocean Dipole (IOD) condition the broader moisture and circulation background under which extreme rainfall occurs. Historical‐change studies have quantified changes in wet‐day frequency, upper‐tail rainfall, sub‐daily intensity, return periods and storm structure; the clearest Jakarta evidence indicates fewer rain days but stronger high‐end and shorter‐duration rainfall, while broader Indonesian signals remain spatially and metrically inconsistent. Several studies on future rainfall projections show that extreme rainfall may become stronger in some regions and seasons. However, the results are not always the same, as they depend on the rainfall indices used, the areas being studied, and the modelling methods. There is also still some uncertainty in the projections at the local scale, because models are rarely evaluated against observed sub‐daily event pathways. Further studies should strengthen long sub‐daily rainfall records and use them within regional and convection‐permitting model evaluation. This is vital, since many processes which organise Indonesian rainfall extremes operate below the daily timescale.",
+   "score": 7,
+   "tags": [
+    "ENSO"
+   ],
+   "id": "p7"
+  },
+  {
+   "key": "10.5194/egusphere-2026-7570",
+   "doi": "10.5194/egusphere-2026-7570",
+   "url": "https://doi.org/10.5194/egusphere-2026-7570",
+   "title": "Modeling Volcanic Ash Impacts of the 2010 Eyjafjallajökull Eruption",
+   "title_text": "Modeling Volcanic Ash Impacts of the 2010 Eyjafjallajökull Eruption",
+   "authors": [
+    "Lily Wu",
+    "Sarah Deutsch",
+    "Longlei Li",
+    "Adrian Hornby",
+    "Daphne Meidan",
+    "Esteban Gazel",
+    "Federico Galetto",
+    "Matthew Pritchard",
+    "Michael Garay",
+    "Olga Kalashnikova",
+    "Hope Elizabeth Elliott",
+    "Cassandra Gaston",
+    "Phoebe Scharle",
+    "Natalie M. Mahowald"
+   ],
+   "source": "EGUsphere",
+   "short": "EGUsphere",
+   "group": "preprint",
+   "broad": true,
+   "date": "2026-12-22",
+   "abstract": "While volcanic sulfate aerosol climate impacts are well recognized and represented in global climate models, including the Community Earth System Model (CESM), volcanic ash is often neglected despite its substantial emissions during eruptions and its potential impact on air quality, regional climate, and marine ecosystems through iron deposition. Here, we incorporate volcanic ash into the CESM version 2.1.0 and evaluate the model performance against both in situ and ground-based observations of the 2010 Eyjafjallajökull eruption in Iceland. We also conduct perturbation experiments to investigate the effects of key, poorly constrained eruptive source parameters on the volcanic ash modeling and its climate effect, varying vertical plume ash mass distribution, deposition velocity, and particle size distribution, the latter of which we bound with new ash size observations. The simulation results show the vertical distribution of the ash plume exerts a greater influence on model-observation comparisons, but particle size distribution and deposition velocity also affect simulated surface iron and PM2.5 concentrations, aerosol optical depth, net surface radiative forcing, and aerosol-cloud interactions. During the two-month eruptive phase, the simulated global mean radiative forcing from volcanic ash reached −9.7 × 10−2 W m−2 and a mean of −23 W m−2 near the volcano at the surface. Volcanic ash delivered up to 81 Gg of soluble iron to the ocean ecosystem and increased local iron deposition approximately 8.6 times compared to a simulation without ash. These findings highlight the importance of incorporating ash into CESM to quantify its impacts on the climate and biogeochemical cycles.",
+   "score": 7,
+   "tags": [
+    "illegal discharge"
+   ],
+   "id": "p8"
+  },
+  {
+   "key": "10.1002/joc.70732",
+   "doi": "10.1002/joc.70732",
+   "url": "https://doi.org/10.1002/joc.70732",
+   "title": "Dust and Thunderstorm Hazards at Persian Gulf Airports, 2005–2025: Airport Observations Compared With Satellite and Reanalysis Data",
+   "title_text": "Dust and Thunderstorm Hazards at Persian Gulf Airports, 2005–2025: Airport Observations Compared With Satellite and Reanalysis Data",
+   "authors": [
+    "İbrahim Akbayır"
+   ],
+   "source": "International Journal of Climatology",
+   "short": "Int. J. Climatol.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-23",
+   "abstract": "Airborne dust and thunderstorms are major weather hazards at the airports around the Persian Gulf. Hourly METAR reports from 16 airports on both shores of the Gulf between 2005 and 2025 were analysed and compared with ERA5, CAMS, MERRA‐2, MODIS and AERONET data. Dust was reported in a median of 319 h per year and peaked in June–July. Thunderstorms were reported in a median of 24 h per year and peaked in March and November. Year‐to‐year variations in dust hours agreed closely with MODIS aerosol optical depth (median detrended r = 0.81) and MERRA‐2 dust optical depth ( r = 0.84), and followed wet‐season rainfall and soil moisture in the source region (detrended r = −0.73 and −0.75). Reported dust hours declined significantly at 14 of 16 airports, by a median of 58% per decade, but this rate summarises a shift to a lower level around 2013 rather than a steady decrease: dust hours did not decline before 2013 and were a median of 60% lower in 2014–2025 than in 2005–2013. No independent dataset reproduced a decline of this size. Aerosol optical depth at the airports fell by only 2%–8% per decade, and ground‐based AERONET measurements near Abu Dhabi and inland in the United Arab Emirates changed by less than 10% between the two periods. An elasticity of about 4 between dust hours and optical depth explains 28%–43% of the decline, depending on the dataset. After controlling for MODIS optical depth, a decline of about 50% per decade remained at 13 airports. Thunderstorm hours increased by a median of 33% per decade, but significantly at only 4 of 16 airports. Their variability followed column water vapour ( r = 0.77–0.80) rather than sea surface temperature. Hours below study‐defined visual meteorological condition (VMC) thresholds with dust fell by three quarters, while those with thunderstorms doubled from a small base. METAR dust records capture real year‐to‐year variability, but they are not, on their own, a measure of long‐term change in dust loading. Most of their decline remains unexplained, and hazard trends derived from them should be confirmed independently before they inform risk assessment and adaptation planning.",
+   "score": 6,
+   "tags": [
+    "SST / ocean heat"
+   ],
+   "id": "p9"
+  },
+  {
+   "key": "10.1029/2026jd047821",
+   "doi": "10.1029/2026jd047821",
+   "url": "https://doi.org/10.1029/2026jd047821",
+   "title": "A Dynamic Index Linking Tropical and Arctic Forcing Pathways to Main Rainy Season Precipitation Over the Beijing–Tianjin–Hebei Region",
+   "title_text": "A Dynamic Index Linking Tropical and Arctic Forcing Pathways to Main Rainy Season Precipitation Over the Beijing–Tianjin–Hebei Region",
+   "authors": [
+    "Kailun Gao",
+    "Anmin Duan",
+    "Zizhen Dong",
+    "Deliang Chen",
+    "Lijuan Chen",
+    "Bin Tang",
+    "Chengcheng Wan"
+   ],
+   "source": "JGR: Atmospheres",
+   "short": "JGR Atmos.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-22",
+   "abstract": "Understanding precipitation variability during the main rainy season (16 July–15 August) is important for the Beijing–Tianjin–Hebei (BTH) region. However, the underlying large‐scale circulation mechanisms remain incompletely understood, and conventional climate indices have limited ability to capture the spatiotemporal characteristics of BTH precipitation. Here, we develop a Main Rainy Season Index (MRSI) using entropy‐weighted 300‐hPa zonal wind anomalies over four regions in East Asia and the western Pacific. The MRSI captures a statistically significant component of interannual BTH precipitation variability and outperforms the conventional Pacific–Japan (PJ) index in representing the dominant precipitation variability. Statistical and dynamical analyses indicate that the MRSI reflects two complementary atmospheric teleconnections: a Eurasian‐like pattern and a PJ pattern. Relative importance analysis attributes a larger share of the explained MRSI variance to the PJ index than to the Eurasian‐like index. During the positive MRSI phase, both patterns favor an anomalous anticyclone over Northeast Asia and the adjacent western North Pacific. This circulation enhances moisture transport toward BTH, where moisture convergence and anomalous ascent provide favorable conditions for above‐normal precipitation. Idealized linear baroclinic model experiments support the dynamical plausibility of a Eurasian‐like response to lower‐tropospheric heating over the Barents–Kara Seas and a PJ response to combined mid‐tropospheric cooling over the tropical Indian Ocean and mid‐tropospheric heating over the tropical western North Pacific. These results suggest that the MRSI provides a useful, integrative, and physically interpretable indicator linking large‐scale atmospheric circulations to BTH precipitation anomalies.",
+   "score": 6,
+   "tags": [],
+   "id": "p10"
+  },
+  {
+   "key": "arxiv:2612.36256",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2612.36256",
+   "title": "Radiative Forcing and Adjustments in the Observed Increase in Earth's Energy Imbalance",
+   "title_text": "Radiative Forcing and Adjustments in the Observed Increase in Earth's Energy Imbalance",
+   "authors": [
+    "Senne Van Loon",
+    "Maria Rugenstein",
+    "Norman G. Loeb"
+   ],
+   "source": "arXiv",
+   "short": "arXiv physics.ao-ph",
+   "group": "preprint",
+   "broad": false,
+   "date": "2026-12-22",
+   "abstract": "During 2001-2025, instantaneous radiative forcing increased mainly in the longwave, yet Earth's energy imbalance grew because the planet absorbed more sunlight. We use a neural network trained on climate model simulations to estimate the radiative response to observed surface temperature patterns. We subtract this response from satellite fluxes to estimate effective radiative forcing, then subtract instantaneous forcing to infer forcing adjustments. Shortwave adjustments account for $0.70\\,[0.27,1.12]\\,\\mathrm{W\\,m^{-2}}$ of the observed $0.88\\,[0.56,1.19]\\,\\mathrm{W\\,m^{-2}}$ per decade increase in absorbed sunlight (90% intervals). In the longwave, our central estimates indicate that adjustments nearly offset the increase in instantaneous forcing. Effective radiative forcing thus increased almost entirely in the shortwave. Over 2001-2019, radiative response trends in coupled and atmosphere-only models span our global estimate, but models generally underestimate the shortwave forcing trend, particularly in the Southern Hemisphere. Understanding what sets the magnitude of forcing adjustments would help assess how long Earth's growing energy imbalance will persist.",
+   "score": 5,
+   "tags": [
+    "Southern Hemisphere"
+   ],
+   "id": "p11"
+  },
+  {
+   "key": "arxiv:2612.35762",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2612.35762",
+   "title": "Spontaneous Convective Organization in a Moist Shallow Water Model: Linear Theory and Nonlinear Simulations",
+   "title_text": "Spontaneous Convective Organization in a Moist Shallow Water Model: Linear Theory and Nonlinear Simulations",
+   "authors": [
+    "Da Yang"
+   ],
+   "source": "arXiv",
+   "short": "arXiv physics.ao-ph",
+   "group": "preprint",
+   "broad": false,
+   "date": "2026-12-21",
+   "abstract": "Cloud-resolving simulations show that convection can aggregate spontaneously over uniform sea surface temperatures, with circulations hundreds to thousands of kilometers across. We construct a moist shallow-water model of the lower troposphere to study what causes aggregation and sets its scale. Convection acts as a mass sink, depends on layer thickness and relative humidity, and has a finite footprint of about 10 km. The model simulates aggregation from random noise, with circulations of about 1,000 km. A linear analysis about radiative-convective equilibrium finds one growing mode, driven by negative gross moist stability, with peak growth near 1,000 km. The convective footprint sets the short-wave cutoff, and gravity-wave adjustment sets the long-wave cutoff. Across order-of-magnitude parameter sweeps, the circulation scale follows the fastest-growing wavelength, which scales as the geometric mean of the footprint and the gravity-wave adjustment length. This offers a minimal framework for studying convective organization.",
+   "score": 4,
+   "tags": [
+    "SST / ocean heat"
+   ],
+   "id": "p12"
+  },
+  {
+   "key": "10.1029/2026jd048448",
+   "doi": "10.1029/2026jd048448",
+   "url": "https://doi.org/10.1029/2026jd048448",
+   "title": "Terrestrial Heatwave Over Continental China During 1960–2014: Characteristics and Their Linkage With Atmospheric Heatwaves",
+   "title_text": "Terrestrial Heatwave Over Continental China During 1960–2014: Characteristics and Their Linkage With Atmospheric Heatwaves",
+   "authors": [
+    "Yue Chen",
+    "Aihui Wang"
+   ],
+   "source": "JGR: Atmospheres",
+   "short": "JGR Atmos.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-22",
+   "abstract": "Terrestrial heatwaves (THW), characterized by persistent anomalous land‐surface warming, play a critical role in regulating regional thermal extremes. Yet their climatological characteristics and linkage with atmospheric heatwaves (AHW) remain poorly understood. Using observational data sets over continental China during 1960–2014, this study investigates the spatial patterns, long‐term evolution, and their compound events (CHW), defined as concurrent or successive events of AHW and THW. The most frequent and intense THW concentrate over Northeast China, Southwest China, and the middle‐lower Yangtze River basin. THW intensity exhibits pronounced spatial heterogeneity, with stronger events concentrated along the eastern periphery of the Tibetan Plateau. Distinct regional contrasts are identified in long‐term THW trends, with significant increases in frequency and duration across arid and semiarid northern China but decreasing in humid southern regions. Despite the post‐1998 global warming hiatus, THW has continued to intensify nationwide, with accelerated increases observed since the early 2000s. The CHW exhibit prolonged mean durations (>8 days) over the eastern Tibetan Plateau and the Yangtze River basin, but its spatial distribution differs substantially from that of isolated THW. Although neither the frequency nor duration of CHW exhibits a significant long‐term trend, the spatial coverage of CHW occurrence has increased markedly since the mid‐1980s. These results demonstrate that terrestrial thermal extremes exhibit distinct spatial and temporal behaviors from atmospheric heatwaves, highlighting the value of jointly considering atmospheric and land‐surface thermal conditions when assessing persistent heat extremes under climate warming.",
+   "score": 3,
+   "tags": [],
+   "id": "p13"
+  },
+  {
+   "key": "arxiv:2612.37530",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2612.37530",
+   "title": "CarboSAMY: An automated deep-learning workflow for characterizing carbonaceous particles in transmission electron microscopy images",
+   "title_text": "CarboSAMY: An automated deep-learning workflow for characterizing carbonaceous particles in transmission electron microscopy images",
+   "authors": [
+    "Ethan T. Xiong",
+    "Nishan Sapkota",
+    "James Tordiff",
+    "Timothy A. Sipkens",
+    "Steven N. Rogak"
+   ],
+   "source": "arXiv",
+   "short": "arXiv physics.ao-ph",
+   "group": "preprint",
+   "broad": false,
+   "date": "2026-12-22",
+   "abstract": "Transmission electron microscopy (TEM) images provide direct information on nanoparticle morphology, but quantitative analysis remains labor-intensive, with image segmentation being particularly challenging for heterogeneous particles and complex grid backgrounds. Carbonaceous particles, displaying complex morphologies, often with low contrast on carbon substrates, are especially challenging. Recent advances in machine learning have opened new opportunities for automated image processing. Here, we present CarboSAMY, two-stage deep-learning technique combining You Only Look Once (YOLO) with the Segment Anything Model for Microscopy ($μ$SAM) to address these challenges in TEM image analysis. YOLO identifies particle-containing regions of interest and classifies objects (e.g., tar balls and aggregates), after which CarboSAM, a $μ$SAM model fine-tuned for nanoparticle aggregates, generates binary segmentation masks. CarboSAMY is implemented at two levels, namely CarboSAMY-agg and CarboSAMY-pp. CarboSAMY-agg segments the images at the aggregate level with a mean intersection-over-union (IoU) score of ~93\\% on carbon film grids and ~89\\% on lacey carbon grids. CarboSAMY-pp segments individual primary particles with a mean bias of 11\\% in primary particle diameter relative to manual measurements, compared to 40\\% and 57\\% for the CHT and SAGE, respectively. The novel 2-stages workflow appears to be adaptable to other nanoparticle systems with complex morphologies, such as welding fumes and metal oxide nanoparticles, with modest additional training data.",
+   "score": 3,
+   "tags": [
+    "Southern Hemisphere"
+   ],
+   "id": "p14"
+  },
+  {
+   "key": "10.5194/cp-22-2291-2026",
+   "doi": "10.5194/cp-22-2291-2026",
+   "url": "https://doi.org/10.5194/cp-22-2291-2026",
+   "title": "Ensemble reconstruction of the Greenland Ice Sheet evolution through the last deglaciation",
+   "title_text": "Ensemble reconstruction of the Greenland Ice Sheet evolution through the last deglaciation",
+   "authors": [
+    "Lucía Gutiérrez-González",
+    "Ilaria Tabone",
+    "Alexander Robinson",
+    "Jorge Álvarez-Solas",
+    "Jan Swierczek-Jereczek",
+    "Britta Grusdt",
+    "Marisa Montoya"
+   ],
+   "source": "Climate of the Past",
+   "short": "Clim. Past",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-23",
+   "abstract": "The last deglaciation offers valuable insights into ice-climate interactions, as extensive paleoclimatic records document the retreat of ice sheets through a period of major climate changes. During this interval, the Greenland Ice Sheet (GrIS) retreated from its extensive Last Glacial Maximum (LGM) configuration to its present state, passing through the Holocene Thermal Maximum (HTM), when temperatures exceeded present-day values. Despite the large amount of paleoclimatic data available, ice-sheet models struggle to reproduce key aspects of the observational record, and the magnitude of the GrIS contribution to sea level throughout this period, in particular during the LGM and the HTM, remains highly uncertain. In this study, we evaluate an ensemble of 3000 simulations of the GrIS performed with the Yelmo ice-sheet model against different observational constraints. These include: (1) the LGM ice-sheet extent, (2) ice-core-derived surface elevations, (3) an ice-extent retreat chronology based on the recent PaleoGrIS dataset, and (4) the present-day ice-sheet configuration (ice thickness, ice cover, ice-surface velocity, and bedrock elevation). We characterize the impact of the parameters perturbed along the ensemble on the GrIS evolution using a polynomial regression analysis and an emulator based on the XGBoost algorithm combined with the SHAP (SHapley Additive exPlanations) framework. This analysis reveals that the climatic parameters (surface melting corrections and ocean thermal sensitivity) dominate the impact, while an excessively low basal friction strongly degrades the performance of the simulations. By identifying the simulation that best matches these observables, we provide a constrained reconstruction of the GrIS during the last deglaciation that substantially improves upon previous reconstructions. We obtain a GrIS contribution to global sea level with respect to present of −5.75 m of sea-level equivalent (SLE) at the LGM (with an uncertainty range of −3.93 to −6.31 m) and +0.45 m after the HTM warming (with an uncertainty range of 0.43 to 1.18 m). This is in the upper range of previously existing estimates, implying a comparatively large glacial-interglacial amplitude of GrIS volume changes over the last deglaciation.",
+   "score": 2,
+   "tags": [],
+   "id": "p15"
+  },
+  {
+   "key": "10.1002/joc.70727",
+   "doi": "10.1002/joc.70727",
+   "url": "https://doi.org/10.1002/joc.70727",
+   "title": "Summer Near‐Surface Drying Over Türkiye Since 1980: Automatic Weather Station Inhomogeneities, Homogenization Uncertainty and Comparison With CMIP6",
+   "title_text": "Summer Near‐Surface Drying Over Türkiye Since 1980: Automatic Weather Station Inhomogeneities, Homogenization Uncertainty and Comparison With CMIP6",
+   "authors": [
+    "Musa Esit",
+    "Arshdeep Singh"
+   ],
+   "source": "International Journal of Climatology",
+   "short": "Int. J. Climatol.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-22",
+   "abstract": "Near‐surface relative humidity (RH) controls atmospheric evaporative demand over semi‐arid land, but observed RH records are sensitive to instrument changes. This study analyses monthly RH and temperature at 235 stations of the Turkish State Meteorological Service (MGM) for 1980–2025, using the deployment groups of automatic weather stations (OMGİ) as metadata. Stations of the 150‐unit OMGİ project (E‐OMGİ), whose automatic records begin in 2009, show an annual‐mean step of −2.5 percentage points (pp) relative to nearby stations of the 206‐unit project (W‐OMGİ; spatial block‐bootstrap p = 0.006). Relative to ERA5, the step is season‐dependent: −3.9 pp in summer (June–August, JJA; 95% interval −4.8 to −2.4 pp), about −1.5 pp in spring and autumn, and small and not significant in winter. The homogenization method Climatol detects the breaks of 2009 even without metadata, but removes only about one‐fourth of the summer step because its automatically selected reference series share it. A common seasonal correction estimated from the median station step was therefore applied to the stations identified by the metadata before running Climatol. The resulting station‐mean JJA RH trend for 1980–2022 is −1.13 pp per decade, close to the raw (−1.18) and ERA5 (−1.08) trends because undocumented breaks adjusted by Climatol offset the 2009 correction; the 2009 correction alone gives −0.56 pp per decade. A residual summer step of about +1 pp relative to ERA5 remains at the corrected stations. The trend therefore depends on the adjustment approach, including alternative 2009 corrections (−0.56 to −1.36 pp per decade), and the comparativeness of the estimates is limited by undocumented breaks. The main homogenized trend lies at the 15th percentile of 131 CMIP6 members and its drying exceeds the trend expected from the between‐model regression at the observed local warming by about one within‐model standard deviation.",
+   "score": 2,
+   "tags": [],
+   "id": "p16"
+  },
+  {
+   "key": "10.1002/joc.70730",
+   "doi": "10.1002/joc.70730",
+   "url": "https://doi.org/10.1002/joc.70730",
+   "title": "The Northern Eurasian Thermal Signal in the Interannual Variability of Accumulated High Temperatures Over the Middle and Lower Reaches of the Yangtze River Valley",
+   "title_text": "The Northern Eurasian Thermal Signal in the Interannual Variability of Accumulated High Temperatures Over the Middle and Lower Reaches of the Yangtze River Valley",
+   "authors": [
+    "Ziyi Song",
+    "Botao Zhou",
+    "Wenxin Xie",
+    "Xuejie Zhao",
+    "Yuepeng Hu"
+   ],
+   "source": "International Journal of Climatology",
+   "short": "Int. J. Climatol.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-23",
+   "abstract": "The middle and lower reaches of the Yangtze River valley, a densely populated region in China, constitute a regional hotspot for frequent extreme high temperatures. Based on the accumulated high temperatures index (AHTI), this study investigates the spatiotemporal characteristics of summer AHTI in the middle and lower reaches of the Yangtze River valley, using the empirical orthogonal function (EOF) analysis. The leading EOF pattern reveals a spatially homogeneous pattern of AHTI across the region, with the temporal evolution dominated by interannual variability. Such variability is closely associated with an anomalous anticyclonic circulation over the mid‐latitudes of East Asia in the upper troposphere. Concurrent with anomalous easterlies in the middle and upper troposphere and anomalous southwesterlies in the lower troposphere, anomalous descending motion dominates over the southern part of the research domain, while increased moisture prevails over the northern part. These conditions collectively contribute to the increase of AHTI. Further investigation indicates that the zonal surface thermal contrast over northern Eurasia, characterized by an anomalous warming centre over the central‐eastern East European Plain to the western West Siberian Plain and an anomalous cooling centre over the Central Siberian Plateau region, is statistically linked to the variability of AHTI through its influence on the related atmospheric circulations via the British–Baikal Corridor‐like teleconnection. These findings are encouraging for deepening the understanding of the interannual variability of AHTI in the middle and lower reaches of the Yangtze River valley and provide scientific support for disaster prevention and mitigation as well as climate change adaptation.",
+   "score": 2,
+   "tags": [],
+   "id": "p17"
+  },
+  {
+   "key": "10.1016/j.pocean.2026.103895",
+   "doi": "10.1016/j.pocean.2026.103895",
+   "url": "https://doi.org/10.1016/j.pocean.2026.103895",
+   "title": "Evaluating coupling strategies in an end-to-end model of a coastal upwelling system",
+   "title_text": "Evaluating coupling strategies in an end-to-end model of a coastal upwelling system",
+   "authors": [
+    "Virginie C. Bornarel",
+    "Kelly A. Kearney",
+    "Robyn E. Forrest",
+    "William W.L. Cheung"
+   ],
+   "source": "Progress in Oceanography",
+   "short": "Prog. Oceanogr.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-22",
+   "abstract": "",
+   "score": 2,
+   "tags": [],
+   "id": "p18"
+  },
+  {
+   "key": "arxiv:2612.36589",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2612.36589",
+   "title": "Are thermals getting stronger? Insights from soaring data in a warming France",
+   "title_text": "Are thermals getting stronger? Insights from soaring data in a warming France",
+   "authors": [
+    "Cesar Hernandez-Aguayo",
+    "Michael Benzaquen"
+   ],
+   "source": "arXiv",
+   "short": "arXiv physics.flu-dyn",
+   "group": "preprint",
+   "broad": false,
+   "date": "2026-12-22",
+   "abstract": "Paraglider pilots follow rising air; their flight logs record how it is changing. We combine French competition data with ERA5 reanalysis to quantify changes in summer thermals over 2010--2025 and compare sites with contrasting regional warming rates. At faster-warming sites, mostly in the Alps, midday thermal ceilings rose by 25 m yr$^{-1}$, mean climb rates by 15 mm s$^{-1}$ yr$^{-1}$ and within-climb variability by 14 mm s$^{-1}$ yr$^{-1}$, consistent with higher, stronger and more turbulent thermals. At slower-warming sites, ceiling and variability trends were smaller, with no significant climb-rate trend. Within every terrain class, climb-rate trends were also steeper at faster-warming sites. Air dryness and boundary-layer depth track year-to-year thermal variations more closely than temperature alone, while adjusting separately for either variable or soil moisture accounts for roughly half of the ceiling and climb-rate trends, but only a quarter of the variability trend. Overall these findings reveal substantial changes in summer convection and establish soaring records as a valuable record of individual thermals in a warming climate.",
+   "score": 2,
+   "tags": [],
+   "id": "p19"
+  },
+  {
+   "key": "arxiv:2612.36071",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2612.36071",
+   "title": "Spatial and Seasonal Variability in the Dispersal of Microplastics and Larger Plastic Debris in Lake Ontario",
+   "title_text": "Spatial and Seasonal Variability in the Dispersal of Microplastics and Larger Plastic Debris in Lake Ontario",
+   "authors": [
+    "Leyun Feng",
+    "Jinkun Ni",
+    "Sunghwan Jung"
+   ],
+   "source": "arXiv",
+   "short": "arXiv physics.flu-dyn",
+   "group": "preprint",
+   "broad": false,
+   "date": "2026-12-22",
+   "abstract": "The spatial distribution of microplastics and larger plastic debris in Lake Ontario depends on both release location and seasonal circulation patterns. By combining hydrodynamic analysis with Lagrangian particle tracking, we investigate particle dispersal over two seasonal cycles (December 2024-November 2026), weighting releases from seven cities by residential population and those from seven parks and beaches by annual visitation while assigning distinct Stokes numbers to particles from the two source groups. Our findings reveal contrasting seasonal patterns of particle transport and spreading. Despite higher lake-averaged surface kinetic energy and broader offshore spreading, reflected in larger summed dispersion-ellipse areas in summer, particles from many release sites exhibit greater mean-square displacement in winter, when persistent eastward currents favor long-distance transport along the southern shoreline. Three-month simulations suggest a northeastward shift in particle accumulation from the southern and eastern shorelines in late fall to the eastern basin by the end of winter, with broader lake-wide dispersal in spring and summer. Comparisons with Nurdle Patrol observations obtained through NOAA show positive correlations between simulated nearshore occupancy and observed regional nurdle abundance, providing preliminary observational support for the modeled accumulation patterns. These findings highlight the distinct roles of seasonal circulation in governing particle transport, spreading, and accumulation in large freshwater lakes.",
+   "score": 1,
+   "tags": [],
+   "id": "p20"
+  },
+  {
+   "key": "10.1175/jas-d-26-0090.1",
+   "doi": "10.1175/jas-d-26-0090.1",
+   "url": "https://doi.org/10.1175/jas-d-26-0090.1",
+   "title": "Cold Pool Trains",
+   "title_text": "Cold Pool Trains",
+   "authors": [
+    "Christine A. Neumaier",
+    "Nicholas M. Falk",
+    "Leah D. Grant",
+    "Russell J. Perkins",
+    "Sonia M. Kreidenweis",
+    "Elizabeth A. Stone",
+    "Susan C. van den Heever"
+   ],
+   "source": "Journal of the Atmospheric Sciences",
+   "short": "JAS",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-22",
+   "abstract": "Multiple cold pools are observed to pass over the same location on the same day without colliding, a feature we refer to as a cold pool train . We conduct a suite of idealized numerical simulations of a cold pool train comprised of two cold pools, informed by observations, to quantify how cold pool propagation speed, head depth, and updraft speed are affected by the passage of prior cold pools. The simulations are conducted with and without vertical wind shear. In the absence of shear, we find that the following cold pool (CP2)’s propagation speed increases compared to the leading cold pool (CP1) propagating through an unaltered environment, whereas CP2’s propagation speed generally decreases when the cold pool train occurs in a background environment with shear. These changes arise because CP1 alters both the wind and stability profiles of CP2’s local environment. We quantify the individual contributions of CP1-induced modifications to the wind profile and static stability to the change in CP2’s propagation speed. We find that the altered wind profile effect is generally more important than the stability effect, both with and without background shear. The train-induced changes in CP2 depth are more variable, with significant trends occurring only in experiments with background shear. The updraft induced by CP2 generally weakens relative to CP1 but strengthens when CP2 is stronger than CP1, especially with background shear, and the sign of the updraft and depth changes usually match.",
+   "score": 0,
+   "tags": [],
+   "id": "p21"
+  }
+ ],
+ "brief": [],
+ "errors": [],
+ "checked": [
+  "Nature",
+  "Science",
+  "Nature Climate Change",
+  "Nature Geoscience",
+  "Nature Communications",
+  "Science Advances",
+  "PNAS",
+  "Communications Earth & Environment",
+  "Nature Reviews Earth & Environment",
+  "AGU Advances",
+  "Geophysical Research Letters",
+  "Environmental Research Letters",
+  "Earth's Future",
+  "Journal of Climate",
+  "Climate Dynamics",
+  "npj Climate and Atmospheric Science",
+  "Journal of Advances in Modeling Earth Systems",
+  "Earth System Dynamics",
+  "Climate of the Past",
+  "International Journal of Climatology",
+  "Reviews of Geophysics",
+  "Geoscientific Model Development",
+  "Journal of Physical Oceanography",
+  "JGR: Oceans",
+  "Ocean Science",
+  "Progress in Oceanography",
+  "Ocean Modelling",
+  "Deep-Sea Research Part I",
+  "Ocean Dynamics",
+  "Annual Review of Marine Science",
+  "JGR: Atmospheres",
+  "Quarterly Journal of the Royal Meteorological Society",
+  "Journal of the Atmospheric Sciences",
+  "Weather and Climate Dynamics",
+  "Bulletin of the American Meteorological Society",
+  "Atmospheric Science Letters",
+  "arXiv",
+  "ESSOAr",
+  "EGUsphere"
+ ],
+ "from": "2026-12-16"
+}
