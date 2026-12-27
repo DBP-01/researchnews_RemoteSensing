@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-27",
+ "papers": [
+  {
+   "key": "10.1029/2026jd046838",
+   "doi": "10.1029/2026jd046838",
+   "url": "https://doi.org/10.1029/2026jd046838",
+   "title": "Evaluation of ERA5 Reanalysis Data Over the Western North Atlantic Ocean Using Three‐Year Aircraft Measurements From the ACTIVATE Campaign",
+   "title_text": "Evaluation of ERA5 Reanalysis Data Over the Western North Atlantic Ocean Using Three‐Year Aircraft Measurements From the ACTIVATE Campaign",
+   "authors": [
+    "Jinqian Li",
+    "Shuaiqi Tang",
+    "Hailong Wang"
+   ],
+   "source": "JGR: Atmospheres",
+   "short": "JGR Atmos.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-26",
+   "abstract": "Atmospheric reanalyzes are widely used as reference data sets in atmospheric research, but the multiyear vertical structure and state dependence of their biases over remote oceans remain insufficiently evaluated. Here we evaluate the temperature, humidity, and winds in ERA5 over the western North Atlantic using coordinated aircraft observations collected during the NASA ACTIVATE campaign (2020–2022). Dropsonde profiles are used to evaluate the vertical structure from the marine boundary layer (MBL) to the middle troposphere. Falcon flight‐leg means serve only as an overall consistency check. Biases are quantified by season and by synoptic regimes from a self‐organizing map (SOM) of 600‐hPa geopotential height anomalies. ERA5 captures the observed variability well but exhibits a vertically coherent dry bias, with the largest errors near the top of the MBL and substantial regional variability. Temperature exhibits an overall weakly cold bias which increases with height, while a localized warm bias appears within the MBL along the edge of the Gulf Stream. In winter, separate cold and warm biases occur below the mixed layer, when weather systems are more frequent. Horizontal wind biases are small relative to observational uncertainty. Specific‐humidity dry biases are larger in summer, whereas relative‐humidity dry biases below the mixed layer are larger in winter. Humidity biases are also greater under weak synoptic forcing regimes than under trough regimes. These results suggest that ERA5 thermodynamic biases are largest when the lower‐tropospheric structure is less constrained by resolved large‐scale dynamics and more sensitive to parameterized boundary‐layer processes.",
+   "score": 10,
+   "tags": [
+    "illegal discharge"
+   ],
+   "id": "p1"
+  },
+  {
+   "key": "10.1029/2026gl127265",
+   "doi": "10.1029/2026gl127265",
+   "url": "https://doi.org/10.1029/2026gl127265",
+   "title": "The Relation of ENSO With Global Surface Temperature",
+   "title_text": "The Relation of ENSO With Global Surface Temperature",
+   "authors": [
+    "Michael K. Tippett",
+    "Emily J. Becker"
+   ],
+   "source": "Geophysical Research Letters",
+   "short": "GRL",
+   "group": "journal",
+   "broad": true,
+   "date": "2026-12-27",
+   "abstract": "Here we examined the seasonal structure of the El Niño–Southern Oscillation (ENSO)–global surface temperature relation in monthly observations for June 1979–May 2026. Neglecting seasonality, correlations of Niño‐3.4 with global mean surface temperature (GMST) and tropical mean surface temperature (TMST) are largest at lags of 3 and 2 months, respectively; without detrending, pooled GMST correlations are statistically insignificant. These apparent lags emerge from averaging a seasonally varying, phase‐locked relation rather than from a season‐independent relation. Month‐dependent correlations of Niño‐3.4 with GMST and TMST peak in January and February, respectively. The February TMST peak is related to tropical responses outside the Pacific, consistent with atmospheric bridge mechanisms. Zonal‐mean ENSO composites show that temperature signals are mostly limited to the tropics, though global composites show notable exceptions over North America, Asia, and Europe. The space–time structure of the ENSO–temperature relation provides a new target for climate model assessment.",
+   "score": 8,
+   "tags": [
+    "ENSO"
+   ],
+   "id": "p2"
+  },
+  {
+   "key": "10.1029/2026jd048556",
+   "doi": "10.1029/2026jd048556",
+   "url": "https://doi.org/10.1029/2026jd048556",
+   "title": "The Localized 12‐hr Wave Over Alaska: Leveraging Meridional Wind Measurements From the Sodium LiDAR",
+   "title_text": "The Localized 12‐hr Wave Over Alaska: Leveraging Meridional Wind Measurements From the Sodium LiDAR",
+   "authors": [
+    "Sophie R. Phillips",
+    "Katrina Bossert",
+    "Komal Kumari",
+    "Erich Becker",
+    "Richard L. Collins",
+    "Nicholas Pedatella"
+   ],
+   "source": "JGR: Atmospheres",
+   "short": "JGR Atmos.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-26",
+   "abstract": "The 12‐hr wave in meridional winds in the mesosphere and lower thermosphere during the solar minimum 2018–2019 Arctic winter is investigated using sodium LiDAR observations at Poker Flat Research Range, Chatanika, Alaska (64°N, 147°W). Nightly 12‐hr wave amplitudes increased significantly during December–January, with amplitudes exceeding 130 m/s above 97 km on several days. This was more than double the 12‐hr wave amplitudes observed outside this time. Meteor radar winds over Chatanika also showed a significant increase in meridional wind 12‐hr wave amplitudes between 82 and 97 km during this time, with lower amplitudes than LiDAR measurements. The strong variation in 12‐hr wave amplitudes was not correlated with the SuperMAG Electrojet index, though the largest amplitudes coincided with the sudden stratospheric warming in early January. Measurements were compared to a seasonal Whole Atmosphere Community Climate Model with thermosphere‐ionosphere eXtension (WACCM‐X) run and 4 days of the HIgh Altitude Mechanistic general Circulation Model (HIAMCM). For the four dates with available HIAMCM data, 12‐hr wave amplitudes over Chatanika were similar between HIAMCM, WACCM‐X, and the LiDAR below 97 km, with LiDAR amplitudes exceeding the models between 97 and 105 km. All measurements followed a similar seasonal trend, with amplitudes increasing at the end of December/early January. Analysis of the migrating semidiurnal tide (SW2) from WACCM‐X showed that its amplitude follows seasonal trends similar to those of 12‐hr wave measurements. These high‐resolution LiDAR measurements indicate that localized 12‐hr wave amplitudes are larger than previously reported by studies using meteor radar measurements.",
+   "score": 3,
+   "tags": [],
+   "id": "p3"
+  },
+  {
+   "key": "10.1029/2026jd047538",
+   "doi": "10.1029/2026jd047538",
+   "url": "https://doi.org/10.1029/2026jd047538",
+   "title": "Evolution of Thunderstorm Charge Structure Revealed by Particle Composition and Near‐Surface Electric Field",
+   "title_text": "Evolution of Thunderstorm Charge Structure Revealed by Particle Composition and Near‐Surface Electric Field",
+   "authors": [
+    "A. Chilingarian",
+    "B. Sargsyan"
+   ],
+   "source": "JGR: Atmospheres",
+   "short": "JGR Atmos.",
+   "group": "journal",
+   "broad": false,
+   "date": "2026-12-26",
+   "abstract": "Thunderstorm ground enhancements (TGEs) provide a particle‐physics diagnostic of accelerating electric fields within thunderclouds. From 12 to 15 May 2026, the Aragats detectors recorded 10 statistically resolved TGEs under closely related meteorological conditions. We analyzed electron‐ and gamma‐ray‐proxy count rates, the near‐surface electric field (NSEF), meteorological conditions, and nearby lightning. NSEF evolution during the particle enhancements yielded three event classes—negative (N), positive (P), and mixed—according to the polarity sequence during each TGE. Electron fractions overlapped across classes, whereas estimated cloud‐base distances of 13.6–42.0 m indicated short electron‐transport paths. The sequence shows how particle and surface‐field measurements jointly constrain the evolution of the lower‐thundercloud charge system.",
+   "score": 0,
+   "tags": [],
+   "id": "p4"
+  }
+ ],
+ "brief": [],
+ "errors": [],
+ "checked": [
+  "Nature",
+  "Science",
+  "Nature Climate Change",
+  "Nature Geoscience",
+  "Nature Communications",
+  "Science Advances",
+  "PNAS",
+  "Communications Earth & Environment",
+  "Nature Reviews Earth & Environment",
+  "AGU Advances",
+  "Geophysical Research Letters",
+  "Environmental Research Letters",
+  "Earth's Future",
+  "Journal of Climate",
+  "Climate Dynamics",
+  "npj Climate and Atmospheric Science",
+  "Journal of Advances in Modeling Earth Systems",
+  "Earth System Dynamics",
+  "Climate of the Past",
+  "International Journal of Climatology",
+  "Reviews of Geophysics",
+  "Geoscientific Model Development",
+  "Journal of Physical Oceanography",
+  "JGR: Oceans",
+  "Ocean Science",
+  "Progress in Oceanography",
+  "Ocean Modelling",
+  "Deep-Sea Research Part I",
+  "Ocean Dynamics",
+  "Annual Review of Marine Science",
+  "JGR: Atmospheres",
+  "Quarterly Journal of the Royal Meteorological Society",
+  "Journal of the Atmospheric Sciences",
+  "Weather and Climate Dynamics",
+  "Bulletin of the American Meteorological Society",
+  "Atmospheric Science Letters",
+  "arXiv",
+  "ESSOAr",
+  "EGUsphere"
+ ],
+ "from": "2026-12-20"
+}
